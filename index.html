@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f6ee">
+  <meta name="description" content="하늘과 바다, 도로를 누비는 친구들을 만나는 어린이 캐릭터 도감">
+  <title>하늘·바다·도로 친구 도감</title>
+  <link rel="manifest" href="app.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/character-atlas-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/character-atlas-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data-wings.js"></script>
+  <script defer src="data-octonauts.js"></script>
+  <script defer src="data-carbot.js"></script>
+  <script defer src="data-wiki.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout header-row">
+      <a class="brand" href="#" aria-label="친구 도감 홈">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>친구 도감</span>
+      </a>
+      <button type="button" id="favorites" class="favorites" aria-pressed="false">
+        <span aria-hidden="true">♡</span> 즐겨찾기
+      </button>
+    </div>
+  </header>
+  <main class="layout" id="browse">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <h1 id="intro-title">하늘·바다·도로<br><strong>친구 도감</strong></h1>
+        <p>좋아하는 친구를 찾아 떠나요!</p>
+      </div>
+      <div class="hero-scene" aria-hidden="true">
+        <div class="scene-sun"></div>
+        <div class="scene-cloud scene-cloud--first"></div>
+        <div class="scene-cloud scene-cloud--second"></div>
+        <span class="scene-spark scene-spark--first">✦</span>
+        <span class="scene-spark scene-spark--second">✧</span>
+        <div class="scene-trail"></div>
+        <div class="scene-hill"></div>
+        <div class="scene-sea"></div>
+        <div class="scene-road"></div>
+        <div class="hero-plane"><span></span></div>
+        <div class="hero-octopus"><span></span></div>
+        <div class="hero-car"><span></span></div>
+      </div>
+    </section>
+    <section class="worlds" aria-labelledby="worlds-title">
+      <h2 class="sr-only" id="worlds-title">탐험할 곳</h2>
+      <nav id="world-nav" aria-label="작품">
+        <button type="button" class="world-tile" data-world="wings" aria-pressed="false">
+          <span class="world-tile__terrain" aria-hidden="true"><span class="world-plane"></span></span>
+          <span class="world-tile__content"><small>하늘</small><strong>슈퍼윙스</strong></span>
+          <span class="world-tile__arrow" aria-hidden="true">↗</span>
+        </button>
+        <button type="button" class="world-tile" data-world="octonauts" aria-pressed="false">
+          <span class="world-tile__terrain" aria-hidden="true"><span class="world-octopus"></span></span>
+          <span class="world-tile__content"><small>바다</small><strong>옥토넛</strong></span>
+          <span class="world-tile__arrow" aria-hidden="true">↗</span>
+        </button>
+        <button type="button" class="world-tile" data-world="carbot" aria-pressed="false">
+          <span class="world-tile__terrain" aria-hidden="true"><span class="world-car"></span></span>
+          <span class="world-tile__content"><small>도로</small><strong>헬로카봇</strong></span>
+          <span class="world-tile__arrow" aria-hidden="true">↗</span>
+        </button>
+      </nav>
+    </section>
+    <section class="results" aria-labelledby="results-title">
+      <div class="results-head">
+        <div class="results-heading">
+          <h2 id="results-title">모든 친구</h2>
+          <span id="result-count" role="status"></span>
+        </div>
+        <div class="results-tools">
+          <button type="button" class="all-friends" data-world="all" aria-pressed="true">전체</button>
+          <label class="search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <span class="sr-only">친구 이름이나 별명 찾기</span>
+            <input type="search" id="query" placeholder="친구 이름으로 찾기" autocomplete="off">
+          </label>
+        </div>
+      </div>
+      <div id="cards"></div>
+      <div id="empty" hidden>
+        <p data-empty-message></p>
+        <button type="button" data-reset>모든 친구 보기</button>
+      </div>
+    </section>
+  </main>
+  <dialog id="detail" aria-label="친구 소개">
+    <div class="detail-bar">
+      <button type="button" data-close><span aria-hidden="true">←</span> 목록으로</button>
+    </div>
+    <div id="detail-body"></div>
+  </dialog>
+</body>
+</html>

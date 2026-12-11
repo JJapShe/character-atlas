@@ -1,0 +1,1927 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f6ee">
+  <meta name="description" content="하늘과 바다, 도로를 누비는 친구들을 만나는 어린이 캐릭터 도감">
+  <title>하늘·바다·도로 친구 도감</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #18243a;
+  --muted: #596177;
+  --paper: #f9f6ee;
+  --card: #fffdf7;
+  --line: #e6dfd1;
+  --navy: #202d50;
+  --focus: #235b9d;
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-width: 280px; }
+button, input { font: inherit; }
+button { color: inherit; cursor: pointer; }
+button, a, input { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+}
+h1, h2, h3, p { margin: 0; }
+.layout { width: min(1216px, calc(100% - 80px)); margin-inline: auto; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.site-header { border-bottom: 1px solid var(--line); }
+.header-row { display: flex; min-height: 72px; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { display: inline-flex; gap: 10px; align-items: center; min-height: 44px; text-decoration: none; color: inherit; font-size: 19px; font-weight: 900; letter-spacing: -.05em; }
+.brand-mark { display: grid; place-items: center; width: 39px; height: 39px; background: var(--navy); color: #ffebae; border-radius: 13px; font-size: 24px; }
+.favorites, .all-friends, .detail-bar button, [data-reset] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--card);
+  font-size: 14px;
+  font-weight: 800;
+}
+.favorites span { font-family: Arial, sans-serif; font-size: 23px; line-height: 1; color: #ad3854; }
+.favorites[aria-pressed="true"] { color: #83263b; background: #fbe6eb; border-color: #eebaca; }
+.favorites[aria-pressed="true"] span { color: #a42c49; }
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 325px;
+  overflow: hidden;
+  margin-top: 24px;
+  border-radius: 30px;
+  background: #253657;
+  color: #fff9e8;
+}
+.hero-copy { position: relative; z-index: 2; padding: 36px 0 40px clamp(30px, 5vw, 70px); }
+.hero h1 {
+  font-size: clamp(40px, 5.5vw, 78px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -.082em;
+}
+.hero h1 strong { color: #ffe197; font-weight: inherit; }
+.hero p { margin-top: 21px; color: #ede7de; font-weight: 700; font-size: clamp(15px, 1.55vw, 20px); letter-spacing: -.035em; }
+.hero-scene {
+  position: absolute;
+  inset: 0 0 0 37%;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at center, #ffffff37 1px, transparent 1.6px) 10px 10px / 20px 20px,
+    linear-gradient(115deg, #253657 6%, #395678 90%);
+  mask-image: linear-gradient(90deg, transparent, #000 13%);
+}
+.scene-sun { position: absolute; top: 12%; right: 14%; width: 104px; aspect-ratio: 1; border: 10px solid #ffcf8040; border-radius: 50%; background: #ffcd75; background-clip: padding-box; }
+.scene-cloud { position: absolute; height: 12px; border-radius: 40px; background: #e6f3f5bb; }
+.scene-cloud::before, .scene-cloud::after { position: absolute; bottom: 4px; border-radius: 50% 50% 0 0; background: inherit; content: ""; }
+.scene-cloud::before { left: 15%; width: 28%; height: 21px; }
+.scene-cloud::after { left: 37%; width: 37%; height: 28px; }
+.scene-cloud--first { top: 22%; right: 29%; width: 106px; }
+.scene-cloud--second { top: 30%; left: 20%; width: 68px; transform: scale(.75); }
+.scene-spark { position: absolute; color: #ffdc99; font-size: 30px; }
+.scene-spark--first { top: 8%; left: 40%; }
+.scene-spark--second { top: 44%; right: 8%; }
+.scene-trail { position: absolute; width: 160px; height: 64px; top: 35%; left: 19%; border: 2px dashed #ffd49791; border-color: transparent transparent #ffd49791 #ffd49791; border-radius: 50%; transform: rotate(-20deg); }
+.scene-hill { position: absolute; right: -12%; bottom: -30%; width: 92%; height: 73%; background: #6ca596; border: 10px solid #9ac6a3; border-radius: 52% 41% 0 0; transform: rotate(-12deg); }
+.scene-sea {
+  position: absolute;
+  left: 2%;
+  right: 28%;
+  bottom: -39%;
+  height: 79%;
+  border-radius: 51% 40% 0 0;
+  background: repeating-radial-gradient(ellipse at 56% 100%, transparent 0 22px, #baf1db49 23px 25px, transparent 26px 32px), #408b94;
+  border: 4px solid #8fc5bc;
+  transform: rotate(5deg);
+}
+.scene-road { position: absolute; top: 73%; left: 60%; width: 53%; height: 56px; border: 3px solid #bcb2ef; border-radius: 50%; background: #5c588a; transform: rotate(-28deg); }
+.scene-road::after { content: ""; position: absolute; inset: 50% 3px auto; border-top: 2px dashed #ffefd4; }
+.hero-plane, .hero-octopus, .hero-car { position: absolute; filter: drop-shadow(3px 7px 0 #19253d35); }
+.hero-plane { width: clamp(90px, 14vw, 163px); aspect-ratio: 1.65; left: 36%; top: 27%; transform: rotate(-20deg); }
+.hero-plane::before, .world-plane::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #f38a52;
+  clip-path: polygon(3% 30%, 13% 28%, 31% 44%, 42% 44%, 30% 3%, 43% 4%, 69% 41%, 87% 40%, 96% 44%, 100% 54%, 96% 64%, 87% 69%, 67% 69%, 47% 97%, 33% 96%, 45% 68%, 20% 64%, 10% 53%);
+}
+.hero-plane::after, .world-plane::after { content: ""; position: absolute; top: 47%; left: 71%; width: 20%; height: 13%; background: #ffe8b6; border-radius: 8px 10px 5px 5px; }
+.hero-plane span { position: absolute; z-index: 1; width: 25%; height: 6%; top: 53%; left: 34%; border-radius: 6px; background: #a83e35; }
+.hero-octopus { width: clamp(62px, 9vw, 107px); aspect-ratio: 1.2; left: 34%; bottom: 11%; transform: rotate(9deg); }
+.hero-octopus::before, .world-octopus::before { content: ""; position: absolute; inset: 0 19% 29%; background: #afede0; border-radius: 51% 49% 48% 44%; }
+.hero-octopus::after, .world-octopus::after {
+  content: "";
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  bottom: 6%;
+  height: 52%;
+  background: #afede0;
+  clip-path: polygon(0 20%, 8% 29%, 17% 45%, 25% 18%, 47% 1%, 72% 13%, 85% 45%, 93% 34%, 100% 21%, 98% 63%, 83% 83%, 69% 76%, 60% 94%, 48% 100%, 37% 93%, 29% 74%, 16% 87%, 5% 69%);
+}
+.hero-octopus span { position: absolute; z-index: 1; top: 39%; left: 36%; width: 7%; aspect-ratio: 1; background: #244b60; border-radius: 50%; box-shadow: 1.6em 0 #244b60; }
+.hero-car { width: clamp(85px, 12vw, 143px); aspect-ratio: 1.75; right: 12%; bottom: 19%; transform: rotate(-13deg); }
+.hero-car::before, .world-car::before { content: ""; position: absolute; inset: 0; background: #d4bafc; clip-path: polygon(4% 49%, 19% 42%, 31% 12%, 65% 9%, 81% 41%, 94% 44%, 99% 62%, 97% 78%, 3% 78%, 0 63%); }
+.hero-car::after, .world-car::after { content: ""; position: absolute; inset: 19% 18% 55% 24%; background: #544779; clip-path: polygon(18% 0, 64% 0, 89% 100%, 0 100%); }
+.hero-car span { position: absolute; z-index: 1; bottom: 7%; left: 13%; width: 18%; aspect-ratio: 1; border: 5px solid #3c345e; border-radius: 50%; background: #f3e5ff; }
+.hero-car span::after { content: ""; position: absolute; inset: -5px; transform: translateX(315%); border: inherit; border-radius: inherit; background: inherit; }
+
+.worlds { margin-top: 17px; }
+#world-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+[data-world="wings"], [data-series="wings"] { --tint: #fae1ce; --deep: #854424; --terrain: #f2b183; --terrain-light: #fff2db; }
+[data-world="octonauts"], [data-series="octonauts"] { --tint: #d5eee7; --deep: #246455; --terrain: #86c6ba; --terrain-light: #effaf1; }
+[data-world="carbot"], [data-series="carbot"] { --tint: #eae0f7; --deep: #5d477e; --terrain: #baabde; --terrain-light: #f6edff; }
+.world-tile {
+  position: relative;
+  isolation: isolate;
+  min-height: 117px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 15px 18px 15px 21px;
+  overflow: hidden;
+  border: 2px solid transparent;
+  border-radius: 21px;
+  background: var(--tint);
+  text-align: left;
+  transition: border-color .16s, transform .16s;
+}
+.world-tile[aria-pressed="true"] { border-color: var(--deep); }
+.world-tile__content { display: grid; gap: 2px; }
+.world-tile small { color: var(--deep); font-size: 14px; font-weight: 850; }
+.world-tile strong { font-size: clamp(21px, 2.7vw, 33px); font-weight: 900; white-space: nowrap; letter-spacing: -.08em; }
+.world-tile__arrow {
+  display: grid;
+  place-items: center;
+  flex: 0 0 37px;
+  height: 37px;
+  border-radius: 50%;
+  color: var(--deep);
+  background: var(--terrain-light);
+  font-family: Arial, sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+}
+.world-tile[aria-pressed="true"] .world-tile__arrow { color: white; background: var(--deep); }
+.world-tile__terrain {
+  position: absolute;
+  z-index: -1;
+  right: 9%;
+  bottom: -39px;
+  width: 48%;
+  min-width: 100px;
+  height: 117px;
+  border: 3px solid #ffffff73;
+  border-radius: 49% 42% 0 0;
+  background: repeating-radial-gradient(ellipse at center bottom, transparent 0 12px, #ffffff68 13px 15px, transparent 16px 19px), var(--terrain);
+  transform: rotate(-18deg);
+}
+.world-tile__terrain > span { position: absolute; top: -7%; right: 32%; width: clamp(44px, 6.8vw, 80px); aspect-ratio: 1.65; }
+.world-plane { transform: rotate(-7deg); }
+.world-plane::before { background: #bf5939; }
+.world-octopus { transform: rotate(18deg); }
+.world-octopus::before, .world-octopus::after { background: #3b897c; }
+.world-car { transform: rotate(8deg); }
+.world-car::before { background: #766298; }
+.world-car::after { background: #efe3ff; }
+
+.results { margin-top: 31px; padding-bottom: 60px; }
+.results-head, .results-heading, .results-tools { display: flex; align-items: center; gap: 11px; }
+.results-head { justify-content: space-between; margin-bottom: 15px; }
+.results-heading h2 { font-size: clamp(25px, 3.4vw, 36px); font-weight: 900; letter-spacing: -.085em; }
+#result-count:not(:empty) {
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: #eee7d9;
+  color: #4f586a;
+  font-size: 13px;
+  white-space: nowrap;
+  font-weight: 800;
+}
+.all-friends[aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: white; }
+.search {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 44px;
+  width: min(265px, 30vw);
+  padding-inline: 13px;
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+.search:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+.search-icon { position: relative; flex: 0 0 13px; height: 13px; border: 2px solid #5d687d; border-radius: 50%; }
+.search-icon::after { position: absolute; right: -5px; bottom: -3px; width: 6px; height: 2px; border-radius: 4px; background: #5d687d; transform: rotate(47deg); content: ""; }
+.search input { min-width: 0; width: 100%; min-height: 42px; padding: 0; border: 0; outline: none; background: transparent; color: var(--ink); font-size: 14px; }
+.search input:focus-visible { outline: 0; }
+.search input::placeholder { color: #61697a; opacity: 1; }
+
+#cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.atlas-card { position: relative; display: flex; min-width: 0; }
+.atlas-card__open {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 8px 8px 16px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 21px;
+  background: var(--card);
+  text-align: left;
+  transition: box-shadow .16s, transform .16s;
+}
+.art {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  aspect-ratio: 1.35;
+  width: 100%;
+  background: var(--tint, #eee9dd);
+  border-radius: 14px;
+}
+.art__fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 12px;
+  background: repeating-radial-gradient(ellipse at center 115%, transparent 0 21px, #ffffff58 22px 24px, transparent 25px 31px);
+  color: var(--deep, var(--ink));
+  text-align: center;
+}
+.art__icon { font-size: clamp(32px, 5.2vw, 64px); line-height: 1; }
+.art__label { font-weight: 800; font-size: 14px; }
+.art img {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: 100%;
+  padding: 7px;
+  background: radial-gradient(ellipse at 50% 67%, var(--terrain-light, #fbf7eb), var(--tint, #eee9dd) 75%);
+  object-fit: contain;
+}
+.atlas-card__badge, .atlas-card__name, .atlas-card__intro { margin-inline: 8px; }
+.atlas-card__badge { display: block; margin-top: 6px; color: var(--deep, #516077); font-size: 12px; font-weight: 850; }
+.atlas-card__name { display: block; font-size: clamp(20px, 2.3vw, 26px); font-weight: 900; line-height: 1.18; letter-spacing: -.07em; }
+.atlas-card__intro { display: block; color: var(--muted); font-size: 14px; font-weight: 600; line-height: 1.5; letter-spacing: -.025em; }
+.atlas-card__heart {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid #ffffffa5;
+  border-radius: 50%;
+  color: #a42c49;
+  background: #fffdf7ee;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  line-height: 1;
+}
+.atlas-card__heart[aria-pressed="true"] { color: #9b2446; background: #ffe4eb; border-color: #f1b6cb; }
+#empty { padding: 46px 20px; border: 1px dashed #d6cbb7; border-radius: 23px; background: var(--card); text-align: center; }
+#empty p { margin-bottom: 15px; color: var(--muted); font-weight: 700; }
+
+#detail {
+  width: min(960px, calc(100% - 36px));
+  max-height: calc(100dvh - 36px);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 27px;
+  background: var(--paper);
+  color: var(--ink);
+  overscroll-behavior: contain;
+}
+#detail::backdrop { background: #172439a8; }
+body:has(#detail[open]) { overflow: hidden; }
+.detail-bar { position: sticky; z-index: 4; top: 0; padding: 10px clamp(15px, 3vw, 28px); border-bottom: 1px solid var(--line); background: var(--paper); }
+.detail-bar button span { font-size: 20px; }
+#detail-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: start;
+  gap: 22px 26px;
+  padding: 22px clamp(15px, 3vw, 28px) 30px;
+}
+.detail-art { margin: 0; }
+.detail-art .art { aspect-ratio: 1.05; border-radius: 20px; }
+.detail-art .art img { padding: 12px; }
+.gallery-caption { margin-top: 9px; color: var(--muted); text-align: center; font-size: 13px; line-height: 1.4; }
+.gallery-index { color: var(--muted); font-size: 13px; font-weight: 700; }
+.detail-copy { display: grid; align-content: start; gap: 12px; }
+.detail-copy h2 { font-size: clamp(36px, 6vw, 58px); line-height: 1.08; letter-spacing: -.085em; }
+.detail-copy p, .detail-observe p { line-height: 1.65; }
+.detail-eyebrow { color: var(--deep, #536078); font-size: 14px; font-weight: 850; }
+.detail-facts { display: flex; flex-wrap: wrap; gap: 6px; }
+.detail-facts span { padding: 7px 10px; border-radius: 20px; background: var(--tint, #eee8dc); color: var(--deep, var(--ink)); font-size: 13px; font-weight: 850; }
+.detail-intro { font-size: 18px; font-weight: 850; }
+.detail-description { color: var(--muted); }
+.detail-observe { padding: 16px; border-radius: 16px; background: var(--tint, #eee8dc); }
+.detail-related h3, .detail-observe h3 { margin-bottom: 7px; font-size: 19px; letter-spacing: -.06em; }
+.detail-related > div, .detail-related > ul { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; padding: 0; list-style: none; }
+.detail-source, .detail-source a { color: var(--muted); font-size: 13px; }
+.detail-source summary { min-height: 44px; padding-top: 12px; cursor: pointer; font-weight: 800; }
+.detail-source ul { margin: 0; padding-left: 22px; }
+.detail-source a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 3px; }
+.detail-actions, .gallery-controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.gallery-controls { justify-content: center; margin-top: 10px; }
+.gallery-controls button, .detail-actions button, .related-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 13px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  font-weight: 800;
+}
+.detail-actions button[aria-pressed="true"], .gallery-controls button[aria-pressed="true"] { background: var(--navy); color: white; border-color: var(--navy); }
+.related-card .art { width: 48px; height: 44px; border-radius: 8px; }
+.related-card .art__fallback { padding: 0; }
+.related-card .art__icon { font-size: 22px; }
+.related-card .art__label { display: none; }
+
+@media (hover: hover) {
+  .world-tile:hover { border-color: var(--deep); transform: translateY(-2px); }
+  .atlas-card__open:hover { box-shadow: 0 6px 16px #47382018; transform: translateY(-2px); }
+}
+@media (max-width: 930px) {
+  .layout { width: calc(100% - 48px); }
+  .hero { min-height: 288px; }
+  #cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+}
+@media (max-width: 650px) {
+  .layout { width: calc(100% - 28px); }
+  .header-row { min-height: 62px; }
+  .brand { font-size: 17px; gap: 7px; }
+  .brand-mark { width: 32px; height: 32px; font-size: 19px; border-radius: 10px; }
+  .hero { align-items: flex-start; min-height: 315px; margin-top: 13px; border-radius: 23px; }
+  .hero-copy { padding: 26px 22px 0; }
+  .hero h1 { font-size: clamp(34px, 8.2vw, 52px); }
+  .hero p { margin-top: 12px; }
+  .hero-scene { inset: 30% 0 0; mask-image: linear-gradient(180deg, transparent, #000 31%); }
+  .scene-hill { bottom: -35%; height: 80%; }
+  .scene-sun { width: 65px; }
+  .hero-plane { top: 43%; left: 30%; }
+  .hero-octopus { left: 31%; bottom: 7%; }
+  .hero-octopus span { box-shadow: .8em 0 #244b60; }
+  .hero-car { bottom: 15%; }
+  .worlds { margin-top: 10px; }
+  #world-nav { gap: 6px; }
+  .world-tile { align-items: flex-start; min-height: 92px; padding: 9px 7px; border-radius: 14px; }
+  .world-tile small { font-size: 11px; }
+  .world-tile strong { font-size: clamp(14px, 4.05vw, 22px); }
+  .world-tile__terrain { right: -13px; bottom: -63px; width: 108px; }
+  .world-tile__arrow { position: absolute; right: 5px; bottom: 5px; width: 23px; height: 23px; font-size: 15px; }
+  .results { margin-top: 22px; }
+  .results-head { align-items: stretch; flex-direction: column; gap: 7px; margin-bottom: 10px; }
+  .results-tools { gap: 7px; }
+  .search { flex: 1; }
+  #cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .atlas-card__open { padding: 5px 5px 11px; border-radius: 15px; }
+  .art { border-radius: 11px; }
+  .atlas-card__heart { top: 7px; right: 7px; }
+  .atlas-card__badge, .atlas-card__name, .atlas-card__intro { margin-inline: 4px; }
+  .atlas-card__intro { font-size: 13px; }
+  #detail { width: calc(100% - 16px); max-height: calc(100dvh - 16px); border-radius: 21px; }
+  #detail-body { grid-template-columns: 1fr; gap: 15px; padding-top: 14px; }
+  .detail-art .art { aspect-ratio: 1.35; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="layout header-row">
+      <a class="brand" href="#" aria-label="친구 도감 홈">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>친구 도감</span>
+      </a>
+      <button type="button" id="favorites" class="favorites" aria-pressed="false">
+        <span aria-hidden="true">♡</span> 즐겨찾기
+      </button>
+    </div>
+  </header>
+  <main class="layout" id="browse">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <h1 id="intro-title">하늘·바다·도로<br><strong>친구 도감</strong></h1>
+        <p>좋아하는 친구를 찾아 떠나요!</p>
+      </div>
+      <div class="hero-scene" aria-hidden="true">
+        <div class="scene-sun"></div>
+        <div class="scene-cloud scene-cloud--first"></div>
+        <div class="scene-cloud scene-cloud--second"></div>
+        <span class="scene-spark scene-spark--first">✦</span>
+        <span class="scene-spark scene-spark--second">✧</span>
+        <div class="scene-trail"></div>
+        <div class="scene-hill"></div>
+        <div class="scene-sea"></div>
+        <div class="scene-road"></div>
+        <div class="hero-plane"><span></span></div>
+        <div class="hero-octopus"><span></span></div>
+        <div class="hero-car"><span></span></div>
+      </div>
+    </section>
+    <section class="worlds" aria-labelledby="worlds-title">
+      <h2 class="sr-only" id="worlds-title">탐험할 곳</h2>
+      <nav id="world-nav" aria-label="작품">
+        <button type="button" class="world-tile" data-world="wings" aria-pressed="false">
+          <span class="world-tile__terrain" aria-hidden="true"><span class="world-plane"></span></span>
+          <span class="world-tile__content"><small>하늘</small><strong>슈퍼윙스</strong></span>
+          <span class="world-tile__arrow" aria-hidden="true">↗</span>
+        </button>
+        <button type="button" class="world-tile" data-world="octonauts" aria-pressed="false">
+          <span class="world-tile__terrain" aria-hidden="true"><span class="world-octopus"></span></span>
+          <span class="world-tile__content"><small>바다</small><strong>옥토넛</strong></span>
+          <span class="world-tile__arrow" aria-hidden="true">↗</span>
+        </button>
+        <button type="button" class="world-tile" data-world="carbot" aria-pressed="false">
+          <span class="world-tile__terrain" aria-hidden="true"><span class="world-car"></span></span>
+          <span class="world-tile__content"><small>도로</small><strong>헬로카봇</strong></span>
+          <span class="world-tile__arrow" aria-hidden="true">↗</span>
+        </button>
+      </nav>
+    </section>
+    <section class="results" aria-labelledby="results-title">
+      <div class="results-head">
+        <div class="results-heading">
+          <h2 id="results-title">모든 친구</h2>
+          <span id="result-count" role="status"></span>
+        </div>
+        <div class="results-tools">
+          <button type="button" class="all-friends" data-world="all" aria-pressed="true">전체</button>
+          <label class="search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <span class="sr-only">친구 이름이나 별명 찾기</span>
+            <input type="search" id="query" placeholder="친구 이름으로 찾기" autocomplete="off">
+          </label>
+        </div>
+      </div>
+      <div id="cards"></div>
+      <div id="empty" hidden>
+        <p data-empty-message></p>
+        <button type="button" data-reset>모든 친구 보기</button>
+      </div>
+    </section>
+  </main>
+  <dialog id="detail" aria-label="친구 소개">
+    <div class="detail-bar">
+      <button type="button" data-close><span aria-hidden="true">←</span> 목록으로</button>
+    </div>
+    <div id="detail-body"></div>
+  </dialog>
+  <script>
+globalThis.atlasWings = (() => {
+  const licensing = {
+    label: '퍼니플럭스 캐릭터 소개',
+    url: 'https://inabooth.io/en/ip/INB-0OKV-TLJD',
+  };
+  const broadcaster = {
+    label: 'BS11 방송 캐릭터 소개',
+    url: 'https://www.bs11.jp/anime/superwings/',
+  };
+  const guide = {
+    label: 'Tiny Pop 캐릭터 안내',
+    url: 'https://dxzzl9f8kqexi.cloudfront.net/wp-content/uploads/2021/10/20183415/super_wings_booklet_a4_aw_tinypop.pdf#page=3',
+  };
+  const seasonFour = {
+    label: '슈퍼윙스 공식 시즌 4 예고편',
+    url: 'https://www.youtube.com/watch?v=a8qmyq1Ya2Y',
+  };
+
+  function broadcastImage(filename, name, alt) {
+    return {
+      url: 'https://www.bs11.jp/anime/img/' + filename + '.jpg',
+      alt,
+      caption: name + '의 방송 소개 그림',
+      credit: 'BS11 · © FunnyFlux / Alpha',
+      sourceUrl: broadcaster.url,
+    };
+  }
+
+  return [
+    {
+      id: 'wings-jett',
+      name: '호기',
+      aliases: ['Jett', '제트'],
+      role: '배달 비행기',
+      intro: '빨간 날개로 선물 상자를 배달해요.',
+      description: '호기는 세계 곳곳의 아이들에게 상자를 가져다줘요. 배달하다 어려운 일이 생기면 친구들에게 도움을 청해요.',
+      observe: '호기의 빨간 날개는 어디에 있을까요?',
+      related: ['wings-dizzy', 'wings-donnie', 'wings-jerome'],
+      sources: [licensing, guide, broadcaster],
+      media: [broadcastImage('chara-JET', '호기', '빨간색과 흰색 몸에 양옆으로 날개가 달린 호기')],
+    },
+    {
+      id: 'wings-dizzy',
+      name: '아리',
+      aliases: ['Dizzy', '디지'],
+      role: '구조 헬리콥터',
+      intro: '분홍 헬리콥터 아리가 친구를 구하러 날아가요.',
+      description: '아리는 머리 위의 날개를 빙빙 돌려 날아요. 위험한 곳에 있는 친구를 구할 때는 구조 줄을 써요.',
+      observe: '아리의 빙빙 도는 날개를 손가락으로 가리켜 볼까요?',
+      related: ['wings-jett', 'wings-paul', 'wings-mira'],
+      sources: [licensing, guide, broadcaster],
+      media: [broadcastImage('chara-DIZZY', '아리', '머리 위에 회전 날개가 있는 분홍 헬리콥터 아리')],
+    },
+    {
+      id: 'wings-donnie',
+      name: '도니',
+      aliases: ['Donnie'],
+      role: '만들기 비행기',
+      intro: '고장 난 물건을 뚝딱 고치는 노란 친구예요.',
+      description: '도니는 공구 상자에서 연장을 꺼내요. 물건을 고치고 친구에게 필요한 것도 만들어요.',
+      observe: '도니의 몸에서 노란 곳을 찾아볼까요?',
+      related: ['wings-jett', 'wings-astra'],
+      sources: [licensing, guide, broadcaster],
+      media: [broadcastImage('chara-DONNY', '도니', '노란 몸과 파란 무늬가 보이는 도니')],
+    },
+    {
+      id: 'wings-jerome',
+      name: '재롬',
+      aliases: ['Jerome', '제롬'],
+      role: '묘기 비행기',
+      intro: '파란 재롬은 하늘에서 멋진 묘기를 보여 줘요.',
+      description: '재롬은 비행 묘기도 잘하고 춤추기도 좋아해요. 호기나 아리가 어려울 때 달려와 도와줘요.',
+      observe: '재롬의 파란 몸에서 노란 부분을 찾아볼까요?',
+      related: ['wings-jett', 'wings-dizzy'],
+      sources: [
+        { label: '슈퍼윙스 공식 재롬 영상', url: 'https://www.youtube.com/watch?v=bsi2MsaGfew' },
+        guide,
+        broadcaster,
+      ],
+      media: [broadcastImage('chara-JEROM', '재롬', '파란 몸에 노란 무늬가 있는 재롬')],
+    },
+    {
+      id: 'wings-mira',
+      name: '미나',
+      aliases: ['Mira'],
+      role: '잠수 비행기',
+      intro: '초록 비행기 미나는 물속에도 쏙 들어가요.',
+      description: '미나는 하늘을 날고 바닷속으로 잠수해요. 물속에서 도움이 필요할 때 호기와 함께 나서요.',
+      observe: '미나의 몸에서 초록색이 어디에 있나요?',
+      related: ['wings-jett', 'wings-dizzy', 'wings-bello'],
+      sources: [
+        { label: '슈퍼윙스 공식 미나 영상', url: 'https://www.youtube.com/watch?v=q1Kazpq-mQo' },
+        guide,
+        broadcaster,
+      ],
+      media: [broadcastImage('chara-MILA', '미나', '초록색과 흰색 몸을 가진 미나')],
+    },
+    {
+      id: 'wings-paul',
+      name: '봉반장',
+      aliases: ['Paul', '폴'],
+      role: '경찰 비행기',
+      intro: '봉반장은 공항을 살피는 경찰 비행기예요.',
+      description: '봉반장은 공항을 돌며 비행기와 짐이 안전한지 살펴요. 문제가 생기면 작은 단서도 잘 찾아요.',
+      observe: '봉반장의 파란색과 흰색은 각각 어디에 있을까요?',
+      related: ['wings-jett', 'wings-dizzy'],
+      sources: [licensing, guide, broadcaster],
+      media: [broadcastImage('chara-POLE', '봉반장', '파란색과 흰색 몸을 가진 경찰 비행기 봉반장')],
+    },
+    {
+      id: 'wings-astra',
+      name: '샛별',
+      aliases: ['Astra', '아스트라'],
+      role: '우주 비행기',
+      intro: '샛별은 별이 반짝이는 우주로 날아가요.',
+      description: '하얀 우주 비행기 샛별은 과학을 좋아해요. 우주에서 궁금한 일이나 어려운 일이 생기면 친구들을 도와줘요.',
+      observe: '샛별의 눈은 무슨 색인가요?',
+      related: ['wings-jett', 'wings-donnie'],
+      sources: [
+        licensing,
+        seasonFour,
+        { label: '스페인 슈퍼윙스 캐릭터 소개', url: 'https://www.superwings.es/personaje/astra_new' },
+      ],
+      media: [{
+        url: 'https://inabooth.io/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Finabooth-prod.firebasestorage.app%2Fproduction%2Fcharacter-files%2F0474ab99-ee5e-4b6c-a0ab-e9f980f56e97.jpg&w=3840',
+        alt: '하얀 몸과 파란 눈을 가진 우주 비행기 샛별',
+        caption: '샛별의 캐릭터 소개 그림',
+        credit: '퍼니플럭스 · 이나부스',
+        sourceUrl: licensing.url,
+      }],
+    },
+    {
+      id: 'wings-bello',
+      name: '주주',
+      aliases: ['Bello', '벨로'],
+      role: '동물을 돕는 비행기',
+      intro: '줄무늬 비행기 주주는 동물과 이야기해요.',
+      description: '주주는 동물 말을 알아들어요. 동물이 무슨 말을 하는지 호기와 아이들에게 알려 줘요.',
+      observe: '주주의 몸에서 얼룩말 같은 줄무늬를 찾아볼까요?',
+      related: ['wings-jett', 'wings-mira'],
+      sources: [
+        { label: '슈퍼윙스 공식 주주 영상', url: 'https://www.youtube.com/watch?v=_UvhkVrEhk8' },
+        guide,
+        broadcaster,
+      ],
+      media: [broadcastImage('chara-BELO', '주주', '얼룩말처럼 줄무늬가 있는 프로펠러 비행기 주주')],
+    },
+  ];
+})();
+  </script>
+  <script>
+globalThis.atlasOctonauts = [
+  {
+    "id": "octonauts-barnacles",
+    "name": "바나클",
+    "aliases": [
+      "바나클 대장",
+      "Barnacles"
+    ],
+    "role": "옥토넛 대장",
+    "intro": "바나클은 옥토넛을 이끄는 북극곰이에요.",
+    "description": "누군가 도움이 필요하면 먼저 달려가요. 쉴 때는 아코디언 연주를 즐겨요.",
+    "observe": "바나클의 작고 둥근 귀를 찾아볼까요?",
+    "related": [
+      "octonauts-kwazii",
+      "octonauts-peso"
+    ],
+    "sources": [
+      {
+        "label": "옥토넛 공식 캐릭터 소개",
+        "url": "https://www.octonauts.com/octonauts.html"
+      },
+      {
+        "label": "씨네21 한국어 배역 정보",
+        "url": "https://cine21.com/movie/info/?movie_id=58570"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://www.octonauts.com/im/barnacles.png",
+        "alt": "바나클 캐릭터 그림",
+        "caption": "바나클",
+        "credit": "옥토넛 공식 사이트 · Meomi (Vicki Wong, Michael Murphy)",
+        "sourceUrl": "https://www.octonauts.com/octonauts.html"
+      }
+    ]
+  },
+  {
+    "id": "octonauts-kwazii",
+    "name": "콰지",
+    "aliases": [
+      "Kwazii"
+    ],
+    "role": "옥토넛 부관",
+    "intro": "콰지는 모험을 좋아하는 주황색 고양이예요.",
+    "description": "예전에는 해적이었어요. 지금은 탐험선을 타고 새로운 곳을 돌아보기를 좋아해요.",
+    "observe": "콰지의 안대는 어느 눈을 가리고 있나요?",
+    "related": [
+      "octonauts-barnacles",
+      "octonauts-tweak"
+    ],
+    "sources": [
+      {
+        "label": "옥토넛 공식 캐릭터 소개",
+        "url": "https://www.octonauts.com/octonauts.html"
+      },
+      {
+        "label": "씨네21 한국어 배역 정보",
+        "url": "https://cine21.com/movie/info/?movie_id=58570"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://www.octonauts.com/im/kwazii.png",
+        "alt": "콰지 캐릭터 그림",
+        "caption": "콰지",
+        "credit": "옥토넛 공식 사이트 · Meomi (Vicki Wong, Michael Murphy)",
+        "sourceUrl": "https://www.octonauts.com/octonauts.html"
+      }
+    ]
+  },
+  {
+    "id": "octonauts-peso",
+    "name": "페이소",
+    "aliases": [
+      "Peso"
+    ],
+    "role": "의료 대원",
+    "intro": "페이소는 다친 친구를 돌봐 주는 펭귄이에요.",
+    "description": "언제든 도울 수 있게 치료 가방을 갖고 다녀요. 다친 곳에 붕대를 잘 감아 줘요.",
+    "observe": "페이소의 부리는 무슨 색인가요?",
+    "related": [
+      "octonauts-barnacles",
+      "octonauts-dashi"
+    ],
+    "sources": [
+      {
+        "label": "옥토넛 공식 캐릭터 소개",
+        "url": "https://www.octonauts.com/octonauts.html"
+      },
+      {
+        "label": "씨네21 한국어 배역 정보",
+        "url": "https://cine21.com/movie/info/?movie_id=58570"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://www.octonauts.com/im/peso.png",
+        "alt": "페이소 캐릭터 그림",
+        "caption": "페이소",
+        "credit": "옥토넛 공식 사이트 · Meomi (Vicki Wong, Michael Murphy)",
+        "sourceUrl": "https://www.octonauts.com/octonauts.html"
+      }
+    ]
+  },
+  {
+    "id": "octonauts-dashi",
+    "name": "대쉬",
+    "aliases": [
+      "대시",
+      "Dashi"
+    ],
+    "role": "조종사와 사진가",
+    "intro": "대쉬는 탐험선을 조종하는 강아지예요.",
+    "description": "옥토포드에서 탐험선이 드나드는 일을 살펴요. 바닷속 생물 사진도 찍어요.",
+    "observe": "대쉬의 귀는 얼굴 옆 어디까지 내려오나요?",
+    "related": [
+      "octonauts-shellington",
+      "octonauts-tweak"
+    ],
+    "sources": [
+      {
+        "label": "옥토넛 공식 캐릭터 소개",
+        "url": "https://www.octonauts.com/octonauts.html"
+      },
+      {
+        "label": "씨네21 한국어 배역 정보",
+        "url": "https://cine21.com/movie/info/?movie_id=58570"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://www.octonauts.com/im/dashi.png",
+        "alt": "대쉬 캐릭터 그림",
+        "caption": "대쉬",
+        "credit": "옥토넛 공식 사이트 · Meomi (Vicki Wong, Michael Murphy)",
+        "sourceUrl": "https://www.octonauts.com/octonauts.html"
+      }
+    ]
+  },
+  {
+    "id": "octonauts-shellington",
+    "name": "셸링턴",
+    "aliases": [
+      "쉘링턴",
+      "Shellington"
+    ],
+    "role": "바다 생물 연구원",
+    "intro": "셸링턴은 바다 생물을 살펴보는 해달이에요.",
+    "description": "바닷속에 직접 나가 생물을 찾아봐요. 실험실에서도 발견한 것을 자세히 살펴요.",
+    "observe": "셸링턴의 얼굴과 몸은 같은 색인가요?",
+    "related": [
+      "octonauts-tunip",
+      "octonauts-inkling"
+    ],
+    "sources": [
+      {
+        "label": "옥토넛 공식 캐릭터 소개",
+        "url": "https://www.octonauts.com/octonauts.html"
+      },
+      {
+        "label": "씨네21 한국어 배역 정보",
+        "url": "https://cine21.com/movie/info/?movie_id=58570"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://www.octonauts.com/im/shellington.png",
+        "alt": "셸링턴 캐릭터 그림",
+        "caption": "셸링턴",
+        "credit": "옥토넛 공식 사이트 · Meomi (Vicki Wong, Michael Murphy)",
+        "sourceUrl": "https://www.octonauts.com/octonauts.html"
+      }
+    ]
+  },
+  {
+    "id": "octonauts-tweak",
+    "name": "트윅",
+    "aliases": [
+      "Tweak"
+    ],
+    "role": "탐험선 정비사",
+    "intro": "트윅은 탐험선을 고치고 만드는 토끼예요.",
+    "description": "옥토포드의 기계가 잘 움직이는지 살펴요. 새로운 기계를 만드는 것도 좋아해요.",
+    "observe": "트윅의 긴 귀는 몇 개 보이나요?",
+    "related": [
+      "octonauts-dashi",
+      "octonauts-kwazii"
+    ],
+    "sources": [
+      {
+        "label": "옥토넛 공식 캐릭터 소개",
+        "url": "https://www.octonauts.com/octonauts.html"
+      },
+      {
+        "label": "씨네21 한국어 배역 정보",
+        "url": "https://cine21.com/movie/info/?movie_id=58570"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://www.octonauts.com/im/tweak.png",
+        "alt": "트윅 캐릭터 그림",
+        "caption": "트윅",
+        "credit": "옥토넛 공식 사이트 · Meomi (Vicki Wong, Michael Murphy)",
+        "sourceUrl": "https://www.octonauts.com/octonauts.html"
+      }
+    ]
+  },
+  {
+    "id": "octonauts-inkling",
+    "name": "잉클링 교수",
+    "aliases": [
+      "잉클링",
+      "Professor Inkling",
+      "Inkling"
+    ],
+    "role": "바다를 연구하는 교수",
+    "intro": "잉클링 교수는 옥토넛을 만든 문어예요.",
+    "description": "바다를 더 많이 알아보고 지키려고 옥토넛을 만들었어요. 옥토포드의 도서관에서 대원들을 도와요.",
+    "observe": "잉클링 교수의 안경알은 어떤 모양인가요?",
+    "related": [
+      "octonauts-shellington",
+      "octonauts-barnacles"
+    ],
+    "sources": [
+      {
+        "label": "옥토넛 공식 캐릭터 소개",
+        "url": "https://www.octonauts.com/octonauts.html"
+      },
+      {
+        "label": "씨네21 한국어 배역 정보",
+        "url": "https://cine21.com/movie/info/?movie_id=58570"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://www.octonauts.com/im/inkling.png",
+        "alt": "잉클링 교수 캐릭터 그림",
+        "caption": "잉클링 교수",
+        "credit": "옥토넛 공식 사이트 · Meomi (Vicki Wong, Michael Murphy)",
+        "sourceUrl": "https://www.octonauts.com/octonauts.html"
+      }
+    ]
+  },
+  {
+    "id": "octonauts-tunip",
+    "name": "튜닙",
+    "aliases": [
+      "Tunip"
+    ],
+    "role": "요리사",
+    "intro": "튜닙은 채소와 동물을 닮은 베지멀이에요.",
+    "description": "옥토포드에서 일을 돕고, 다른 베지멀과 함께 요리해요. 바다에서 나는 해초로 케이크도 만들어요.",
+    "observe": "튜닙의 머리 위에는 무엇이 보이나요?",
+    "related": [
+      "octonauts-shellington",
+      "octonauts-peso"
+    ],
+    "sources": [
+      {
+        "label": "옥토넛 공식 캐릭터 소개",
+        "url": "https://www.octonauts.com/octonauts.html"
+      },
+      {
+        "label": "씨네21 한국어 배역 정보",
+        "url": "https://cine21.com/movie/info/?movie_id=58570"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://www.octonauts.com/im/tunip.png",
+        "alt": "튜닙 캐릭터 그림",
+        "caption": "튜닙",
+        "credit": "옥토넛 공식 사이트 · Meomi (Vicki Wong, Michael Murphy)",
+        "sourceUrl": "https://www.octonauts.com/octonauts.html"
+      }
+    ]
+  }
+];
+  </script>
+  <script>
+{
+  const season = {
+    label: "초이락 헬로카봇 시즌 1 아카이브",
+    url: "https://hellocarbot.choirock.com/archive/season.php?season=1"
+  };
+  const catalog = {
+    label: "초이락 카봇 정규 라인 아카이브",
+    url: "https://hellocarbot.choirock.com/archive/carbot_line.php?line=main"
+  };
+  const video = (label, id) => ({ label, url: "https://www.youtube.com/watch?v=" + id });
+  const cover = (id, title, credit = "헬로카봇 공식 채널") => ({
+    url: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg",
+    alt: title + " 영상 표지",
+    caption: title + " 영상 표지",
+    credit,
+    sourceUrl: video(title, id).url
+  });
+  const episodeOne = video("브라보키즈 시즌 1 · 1화 내 친구! 헬로 카봇", "MaBBbr3Ss78");
+  const episodeFifteen = video("브라보키즈 시즌 1 · 15화 도시의 영웅", "gkuDYScGPmU");
+  const episodeTwentyThree = video("헬로카봇 공식 시즌 1 · 23화 펜타스톰의 탄생", "VKFMFU77axA");
+
+  globalThis.atlasCarbot = [
+    {
+      id: "carbot-chatan",
+      name: "차탄",
+      aliases: ["Chatan"],
+      role: "카봇을 부르는 친구",
+      intro: "큐브를 돌려 카봇을 불러요.",
+      description: "차탄은 초등학교 1학년이에요. 선물로 받은 큐브를 돌리다가 에이스를 만나요. 도움이 필요할 때 카봇 친구들을 불러요.",
+      observe: "차탄은 큐브를 돌리기 전에 어떤 표정을 짓나요?",
+      related: ["carbot-ace", "carbot-hawk"],
+      sources: [season, episodeOne],
+      media: [cover("MaBBbr3Ss78", "시즌 1 · 1화 내 친구! 헬로 카봇", "브라보키즈")]
+    },
+    {
+      id: "carbot-ace",
+      name: "에이스",
+      aliases: ["카봇 에이스", "에이스 레스큐", "Ace"],
+      role: "차탄의 첫 카봇 친구",
+      intro: "차탄이 처음 만난 카봇이에요.",
+      description: "에이스는 자동차에서 로봇으로 변신해요. 15화에서는 에이스 레스큐로 등장해 프론, 댄디와 함께 불이 난 곳으로 달려가요.",
+      observe: "로봇이 되어도 자동차 바퀴가 어디에 남아 있나요?",
+      related: ["carbot-chatan", "carbot-fron", "carbot-pentastorm"],
+      sources: [season, episodeOne, episodeFifteen, video("헬로카봇 공식 시즌 1 · 에이스 짧은 영상", "CKEVLOGplI8")],
+      media: [cover("CKEVLOGplI8", "시즌 1 · 에이스 짧은 영상")]
+    },
+    {
+      id: "carbot-hawk",
+      name: "호크",
+      aliases: ["카봇 호크", "Hawk"],
+      role: "캠핑장에서 만난 카봇",
+      intro: "차탄이 캠핑을 갔을 때 처음 만난 카봇이에요.",
+      description: "차탄네 가족이 캠핑장에 도착했는데, 텐트를 가져오는 차가 공사장에 빠졌어요. 호크는 이 이야기에 처음 나와요. 자동차극장에서는 에이스와 함께 등장해요.",
+      observe: "호크가 자동차에서 로봇으로 바뀔 때, 가장 먼저 움직이는 곳은 어디인가요?",
+      related: ["carbot-chatan", "carbot-ace", "carbot-fron"],
+      sources: [season, video("헬로카봇 공식 시즌 1 · 4화 캠핑장에서 생긴 일", "jnbri_pT184"), video("헬로카봇 공식 시즌 1 · 호크 짧은 영상", "vZTB3gCK73E")],
+      media: [cover("vZTB3gCK73E", "시즌 1 · 호크 짧은 영상")]
+    },
+    {
+      id: "carbot-fron",
+      name: "프론",
+      aliases: ["카봇 프론", "프론 폴리스", "프론 경찰차", "Fron"],
+      role: "경찰차로 변신하는 카봇",
+      intro: "프론 폴리스는 경찰차 모습이에요.",
+      description: "프론은 7화에서 호크와 함께 처음 나와요. 다음 이야기에서는 경찰차로 변신해 차탄과 함께 사고를 내고 도망친 차를 쫓아요.",
+      observe: "어디를 보면 프론이 경찰차라는 걸 알 수 있나요?",
+      related: ["carbot-chatan", "carbot-hawk", "carbot-pentastorm"],
+      sources: [season, video("브라보키즈 시즌 1 · 8화 뺑소니를 잡아라", "9qomRMkGCZw"), video("헬로카봇 공식 시즌 1 · 프론 짧은 영상", "uWBX7OfGqe8")],
+      media: [cover("uWBX7OfGqe8", "시즌 1 · 프론 짧은 영상")]
+    },
+    {
+      id: "carbot-dandy",
+      name: "댄디",
+      aliases: ["카봇 댄디", "댄디 구급차", "댄디 뉴구급차", "댄디 앰뷸런스", "Dandy"],
+      role: "구급차로 변신하는 카봇",
+      intro: "댄디는 힘이 세고 구급차로도 변신해요.",
+      description: "댄디가 처음 나타난 날, 차탄은 사라진 조각상을 찾고 있었어요. 댄디는 차탄과 함께 조각상을 가져간 도둑을 뒤쫓아요.",
+      observe: "댄디가 구급차로 변신하면 지붕 위에 무엇이 보이나요?",
+      related: ["carbot-chatan", "carbot-ace", "carbot-pentastorm"],
+      sources: [season, video("브라보키즈 시즌 1 · 10화 조각상을 지켜라", "fUsLlAhCY8E"), episodeFifteen, catalog],
+      media: [cover("fUsLlAhCY8E", "시즌 1 · 10화 조각상을 지켜라", "브라보키즈")]
+    },
+    {
+      id: "carbot-sky",
+      name: "스카이",
+      aliases: ["카봇 스카이", "스카이 스와트", "스카이 S.W.A.T", "Sky"],
+      role: "특수 경찰차 카봇",
+      intro: "스카이는 차탄과 함께 은행에 가요.",
+      description: "스카이는 특수 경찰차로 변신해요. 첫 등장에서는 태권도를 배우고 싶어 하는 차탄을 만나요. 둘은 은행에 갔다가 강도들과 마주쳐요.",
+      observe: "스카이와 프론의 자동차 모습을 보면 어떤 점이 다른가요?",
+      related: ["carbot-chatan", "carbot-fron", "carbot-pentastorm"],
+      sources: [season, video("브라보키즈 시즌 1 · 16화 은행에서 생긴 일", "nJyv_KVC9Tc"), catalog],
+      media: [cover("nJyv_KVC9Tc", "시즌 1 · 16화 은행에서 생긴 일", "브라보키즈")]
+    },
+    {
+      id: "carbot-storm",
+      name: "스톰",
+      aliases: ["카봇 스톰", "Storm"],
+      role: "펜타스톰의 몸통이 되는 카봇",
+      intro: "커다란 트럭으로 변신하는 카봇이에요.",
+      description: "다른 카봇들이 힘든 순간에 차탄의 큐브가 빛나고 스톰이 처음 나타나요. 스톰이 가운데에 서고 네 친구가 붙으면 펜타스톰이 돼요.",
+      observe: "합체하고 나면 스톰은 몸의 어느 자리에 있나요?",
+      related: ["carbot-chatan", "carbot-pentastorm"],
+      sources: [season, episodeTwentyThree, video("브라보키즈 시즌 1 · 23화 펜타스톰의 탄생", "3boh5c_fKnQ")],
+      media: [cover("VKFMFU77axA", "시즌 1 · 23화 펜타스톰의 탄생")]
+    },
+    {
+      id: "carbot-pentastorm",
+      name: "펜타스톰",
+      aliases: ["펜타 스톰", "PentaStorm", "Penta Storm"],
+      role: "다섯 카봇이 모인 합체 로봇",
+      intro: "카봇 친구 다섯이 힘을 모아 하나가 돼요.",
+      description: "스톰에 에이스, 프론, 댄디, 스카이가 붙으면 펜타스톰이 돼요. 23화에서 처음 합체하고, 마지막 화에서는 하늘에서 떨어지는 운석을 막아요.",
+      observe: "펜타스톰의 양팔과 양발에 각각 어떤 카봇이 붙는지 찾아볼까요?",
+      related: ["carbot-storm", "carbot-ace", "carbot-fron", "carbot-dandy", "carbot-sky"],
+      sources: [season, episodeTwentyThree, video("헬로카봇 공식 시즌 1 · 펜타스톰 짧은 영상", "m2vuy5569PI")],
+      media: [cover("m2vuy5569PI", "시즌 1 · 펜타스톰 짧은 영상")]
+    }
+  ];
+}
+  </script>
+  <script>
+globalThis.atlasWiki = {
+  "wings-jett": {
+    "description": "호기는 세계 곳곳의 어린이에게 택배를 전하는 빨간 비행기예요. 서둘러야 할 때는 등에 달린 부스터를 켜고 더 빠르게 날아요.",
+    "sources": [
+      {
+        "label": "나무위키 · 호기(출동! 슈퍼윙스)",
+        "url": "https://namu.wiki/w/%ED%98%B8%EA%B8%B0(%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4)"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/gnqzWOikoN0-tL6h5THiiJT_7CHb0-bFIs32Xq6ZK7uhVyO9MmhdPSYigs-0Y7Id7lVEp5uLNWB1nOD7AAMt1pqXd9FOZHz853kjk5Z_fxhGQRzCmJYxnC0j6ZHP5VOchhThr9KK6KBC2QuzGJ3bzw.webp",
+        "alt": "호기 캐릭터 그림",
+        "caption": "호기 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/gnqzWOikoN0-tL6h5THiiJT_7CHb0-bFIs32Xq6ZK7uhVyO9MmhdPSYigs-0Y7Id7lVEp5uLNWB1nOD7AAMt1pqXd9FOZHz853kjk5Z_fxhGQRzCmJYxnC0j6ZHP5VOchhThr9KK6KBC2QuzGJ3bzw.webp"
+      }
+    ]
+  },
+  "wings-dizzy": {
+    "description": "아리는 위급한 순간에도 침착한 구조 헬리콥터예요. 구조용 밧줄로 친구들을 구하고, 조이와 로키가 있는 구조팀을 이끌어요.",
+    "sources": [
+      {
+        "label": "나무위키 · 아리(출동! 슈퍼윙스)",
+        "url": "https://namu.wiki/w/%EC%95%84%EB%A6%AC(%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4)"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/nSJuZJDCiis_SkHhhwunLJ-Aeq-UIexHUG0ZhFBl4Zz2mY8kLsvqrqrQsDm9GQRCwZInft532I64fGPNrGD33HGiT9ZR9EjLSykF94VPwGdhTdIjf1zhJG3A3d2zTA8cZE3kYxauaORTDwxGbAeTyg.webp",
+        "alt": "아리 캐릭터 그림",
+        "caption": "아리 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/nSJuZJDCiis_SkHhhwunLJ-Aeq-UIexHUG0ZhFBl4Zz2mY8kLsvqrqrQsDm9GQRCwZInft532I64fGPNrGD33HGiT9ZR9EjLSykF94VPwGdhTdIjf1zhJG3A3d2zTA8cZE3kYxauaORTDwxGbAeTyg.webp"
+      }
+    ]
+  },
+  "wings-donnie": {
+    "description": "도니는 공구 상자를 들고 다니는 노란 비행기예요. 고장 난 공항 시설을 고치고 친구들과 함께 필요한 장비를 만들어요.",
+    "sources": [
+      {
+        "label": "나무위키 · 도니(출동! 슈퍼윙스)",
+        "url": "https://namu.wiki/w/%EB%8F%84%EB%8B%88(%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4)"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/10fr8Mb3__7EzsRAnAtdkWLuJoFWloCdFqRVxAdV2SSSquz8JZsvZS8PqkI4p0XtAmmXDU3JrTt2ew3XyX-2VzHU2WouXHjQV-s3-4yDyX2OeF6-ka0QTYsVwOhfZVNDKzLLDsFdo-yWyTReGCAkgg.webp",
+        "alt": "도니 캐릭터 그림",
+        "caption": "도니 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/10fr8Mb3__7EzsRAnAtdkWLuJoFWloCdFqRVxAdV2SSSquz8JZsvZS8PqkI4p0XtAmmXDU3JrTt2ew3XyX-2VzHU2WouXHjQV-s3-4yDyX2OeF6-ka0QTYsVwOhfZVNDKzLLDsFdo-yWyTReGCAkgg.webp"
+      }
+    ]
+  },
+  "wings-jerome": {
+    "description": "재롬은 빠르게 날며 공중 묘기를 부리고 춤을 잘 춰요. 호기와는 누가 더 잘하는지 겨루기도 하는 친한 친구예요.",
+    "sources": [
+      {
+        "label": "나무위키 · 재롬",
+        "url": "https://namu.wiki/w/%EC%9E%AC%EB%A1%AC"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/o-6BED2g-k1XenPSpmU7uGLRKDtzNM0iVyn9B2A71dUn_DMhJ698b0zU_PtGpkK5weghhzcbda5OG6rDAnkgaJdno0ws1Z16tE0r_snofekj-_JjXioO5FNjDaGeSW-4zU33d9Iq66nq8tZB6lq_7g.webp",
+        "alt": "재롬 캐릭터 그림",
+        "caption": "재롬 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/o-6BED2g-k1XenPSpmU7uGLRKDtzNM0iVyn9B2A71dUn_DMhJ698b0zU_PtGpkK5weghhzcbda5OG6rDAnkgaJdno0ws1Z16tE0r_snofekj-_JjXioO5FNjDaGeSW-4zU33d9Iq66nq8tZB6lq_7g.webp"
+      }
+    ]
+  },
+  "wings-mira": {
+    "description": "미나는 하늘을 날다가 물속으로 잠수할 수 있어요. 아쿠아팀의 누피, 해리와 함께 물에서 어려움에 처한 친구를 도와요.",
+    "sources": [
+      {
+        "label": "나무위키 · 미나(출동! 슈퍼윙스)",
+        "url": "https://namu.wiki/w/%EB%AF%B8%EB%82%98(%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4)"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/7jaSvvJj_X9zsmeUgi8Ou1QHJQxN97elBCNFJR2ZJ0ZpVT-o6RifOklwbDFOZvkb9gMQIBuDhLscEPRRGyRXxYSlsKwduOwnt9uFwjtBwo7X19QBo6ciG5ybqaxNvY67NMBDMnhH87u83RS8IeB9dg.webp",
+        "alt": "미나 캐릭터 그림",
+        "caption": "미나 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/7jaSvvJj_X9zsmeUgi8Ou1QHJQxN97elBCNFJR2ZJ0ZpVT-o6RifOklwbDFOZvkb9gMQIBuDhLscEPRRGyRXxYSlsKwduOwnt9uFwjtBwo7X19QBo6ciG5ybqaxNvY67NMBDMnhH87u83RS8IeB9dg.webp"
+      }
+    ]
+  },
+  "wings-paul": {
+    "description": "봉반장은 교통을 정리하는 경찰 비행기예요. 무슨 일이 생기면 단서를 모아 무슨 일이 있었는지 알아내요.",
+    "sources": [
+      {
+        "label": "나무위키 · 출동! 슈퍼윙스/등장인물의 봉반장",
+        "url": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-2"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/C2NKhMUAsxZqw-oZZrPReGnX0IniCFxQr8eMfMz0xPzb5Z_4SNaITyxs0MSXTlNm-dWjQwfWf7iEHpfb3wkle1YE1exCNIOt3-cz9sEeLriFHtBbeuU9LN5dhNZ3oSD-wCiANZOMmr3R4tjOyzgkzg.webp",
+        "alt": "봉반장 캐릭터 그림",
+        "caption": "봉반장 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/C2NKhMUAsxZqw-oZZrPReGnX0IniCFxQr8eMfMz0xPzb5Z_4SNaITyxs0MSXTlNm-dWjQwfWf7iEHpfb3wkle1YE1exCNIOt3-cz9sEeLriFHtBbeuU9LN5dhNZ3oSD-wCiANZOMmr3R4tjOyzgkzg.webp"
+      }
+    ]
+  },
+  "wings-astra": {
+    "description": "샛별은 우주까지 날아가는 비행기예요. 갤럭시팀에는 우주선 한별과 커다란 우주 본부 로버도 있어요.",
+    "sources": [
+      {
+        "label": "나무위키 · 샛별(출동! 슈퍼윙스)",
+        "url": "https://namu.wiki/w/%EC%83%9B%EB%B3%84(%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4)"
+      },
+      {
+        "label": "나무위키 · 갤럭시팀 등장인물",
+        "url": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-4"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/_PTn9e7cCgLfFgTIV-Aqe0bXCeavztpssY7P4Sht7xN-65uR-JXKYKUEBYHVDjuzhsJdeXqe1cR7oKCEIPabzOCKD88ayXbQdJ-41YFY-Lsp7sIFT3EGpwGoeMjWTXOjNdXttjiE4pGSa1cB3xnpMQ.webp",
+        "alt": "샛별 캐릭터 그림",
+        "caption": "샛별 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/_PTn9e7cCgLfFgTIV-Aqe0bXCeavztpssY7P4Sht7xN-65uR-JXKYKUEBYHVDjuzhsJdeXqe1cR7oKCEIPabzOCKD88ayXbQdJ-41YFY-Lsp7sIFT3EGpwGoeMjWTXOjNdXttjiE4pGSa1cB3xnpMQ.webp"
+      }
+    ]
+  },
+  "wings-bello": {
+    "description": "주주는 앞쪽에 프로펠러가 달린 얼룩말 무늬 비행기예요. 동물과 말이 통하는 특별한 재주가 있어요.",
+    "sources": [
+      {
+        "label": "나무위키 · 출동! 슈퍼윙스/등장인물의 주주",
+        "url": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-2"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/V9JHx9xBR3dve2hLGJm5qdsjriMlL7n2ek7FpI-64dbI1D7nRusPqYz6mPVZTFQkNPywwwAd9MXPsvyp8PSFiv7VkGXbbnHB7SF5kSeoX97mjsnySQp4fa1_lN5z6JN5TaY2sMDTtW-HdeJ4a3TwiQ.webp",
+        "alt": "주주 캐릭터 그림",
+        "caption": "주주 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/V9JHx9xBR3dve2hLGJm5qdsjriMlL7n2ek7FpI-64dbI1D7nRusPqYz6mPVZTFQkNPywwwAd9MXPsvyp8PSFiv7VkGXbbnHB7SF5kSeoX97mjsnySQp4fa1_lN5z6JN5TaY2sMDTtW-HdeJ4a3TwiQ.webp"
+      }
+    ]
+  },
+  "octonauts-barnacles": {
+    "description": "바나클은 바닷속 기지 옥토포드에서 대원들을 이끄는 북극곰이에요. 탐험선을 능숙하게 몰고, 범고래에게 아코디언을 연주해 주기도 해요.",
+    "sources": [
+      {
+        "label": "나무위키 · 바나클",
+        "url": "https://namu.wiki/w/%EB%B0%94%EB%82%98%ED%81%B4"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/rRabgepWC5D95gt68TIVHNBKZg3JBeqxADTfXhlIPeS1E6kMKZZNZtK5yHANDc8hyg0LESLYsyaaaaWszOvwiB7crXyU_zWsqLhdLag1kzvfVhRn0FJwjYbSRIVmp95Gs-LSPqUbKZblTNQ4NMubTA.webp",
+        "alt": "바나클 애니메이션판",
+        "caption": "바나클 애니메이션판",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/rRabgepWC5D95gt68TIVHNBKZg3JBeqxADTfXhlIPeS1E6kMKZZNZtK5yHANDc8hyg0LESLYsyaaaaWszOvwiB7crXyU_zWsqLhdLag1kzvfVhRn0FJwjYbSRIVmp95Gs-LSPqUbKZblTNQ4NMubTA.webp"
+      }
+    ]
+  },
+  "octonauts-kwazii": {
+    "description": "콰지는 한때 해적이었던 고양이로, 지금은 바나클 대장을 돕는 부관이에요. 새로운 곳에 도착하면 다른 대원들보다 먼저 바다로 뛰어들곤 해요.",
+    "sources": [
+      {
+        "label": "나무위키 · 콰지",
+        "url": "https://namu.wiki/w/%EC%BD%B0%EC%A7%80"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/SK0bR4jK0zYg8J78yPYxaWZYWkJMl_RIPU0tbRYf8KHFLl36KnAY0eDi3CVp6oYs98ILvlJ9ePRKS9vl2dD7IUyg_fYrAKl3-LYUYgmXdUUpsIr7BlGoJyDWhtMA8Hsl4CYwynHjSkt6TqMAvfhZtA.webp",
+        "alt": "콰지 애니메이션판",
+        "caption": "콰지 애니메이션판",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/SK0bR4jK0zYg8J78yPYxaWZYWkJMl_RIPU0tbRYf8KHFLl36KnAY0eDi3CVp6oYs98ILvlJ9ePRKS9vl2dD7IUyg_fYrAKl3-LYUYgmXdUUpsIr7BlGoJyDWhtMA8Hsl4CYwynHjSkt6TqMAvfhZtA.webp"
+      }
+    ]
+  },
+  "octonauts-peso": {
+    "description": "페이소는 다친 바다 동물을 치료하는 펭귄이에요. 구급 상자를 늘 챙기고 치료를 잘 받은 친구에게는 튼튼 스티커를 붙여 줘요.",
+    "sources": [
+      {
+        "label": "나무위키 · 페이소",
+        "url": "https://namu.wiki/w/%ED%8E%98%EC%9D%B4%EC%86%8C"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/uagbLtr6lkt7Ly92DH9kc9hQ1wPffybBURoy_YNF95gDnvHFH-Ks87y-qPjOiOdMFDD6_PXCXV9wZhRP-h_KHn2vYlhw2vDj4K7Ktrz6HDl4Tdz-Q8XAUB0Ohb0Q7gDh62a6lUCDERN0wIgwI6mgyQ.webp",
+        "alt": "페이소 애니메이션판",
+        "caption": "페이소 애니메이션판",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/uagbLtr6lkt7Ly92DH9kc9hQ1wPffybBURoy_YNF95gDnvHFH-Ks87y-qPjOiOdMFDD6_PXCXV9wZhRP-h_KHn2vYlhw2vDj4K7Ktrz6HDl4Tdz-Q8XAUB0Ohb0Q7gDh62a6lUCDERN0wIgwI6mgyQ.webp"
+      }
+    ]
+  },
+  "octonauts-dashi": {
+    "description": "대쉬는 귀가 늘어진 닥스훈트예요. 옥토포드 조종실에서 연락을 맡고 주변을 살펴요. 밖으로 나가 바다 생물의 사진도 찍어요.",
+    "sources": [
+      {
+        "label": "나무위키 · 대쉬(바다 탐험대 옥토넛)",
+        "url": "https://namu.wiki/w/%EB%8C%80%EC%89%AC(%EB%B0%94%EB%8B%A4%20%ED%83%90%ED%97%98%EB%8C%80%20%EC%98%A5%ED%86%A0%EB%84%9B)"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/JiIwM9daET-O46htdWEryYJ3c6Hbzq22ItNabsxCcMN5M_-PJr-8dQhHSypPASc9OS7x1rzG-KhL3H6ccoAFBRsaP5RLYOx3D5_gaOQ9StXazDSgvC86NyJ1rfopYDsgo-0TiE58-JCoW9Lr7PhPuQ.webp",
+        "alt": "대쉬 애니메이션판",
+        "caption": "대쉬 애니메이션판",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/JiIwM9daET-O46htdWEryYJ3c6Hbzq22ItNabsxCcMN5M_-PJr-8dQhHSypPASc9OS7x1rzG-KhL3H6ccoAFBRsaP5RLYOx3D5_gaOQ9StXazDSgvC86NyJ1rfopYDsgo-0TiE58-JCoW9Lr7PhPuQ.webp"
+      }
+    ]
+  },
+  "octonauts-shellington": {
+    "description": "셸링턴은 바다 생물을 연구하는 해달이에요. 옥토포드에서 베지멀의 알을 처음 발견해 돌봤고, 베지멀의 말도 알아들어요.",
+    "sources": [
+      {
+        "label": "나무위키 · 셸링턴",
+        "url": "https://namu.wiki/w/%EC%85%B8%EB%A7%81%ED%84%B4"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/DL3hFc5goK0o5zRpzBHuU2jcwDafm03YyBipjMuhK4SrOG1D5nhwnCqzIVX4RORnMxkKiR13d0TWAwE2jEhsBYRvxNflw1TgTQBoBHBrYDJa9HWG-OAmOa7vCfK_Ki8K7NhXXGtovSHpbKqv1NFR_Q.webp",
+        "alt": "셸링턴 애니메이션판",
+        "caption": "셸링턴 애니메이션판",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/DL3hFc5goK0o5zRpzBHuU2jcwDafm03YyBipjMuhK4SrOG1D5nhwnCqzIVX4RORnMxkKiR13d0TWAwE2jEhsBYRvxNflw1TgTQBoBHBrYDJa9HWG-OAmOa7vCfK_Ki8K7NhXXGtovSHpbKqv1NFR_Q.webp"
+      }
+    ]
+  },
+  "octonauts-tweak": {
+    "description": "트윅은 옥토포드와 탐험선을 만든 초록색 토끼예요. 기계를 고치고, 임무에 맞는 장비를 미리 준비해 줘요.",
+    "sources": [
+      {
+        "label": "나무위키 · 트윅(바다 탐험대 옥토넛)",
+        "url": "https://namu.wiki/w/%ED%8A%B8%EC%9C%85(%EB%B0%94%EB%8B%A4%20%ED%83%90%ED%97%98%EB%8C%80%20%EC%98%A5%ED%86%A0%EB%84%9B)"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/5T3k0-Laca8Gh6uREGJ4WU4gyTEEKhepgsExh9DhMfO3WAybfUpOTDbrMZzuHNupw_Yfoxaln1GHyeFs0j9QL8N2zFMKduAPuBGOmrq1cCtk4reymTozDpMrghkXk5EHbQ1XhyTi6-e98EE-NAd66A.webp",
+        "alt": "트윅 애니메이션판",
+        "caption": "트윅 애니메이션판",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/5T3k0-Laca8Gh6uREGJ4WU4gyTEEKhepgsExh9DhMfO3WAybfUpOTDbrMZzuHNupw_Yfoxaln1GHyeFs0j9QL8N2zFMKduAPuBGOmrq1cCtk4reymTozDpMrghkXk5EHbQ1XhyTi6-e98EE-NAd66A.webp"
+      }
+    ]
+  },
+  "octonauts-inkling": {
+    "description": "잉클링 교수는 바다 생물을 연구하고 지키려고 옥토넛을 만든 덤보문어예요. 옥토포드 도서관에서 대원들을 도와줘요.",
+    "sources": [
+      {
+        "label": "나무위키 · 잉클링(바다 탐험대 옥토넛)",
+        "url": "https://namu.wiki/w/%EC%9E%89%ED%81%B4%EB%A7%81(%EB%B0%94%EB%8B%A4%20%ED%83%90%ED%97%98%EB%8C%80%20%EC%98%A5%ED%86%A0%EB%84%9B)"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/Qaa_CfttMXecDl67cBefJnkJn0eKD_cm2wufcxJN9cukYYSaQsJmZCyD93VGAhjEJnbp54hrC5BGJCME5lWImpWXmMEJMVlJbVq8CieleoSNgAHZZ7lyGOaqqzcvETzPcbeyel327c4__YpT4A6zGw.webp",
+        "alt": "잉클링 교수 애니메이션판",
+        "caption": "잉클링 교수 애니메이션판",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/Qaa_CfttMXecDl67cBefJnkJn0eKD_cm2wufcxJN9cukYYSaQsJmZCyD93VGAhjEJnbp54hrC5BGJCME5lWImpWXmMEJMVlJbVq8CieleoSNgAHZZ7lyGOaqqzcvETzPcbeyel327c4__YpT4A6zGw.webp"
+      }
+    ]
+  },
+  "octonauts-tunip": {
+    "description": "튜닙은 머리가 순무를 닮고 꼬리가 참치처럼 생긴 베지멀이에요. 베지멀 친구들과 옥토포드에서 요리하고 해초 케이크나 물고기 과자를 만들어요.",
+    "sources": [
+      {
+        "label": "나무위키 · 베지멀의 튜닙",
+        "url": "https://namu.wiki/w/%EB%B2%A0%EC%A7%80%EB%A9%80#s-2.1"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/y23RYMBP-pkD8fYHL0C5LRPcTfCqcj5ZLqDcBdtLc6Ho6DFGVUvqEACPseqsupleDxFCITa0LQNc1OYy57DGI0tTM8ft7rkitQAzb3VLMYC8ZXT6u1xnOUecfDHYkD9qQAhaOsSNTlfjHuTtsMlyMw.webp",
+        "alt": "튜닙 애니메이션판",
+        "caption": "튜닙 애니메이션판",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/y23RYMBP-pkD8fYHL0C5LRPcTfCqcj5ZLqDcBdtLc6Ho6DFGVUvqEACPseqsupleDxFCITa0LQNc1OYy57DGI0tTM8ft7rkitQAzb3VLMYC8ZXT6u1xnOUecfDHYkD9qQAhaOsSNTlfjHuTtsMlyMw.webp"
+      }
+    ]
+  },
+  "carbot-chatan": {
+    "description": "차탄은 초등학교 1학년이에요. 남극에 계신 할아버지가 보내 준 큐브를 돌리다가 빨간 차로 나타난 에이스를 처음 만나요.",
+    "sources": [
+      {
+        "label": "나무위키 · 차탄(헬로카봇)",
+        "url": "https://namu.wiki/w/%EC%B0%A8%ED%83%84(%ED%97%AC%EB%A1%9C%EC%B9%B4%EB%B4%87)"
+      },
+      {
+        "label": "나무위키 · 차탄과 에이스의 첫 만남",
+        "url": "https://namu.wiki/w/%EC%B0%A8%ED%83%84(%ED%97%AC%EB%A1%9C%EC%B9%B4%EB%B4%87)/%EC%9E%91%EC%A4%91%20%ED%96%89%EC%A0%81#s-2.1"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/Cjn98c1Ui090m43OLrA1WvPFGXRurFMpmztHtvqxBWwr0M6lM5JX-P_vhq3LVqf_iAsYZYq3V9QH30yeJis9U9ELxePiQF3B7IIoQAPcfvmbm7roN0ORef43ux0XKURLTyPn6QM7V_jQRyUQq3d-JA.webp",
+        "alt": "시즌 9 · 차탄 캐릭터 그림",
+        "caption": "시즌 9 · 차탄 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/Cjn98c1Ui090m43OLrA1WvPFGXRurFMpmztHtvqxBWwr0M6lM5JX-P_vhq3LVqf_iAsYZYq3V9QH30yeJis9U9ELxePiQF3B7IIoQAPcfvmbm7roN0ORef43ux0XKURLTyPn6QM7V_jQRyUQq3d-JA.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/kyPKlmuNgxeSSD236esLzL0QDwKRgJNpCKRmV8ci2wsdk67IZBKS3dvY1mt6GawFyIusvOPv2zl3avFORZFFf2ay33beu7ucTsBMp5UqdUkj71s1lkBTpSl-vUmSFUZgeJxa_WtqLn2oUsNb1ab56g.webp",
+        "alt": "시즌 1 · 차탄과 에이스의 첫 만남",
+        "caption": "시즌 1 · 차탄과 에이스의 첫 만남",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/kyPKlmuNgxeSSD236esLzL0QDwKRgJNpCKRmV8ci2wsdk67IZBKS3dvY1mt6GawFyIusvOPv2zl3avFORZFFf2ay33beu7ucTsBMp5UqdUkj71s1lkBTpSl-vUmSFUZgeJxa_WtqLn2oUsNb1ab56g.webp"
+      }
+    ]
+  },
+  "carbot-ace": {
+    "description": "에이스는 차탄이 처음 만난 카봇이에요. 빨간 싼타페에서 로봇으로 바뀌고, 구조 임무에서는 에이스 레스큐라는 소방차 모습으로 변신해요.",
+    "sources": [
+      {
+        "label": "나무위키 · 카봇 에이스",
+        "url": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20%EC%97%90%EC%9D%B4%EC%8A%A4"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/DeXecPrsICoz9tdU2lPlmsqC-EoTvq_mGhToGZEybw719weBcrnNGpRgUNOjB8e4tRgB5-ipWCkHaSw5kFmWdBvzu0zBrj_n9-B9_tkXb5qj1cHw8KByKOj0eRCbWExMyutF3EdXcrS_laHNp2yx3A.webp",
+        "alt": "시즌 1 · 에이스 로봇 모습",
+        "caption": "시즌 1 · 에이스 로봇 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/DeXecPrsICoz9tdU2lPlmsqC-EoTvq_mGhToGZEybw719weBcrnNGpRgUNOjB8e4tRgB5-ipWCkHaSw5kFmWdBvzu0zBrj_n9-B9_tkXb5qj1cHw8KByKOj0eRCbWExMyutF3EdXcrS_laHNp2yx3A.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/W0TVV4C_z9YDMQTfFqGqEawIy5TQXj_tfvC-cF13i6IcwPp-WLvH1uqqfpgsT7Nqkl_YMMt4h4tOB7c3aLOn8kZhBv8ol8s1JkFaJzGdT38v7hhkM2UbkzXQ9NA4yu9QGIo7H47tl6vJUT90hZygJg.webp",
+        "alt": "시즌 1 · 에이스 자동차 모습",
+        "caption": "시즌 1 · 에이스 자동차 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/W0TVV4C_z9YDMQTfFqGqEawIy5TQXj_tfvC-cF13i6IcwPp-WLvH1uqqfpgsT7Nqkl_YMMt4h4tOB7c3aLOn8kZhBv8ol8s1JkFaJzGdT38v7hhkM2UbkzXQ9NA4yu9QGIo7H47tl6vJUT90hZygJg.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/dkiAHmuzlhWxhLAvoNCWfD7WzdSB5p_7MZsBQ1sa7u3SQQ8-ud7Ynk0SHSmsZ6LLLIpErZoXXl0UIgYCvT3UjebiHxzvwF-MLtXuWumErmJ7SyLO5Qla523_K67qTIG3zDeFtkm2dc0Z64iZyCrnzQ.webp",
+        "alt": "시즌 1 · 에이스 레스큐 소방차 모습",
+        "caption": "시즌 1 · 에이스 레스큐 소방차 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/dkiAHmuzlhWxhLAvoNCWfD7WzdSB5p_7MZsBQ1sa7u3SQQ8-ud7Ynk0SHSmsZ6LLLIpErZoXXl0UIgYCvT3UjebiHxzvwF-MLtXuWumErmJ7SyLO5Qla523_K67qTIG3zDeFtkm2dc0Z64iZyCrnzQ.webp"
+      }
+    ]
+  },
+  "carbot-hawk": {
+    "description": "호크는 차탄네 가족이 캠핑을 떠난 이야기에서 처음 나와요. 짙은 파란색 그랜저에서 로봇으로 변신하고, 주변을 꼼꼼히 살펴서 숨은 것도 잘 찾아요.",
+    "sources": [
+      {
+        "label": "나무위키 · 카봇 호크",
+        "url": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20%ED%98%B8%ED%81%AC"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/7aU6UyyG7-ZbclEUam7dvGOfeuoYU9NQWSBljYQhN72zA9lYpld8B7Ofd86zzGaywt_oHQk_SFYEC6UMcLBFRhQPYM1wPKNQ6PqEXnxbEwG0Jl2N3UyfpRC3iWoEwpBroXR5EmbbV1ShgdWZzgtx3w.webp",
+        "alt": "시즌 1 · 호크 로봇 모습",
+        "caption": "시즌 1 · 호크 로봇 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/7aU6UyyG7-ZbclEUam7dvGOfeuoYU9NQWSBljYQhN72zA9lYpld8B7Ofd86zzGaywt_oHQk_SFYEC6UMcLBFRhQPYM1wPKNQ6PqEXnxbEwG0Jl2N3UyfpRC3iWoEwpBroXR5EmbbV1ShgdWZzgtx3w.webp"
+      }
+    ]
+  },
+  "carbot-fron": {
+    "description": "프론은 아반떼에서 로봇이나 경찰차로 변신해요. 고장 난 물건을 잘 고치고, 친구들을 스페인어로 친구라는 뜻인 ‘아미고’라고 불러요.",
+    "sources": [
+      {
+        "label": "나무위키 · 카봇 프론",
+        "url": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20%ED%94%84%EB%A1%A0"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/ZRSyrKHeYBfXwTCCHJCkstuN0PdaJLlDsDmsAZHTrR2G1YfKFcKLtw5VzbvEYfXGzRVUK_uvFuHYzWZGcDwwtWP3p9fNb0SloVwV7jwHn1LrPg7vNbfTavwZCU9yfaSJyVK834wlpIKuvMsk9dw4IQ.webp",
+        "alt": "시즌 1 · 프론 로봇 모습",
+        "caption": "시즌 1 · 프론 로봇 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/ZRSyrKHeYBfXwTCCHJCkstuN0PdaJLlDsDmsAZHTrR2G1YfKFcKLtw5VzbvEYfXGzRVUK_uvFuHYzWZGcDwwtWP3p9fNb0SloVwV7jwHn1LrPg7vNbfTavwZCU9yfaSJyVK834wlpIKuvMsk9dw4IQ.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/YbYlSY1lYK4PdVttBRvLKFAHHmz-Yjcb-x1Y88LD42Iem9kMJnaJIoddK-Kr0NarVhIE8RRRsyGcSaCCKDTQsZVWwLSD4FGoRBaXy2bA3vq0SI4js12LdKFxKZfbIGyCuiTdMLdv-wm_sapiPW14rg.webp",
+        "alt": "시즌 1 · 프론 경찰차 모습",
+        "caption": "시즌 1 · 프론 경찰차 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/YbYlSY1lYK4PdVttBRvLKFAHHmz-Yjcb-x1Y88LD42Iem9kMJnaJIoddK-Kr0NarVhIE8RRRsyGcSaCCKDTQsZVWwLSD4FGoRBaXy2bA3vq0SI4js12LdKFxKZfbIGyCuiTdMLdv-wm_sapiPW14rg.webp"
+      }
+    ]
+  },
+  "carbot-dandy": {
+    "description": "댄디는 커다란 스타렉스에서 로봇이나 119 구급차로 변신해요. 힘이 세고 다른 카봇에게 에너지를 나눠 줄 수 있어요.",
+    "sources": [
+      {
+        "label": "나무위키 · 카봇 댄디",
+        "url": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20%EB%8C%84%EB%94%94"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/L5RzCpBQTAa4iJmHFHZCPK0JuYBXlREa2kqk5PuGnqnXA-x4Q4mH0SoWEihnwsCBw3vLFS0J---zw0o5Sj1q9fQdfrLHz_6e_zeU839_1jSQSlAphTsTTTZtxv08X9j4GAqa2Dewp3Z9TslC4BG4dA.webp",
+        "alt": "시즌 1 · 댄디 로봇 모습",
+        "caption": "시즌 1 · 댄디 로봇 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/L5RzCpBQTAa4iJmHFHZCPK0JuYBXlREa2kqk5PuGnqnXA-x4Q4mH0SoWEihnwsCBw3vLFS0J---zw0o5Sj1q9fQdfrLHz_6e_zeU839_1jSQSlAphTsTTTZtxv08X9j4GAqa2Dewp3Z9TslC4BG4dA.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/dZLrNZA-0Ijbcg4lTPug9akwUV___4KhQ_3_8C5jvQFsgaWz9_9rKxJKjk_7mVa-mOTenehP13wQF8QiA1S5S9NhCxu9fMbhB-J23-aE-bIDX1Qq9lXxYee7ExW-a43jAsCyeSyVcqbhcNkWlvVPng.webp",
+        "alt": "시즌 1 · 댄디 구급차 모습",
+        "caption": "시즌 1 · 댄디 구급차 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/dZLrNZA-0Ijbcg4lTPug9akwUV___4KhQ_3_8C5jvQFsgaWz9_9rKxJKjk_7mVa-mOTenehP13wQF8QiA1S5S9NhCxu9fMbhB-J23-aE-bIDX1Qq9lXxYee7ExW-a43jAsCyeSyVcqbhcNkWlvVPng.webp"
+      }
+    ]
+  },
+  "carbot-sky": {
+    "description": "스카이는 벨로스터에서 로봇이나 특수 경찰차로 변신해요. 프론과 함께 펜타스톰의 팔을 맡고, 그중 스카이는 왼팔이 돼요.",
+    "sources": [
+      {
+        "label": "나무위키 · 카봇 스카이",
+        "url": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20%EC%8A%A4%EC%B9%B4%EC%9D%B4"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/e-7VF6gkyB1rPG4Fm8_wmvKjA0V0sdHwxbGdC3ULfB0Gnbt-2MP9_AURALRIancH_OGF_spyTGS1SNeN21-AWn02jPTMkHb-6WseKQM-0xqu2xPmhDdzxYjnnj1LUrRRi_8qCU95F17qfg84v_SWTQ.webp",
+        "alt": "시즌 1 · 스카이 로봇 모습",
+        "caption": "시즌 1 · 스카이 로봇 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/e-7VF6gkyB1rPG4Fm8_wmvKjA0V0sdHwxbGdC3ULfB0Gnbt-2MP9_AURALRIancH_OGF_spyTGS1SNeN21-AWn02jPTMkHb-6WseKQM-0xqu2xPmhDdzxYjnnj1LUrRRi_8qCU95F17qfg84v_SWTQ.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/Y3vZhygdWr6QZsDKs0de9gF4BgIgC95NSaHXzCdpL3ECWbyjUCT-E3doTUxpjVlu1WS5EXjWc6qouJTlczHE2x1UdPhvoVZsNDzxk5E4UwSqAqK612khTPlTTn8F4yczUuufKsfQN_bPc2MmukpE4g.webp",
+        "alt": "시즌 1 · 스카이 특수 경찰차 모습",
+        "caption": "시즌 1 · 스카이 특수 경찰차 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/Y3vZhygdWr6QZsDKs0de9gF4BgIgC95NSaHXzCdpL3ECWbyjUCT-E3doTUxpjVlu1WS5EXjWc6qouJTlczHE2x1UdPhvoVZsNDzxk5E4UwSqAqK612khTPlTTn8F4yczUuufKsfQN_bPc2MmukpE4g.webp"
+      }
+    ]
+  },
+  "carbot-storm": {
+    "description": "스톰은 커다란 덤프트럭에서 로봇으로 변신해요. 다른 카봇 네 대와 합체할 때는 가운데에서 펜타스톰의 몸통이 돼요.",
+    "sources": [
+      {
+        "label": "나무위키 · 카봇 스톰",
+        "url": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20%EC%8A%A4%ED%86%B0"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/ym9eYQL2dB9eqzPu42wTVzNbmmXNna_zXj-DuYz-CnQ1H0ZihQMApeAoDZ5-aYVWQyvOkoJF5NKFNQkRECfsKoj-Ur9k87XLPD0_H4UDks281vCwjqHTCv5Wrffjxx72lxa5ZEijXbXMtak188gqjQ.webp",
+        "alt": "시즌 1 · 스톰 로봇 모습",
+        "caption": "시즌 1 · 스톰 로봇 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/ym9eYQL2dB9eqzPu42wTVzNbmmXNna_zXj-DuYz-CnQ1H0ZihQMApeAoDZ5-aYVWQyvOkoJF5NKFNQkRECfsKoj-Ur9k87XLPD0_H4UDks281vCwjqHTCv5Wrffjxx72lxa5ZEijXbXMtak188gqjQ.webp"
+      }
+    ]
+  },
+  "carbot-pentastorm": {
+    "description": "펜타스톰은 스톰, 에이스, 프론, 댄디, 스카이 다섯 친구가 힘을 합친 로봇이에요. 스톰이 몸통이 되고 나머지 네 친구가 양팔과 양발을 맡아요.",
+    "sources": [
+      {
+        "label": "나무위키 · 카봇 펜타스톰",
+        "url": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20%ED%8E%9C%ED%83%80%EC%8A%A4%ED%86%B0"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/61Is-i-Me2RzRIevO3eA5n0CwtsELDtP6J6EjA3H4_MWDP4kNtOHk5ttj1XumtUHGTXq0M7oB4IpD57M-RGBeK2T0I5a50QvC_ikNr-_aaab4IvWQsgMl1zz-EkFYgUT3p-vwfdvbo7afsiFzRQusA.webp",
+        "alt": "시즌 1 · 펜타스톰 합체 모습",
+        "caption": "시즌 1 · 펜타스톰 합체 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/61Is-i-Me2RzRIevO3eA5n0CwtsELDtP6J6EjA3H4_MWDP4kNtOHk5ttj1XumtUHGTXq0M7oB4IpD57M-RGBeK2T0I5a50QvC_ikNr-_aaab4IvWQsgMl1zz-EkFYgUT3p-vwfdvbo7afsiFzRQusA.webp"
+      }
+    ]
+  }
+};
+  </script>
+  <script>
+(() => {
+  'use strict';
+
+  const worlds = {
+    wings: { label: '출동! 슈퍼윙스', icon: '✈️', records: globalThis.atlasWings },
+    octonauts: { label: '바다 탐험대 옥토넛', icon: '🐙', records: globalThis.atlasOctonauts },
+    carbot: { label: '헬로카봇', icon: '🤖', records: globalThis.atlasCarbot },
+  };
+  const normalize = (value) => String(value ?? '').normalize('NFKC').toLowerCase().replace(/\s+/gu, '');
+  const friends = Object.entries(worlds).flatMap(([series, world]) => (world.records ?? []).map((record) => {
+    const wiki = globalThis.atlasWiki?.[record.id];
+    const description = wiki?.description ?? record.description;
+    return {
+      ...record,
+      description,
+      series,
+      sources: [...(wiki?.sources ?? []), ...(record.sources ?? [])],
+      media: [...(wiki?.media ?? []), ...(record.media ?? [])],
+      search: [record.name, ...(record.aliases ?? []), record.role, description].map(normalize),
+    };
+  }));
+  const friendsById = new Map(friends.map((friend) => [friend.id, friend]));
+  const select = (selector) => document.querySelector(selector);
+  const worldButtons = [...document.querySelectorAll('[data-world]')];
+  const query = select('#query');
+  const favoritesButton = select('#favorites');
+  const cards = select('#cards');
+  const empty = select('#empty');
+  const dialog = select('#detail');
+  const detail = select('#detail-body');
+  const closeButton = dialog.querySelector('[data-close]');
+  const storageKey = 'character-atlas-favorites';
+
+  let selectedWorld = 'all';
+  let favoritesOnly = false;
+  let currentFriend;
+  let opener;
+  let saved = new Set();
+  try {
+    const values = JSON.parse(localStorage.getItem(storageKey) ?? '[]');
+    if (Array.isArray(values)) saved = new Set(values);
+  } catch {
+    // Keep favorites available for this visit if persistent storage is unavailable.
+  }
+
+  function element(tag, className, label) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (label != null) node.textContent = label;
+    return node;
+  }
+
+  function button(className, label) {
+    const node = element('button', className, label);
+    node.type = 'button';
+    return node;
+  }
+
+  function mediaFor(friend) {
+    const entries = [...(globalThis.atlasMedia?.[friend.id] ?? []), ...(friend.media ?? [])];
+    const urls = new Set();
+    return entries.filter(({ url }) => {
+      if (!url || urls.has(url)) return false;
+      urls.add(url);
+      return true;
+    });
+  }
+
+  function art(friend, media, { className = '', onImage } = {}) {
+    const region = element('span', `art ${className}`.trim());
+    region.dataset.series = friend.series;
+    const fallback = element('span', 'art__fallback');
+    const icon = element('span', 'art__icon', worlds[friend.series].icon);
+    icon.setAttribute('aria-hidden', 'true');
+    const label = element('span', 'art__label', '그림이 아직 없어요');
+    fallback.append(icon, label);
+    region.append(fallback);
+    function tryImage(index) {
+      const item = media[index];
+      if (!item) {
+        if (index > 0) label.textContent = '그림을 불러올 수 없어요';
+        return;
+      }
+      label.textContent = '그림 불러오는 중';
+      const img = element('img', 'art__image');
+      img.alt = item.alt || `${friend.name} 모습`;
+      img.decoding = 'async';
+      img.style.visibility = 'hidden';
+      if (className) img.loading = 'lazy';
+      img.addEventListener('load', () => {
+        fallback.hidden = true;
+        img.style.removeProperty('visibility');
+        onImage?.(item);
+      }, { once: true });
+      img.addEventListener('error', () => {
+        img.remove();
+        tryImage(index + 1);
+      }, { once: true });
+      region.append(img);
+      img.src = item.url;
+    }
+    tryImage(0);
+    return region;
+  }
+
+  function updateFavoriteButton(control, friend) {
+    const active = saved.has(friend.id);
+    control.setAttribute('aria-pressed', String(active));
+    control.setAttribute('aria-label', `${friend.name} ${active ? '즐겨찾기에서 빼기' : '즐겨찾기에 담기'}`);
+    control.textContent = control.classList.contains('atlas-card__heart')
+      ? (active ? '♥' : '♡')
+      : (active ? '♥ 즐겨찾기에서 빼기' : '♡ 즐겨찾기에 담기');
+  }
+
+  function favoriteButton(friend, className) {
+    const control = button(className);
+    control.dataset.favorite = friend.id;
+    updateFavoriteButton(control, friend);
+    control.addEventListener('click', () => {
+      if (saved.has(friend.id)) saved.delete(friend.id);
+      else saved.add(friend.id);
+      try {
+        localStorage.setItem(storageKey, JSON.stringify([...saved]));
+      } catch {
+        // The current visit still keeps the selection.
+      }
+      if (favoritesOnly) {
+        const cardWasFocused = cards.contains(document.activeElement);
+        renderCards();
+        if (cardWasFocused) (cards.querySelector('.atlas-card__open') ?? empty.querySelector('[data-reset]')).focus();
+      }
+      document.querySelectorAll(`[data-favorite="${friend.id}"]`).forEach((peer) => updateFavoriteButton(peer, friend));
+    });
+    return control;
+  }
+
+  function cardFor(friend) {
+    const card = element('article', 'atlas-card');
+    card.dataset.series = friend.series;
+    const open = button('atlas-card__open');
+    open.dataset.friend = friend.id;
+    open.setAttribute('aria-label', `${friend.name} 알아보기`);
+    open.append(
+      art(friend, mediaFor(friend), { className: 'atlas-card__art' }),
+      element('span', 'atlas-card__badge', friend.role),
+      element('span', 'atlas-card__name', friend.name),
+      element('span', 'atlas-card__intro', friend.intro),
+    );
+    open.addEventListener('click', () => {
+      opener = open;
+      openFriend(friend);
+    });
+    card.append(open, favoriteButton(friend, 'atlas-card__heart'));
+    return card;
+  }
+
+  function renderCards() {
+    const term = normalize(query.value);
+    const matches = friends.filter((friend) => (
+      (selectedWorld === 'all' || friend.series === selectedWorld) &&
+      (!favoritesOnly || saved.has(friend.id)) &&
+      (!term || friend.search.some((value) => value.includes(term)))
+    ));
+    worldButtons.forEach((control) => control.setAttribute('aria-pressed', String(control.dataset.world === selectedWorld)));
+    favoritesButton.setAttribute('aria-pressed', String(favoritesOnly));
+    select('#results-title').textContent = favoritesOnly ? '즐겨찾는 친구들' : (worlds[selectedWorld]?.label ?? '모든 친구들');
+    select('#result-count').textContent = `${matches.length}명`;
+    empty.hidden = matches.length > 0;
+    empty.querySelector('[data-empty-message]').textContent = favoritesOnly && !saved.size
+      ? '하트를 눌러 좋아하는 친구를 담아 봐요.'
+      : '조건에 맞는 친구가 없어요. 다른 이름으로 찾아봐요.';
+    cards.replaceChildren(...matches.map(cardFor));
+  }
+
+  function galleryFor(friend) {
+    const region = element('figure', 'detail-art');
+    const media = mediaFor(friend);
+    let index = 0;
+    const frame = element('div');
+    const caption = element('figcaption', 'gallery-caption');
+    const indicator = element('span', 'gallery-index');
+    indicator.setAttribute('aria-live', 'polite');
+
+    function showCaption(item) {
+      caption.textContent = item?.caption ?? '';
+      if (item?.credit) {
+        caption.append(' · ');
+        if (item.sourceUrl) {
+          const link = element('a', '', item.credit);
+          link.href = item.sourceUrl;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          caption.append(link);
+        } else {
+          caption.append(item.credit);
+        }
+      }
+      caption.hidden = !caption.textContent;
+      indicator.textContent = media.length ? `${index + 1} / ${media.length}` : '';
+    }
+
+    function showImage(offset = 0, tryAlternates = false) {
+      if (media.length) index = (index + offset + media.length) % media.length;
+      const choices = tryAlternates ? media.slice(index) : media.slice(index, index + 1);
+      const drawing = art(friend, choices, {
+        onImage(loaded) {
+          if (frame.firstElementChild !== drawing) return;
+          index = media.indexOf(loaded);
+          showCaption(loaded);
+        },
+      });
+      frame.replaceChildren(drawing);
+      showCaption();
+    }
+
+    region.append(frame);
+    if (media.length > 1) {
+      const controls = element('div', 'gallery-controls');
+      const previous = button('', '이전 그림');
+      const next = button('', '다음 그림');
+      previous.addEventListener('click', () => showImage(-1));
+      next.addEventListener('click', () => showImage(1));
+      controls.append(previous, indicator, next);
+      region.append(controls);
+      region.addEventListener('keydown', (event) => {
+        if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+        event.preventDefault();
+        showImage(event.key === 'ArrowLeft' ? -1 : 1);
+      });
+    }
+    region.append(caption);
+    showImage(0, true);
+    return region;
+  }
+
+  function renderDetail(friend) {
+    dialog.dataset.series = friend.series;
+    const copy = element('div', 'detail-copy');
+    const title = element('h2', '', friend.name);
+    title.id = 'detail-title';
+    dialog.setAttribute('aria-labelledby', title.id);
+    const facts = element('div', 'detail-facts');
+    facts.append(element('span', '', friend.role));
+    if (friend.aliases?.length) facts.append(element('span', '', friend.aliases.join(' · ')));
+    const observe = element('section', 'detail-observe');
+    observe.append(element('h3', '', '찾아봐요'), element('p', '', friend.observe));
+    const actions = element('div', 'detail-actions');
+    actions.append(favoriteButton(friend, 'detail-favorite'));
+    copy.append(
+      element('p', 'detail-eyebrow', worlds[friend.series].label),
+      title,
+      facts,
+      element('p', 'detail-intro', friend.intro),
+      element('p', 'detail-description', friend.description),
+      observe,
+      actions,
+    );
+
+    const related = (friend.related ?? []).map((id) => friendsById.get(id)).filter(Boolean);
+    if (related.length) {
+      const section = element('section', 'detail-related');
+      const links = element('div', 'related-list');
+      for (const other of related) {
+        const control = button('related-card', other.name);
+        control.addEventListener('click', () => openFriend(other));
+        links.append(control);
+      }
+      section.append(element('h3', '', '함께 만나요'), links);
+      copy.append(section);
+    }
+
+    const sources = (friend.sources ?? []).filter(({ url }) => /^https?:\/\//i.test(url));
+    if (sources.length) {
+      const section = element('details', 'detail-source');
+      const links = element('ul');
+      for (const source of sources) {
+        const item = element('li');
+        const link = element('a', '', source.label);
+        link.href = source.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        item.append(link);
+        links.append(item);
+      }
+      section.append(element('summary', '', '참고 자료'), links);
+      copy.append(section);
+    }
+
+    detail.replaceChildren(galleryFor(friend), copy);
+    dialog.scrollTop = 0;
+    detail.scrollTop = 0;
+  }
+
+  function openFriend(friend) {
+    const url = `#friend/${friend.id}`;
+    if (dialog.open) history.replaceState(history.state, '', url);
+    else history.pushState({ atlasDetail: true }, '', url);
+    syncLocation();
+  }
+
+  function returnFocus() {
+    const replacement = opener && cards.querySelector(`[data-friend="${opener.dataset.friend}"]`);
+    (opener?.isConnected ? opener : replacement ?? query).focus({ preventScroll: true });
+  }
+
+  function syncLocation() {
+    const match = /^#friend\/([a-z0-9-]+)$/i.exec(location.hash);
+    const friend = match && friendsById.get(match[1]);
+    if (!friend) {
+      if (dialog.open) dialog.close();
+      if (currentFriend) returnFocus();
+      currentFriend = undefined;
+      opener = undefined;
+      return;
+    }
+    if (friend === currentFriend && dialog.open) return;
+    currentFriend = friend;
+    renderDetail(friend);
+    if (!dialog.open) dialog.showModal();
+    closeButton.focus({ preventScroll: true });
+  }
+
+  function closeFriend() {
+    if (history.state?.atlasDetail) {
+      history.back();
+    } else {
+      const url = new URL(location.href);
+      url.hash = '';
+      history.replaceState(history.state, '', url);
+      syncLocation();
+    }
+  }
+
+  worldButtons.forEach((control) => control.addEventListener('click', () => {
+    selectedWorld = control.dataset.world;
+    renderCards();
+  }));
+  query.addEventListener('input', renderCards);
+  favoritesButton.addEventListener('click', () => {
+    favoritesOnly = !favoritesOnly;
+    renderCards();
+  });
+  function resetFilters() {
+    selectedWorld = 'all';
+    favoritesOnly = false;
+    query.value = '';
+    renderCards();
+  }
+
+  empty.querySelector('[data-reset]').addEventListener('click', () => {
+    resetFilters();
+    query.focus();
+  });
+  select('.brand')?.addEventListener('click', (event) => {
+    event.preventDefault();
+    resetFilters();
+    window.scrollTo(0, 0);
+  });
+  closeButton.addEventListener('click', closeFriend);
+  dialog.addEventListener('cancel', (event) => {
+    event.preventDefault();
+    closeFriend();
+  });
+  window.addEventListener('popstate', syncLocation);
+  window.addEventListener('hashchange', syncLocation);
+  renderCards();
+  syncLocation();
+})();
+  </script>
+</body>
+</html>

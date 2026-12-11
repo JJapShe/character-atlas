@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "하늘·바다·도로 친구 도감",
+  "short_name": "친구 도감",
+  "description": "하늘과 바다, 도로를 누비는 친구들을 만나는 어린이 캐릭터 도감",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#f9f6ee",
+  "background_color": "#f9f6ee",
+  "icons": [
+    {
+      "src": "assets/icons/character-atlas-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/character-atlas-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/character-atlas-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
