@@ -137,7 +137,7 @@ globalThis.atlasWings = (() => {
       intro: '줄무늬 비행기 주주는 동물과 이야기해요.',
       description: '주주는 동물 말을 알아들어요. 동물이 무슨 말을 하는지 호기와 아이들에게 알려 줘요.',
       observe: '주주의 몸에서 얼룩말 같은 줄무늬를 찾아볼까요?',
-      related: ['wings-jett', 'wings-mira'],
+      related: ['wings-jett', 'wings-mira', 'wings-grand-albert', 'wings-todd'],
       sources: [
         { label: '슈퍼윙스 공식 주주 영상', url: 'https://www.youtube.com/watch?v=_UvhkVrEhk8' },
         guide,
@@ -145,5 +145,23 @@ globalThis.atlasWings = (() => {
       ],
       media: [broadcastImage('chara-BELO', '주주', '얼룩말처럼 줄무늬가 있는 프로펠러 비행기 주주')],
     },
+    {
+      id: 'wings-grand-albert',
+      name: '다알지 할아버지',
+      aliases: ['Grand Albert', '다알지'],
+      role: '탐험가 출신 비행기',
+      intro: '예전에 세상을 누비던 탐험가예요.',
+      observe: '할아버지의 날개는 위아래로 몇 층인가요?',
+      related: ['wings-bello', 'wings-todd', 'wings-jett']
+    },
+    {
+      id: 'wings-todd',
+      name: '두두',
+      aliases: ['Todd'],
+      role: '땅굴을 파는 비행기',
+      intro: '코에 달린 커다란 드릴로 땅굴을 파요.',
+      observe: '두두의 노란 안전모와 둥근 드릴을 찾아볼까요?',
+      related: ['wings-grand-albert', 'wings-bello']
+    }
   ];
 })();

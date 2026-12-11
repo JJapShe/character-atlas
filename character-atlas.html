@@ -653,7 +653,7 @@ globalThis.atlasWings = (() => {
       intro: '줄무늬 비행기 주주는 동물과 이야기해요.',
       description: '주주는 동물 말을 알아들어요. 동물이 무슨 말을 하는지 호기와 아이들에게 알려 줘요.',
       observe: '주주의 몸에서 얼룩말 같은 줄무늬를 찾아볼까요?',
-      related: ['wings-jett', 'wings-mira'],
+      related: ['wings-jett', 'wings-mira', 'wings-grand-albert', 'wings-todd'],
       sources: [
         { label: '슈퍼윙스 공식 주주 영상', url: 'https://www.youtube.com/watch?v=_UvhkVrEhk8' },
         guide,
@@ -661,6 +661,24 @@ globalThis.atlasWings = (() => {
       ],
       media: [broadcastImage('chara-BELO', '주주', '얼룩말처럼 줄무늬가 있는 프로펠러 비행기 주주')],
     },
+    {
+      id: 'wings-grand-albert',
+      name: '다알지 할아버지',
+      aliases: ['Grand Albert', '다알지'],
+      role: '탐험가 출신 비행기',
+      intro: '예전에 세상을 누비던 탐험가예요.',
+      observe: '할아버지의 날개는 위아래로 몇 층인가요?',
+      related: ['wings-bello', 'wings-todd', 'wings-jett']
+    },
+    {
+      id: 'wings-todd',
+      name: '두두',
+      aliases: ['Todd'],
+      role: '땅굴을 파는 비행기',
+      intro: '코에 달린 커다란 드릴로 땅굴을 파요.',
+      observe: '두두의 노란 안전모와 둥근 드릴을 찾아볼까요?',
+      related: ['wings-grand-albert', 'wings-bello']
+    }
   ];
 })();
   </script>
@@ -921,7 +939,9 @@ globalThis.atlasOctonauts = [
     "observe": "튜닙의 머리 위에는 무엇이 보이나요?",
     "related": [
       "octonauts-shellington",
-      "octonauts-peso"
+      "octonauts-peso",
+      "octonauts-codish",
+      "octonauts-barrot"
     ],
     "sources": [
       {
@@ -941,6 +961,36 @@ globalThis.atlasOctonauts = [
         "credit": "옥토넛 공식 사이트 · Meomi (Vicki Wong, Michael Murphy)",
         "sourceUrl": "https://www.octonauts.com/octonauts.html"
       }
+    ]
+  },
+  {
+    "id": "octonauts-codish",
+    "name": "코디쉬",
+    "aliases": [
+      "카디쉬",
+      "Codish"
+    ],
+    "role": "장난꾸러기 베지멀",
+    "intro": "분홍색 무를 닮은 베지멀이에요.",
+    "observe": "코디쉬 머리 위의 초록 잎을 세어 볼까요?",
+    "related": [
+      "octonauts-tunip",
+      "octonauts-barrot",
+      "octonauts-shellington"
+    ]
+  },
+  {
+    "id": "octonauts-barrot",
+    "name": "배롯",
+    "aliases": [
+      "Barrot"
+    ],
+    "role": "당근을 닮은 베지멀",
+    "intro": "주황색 당근처럼 둥근 머리를 가졌어요.",
+    "observe": "배롯의 머리와 꼬리는 각각 무슨 색인가요?",
+    "related": [
+      "octonauts-tunip",
+      "octonauts-codish"
     ]
   }
 ];
@@ -976,7 +1026,7 @@ globalThis.atlasOctonauts = [
       intro: "큐브를 돌려 카봇을 불러요.",
       description: "차탄은 초등학교 1학년이에요. 선물로 받은 큐브를 돌리다가 에이스를 만나요. 도움이 필요할 때 카봇 친구들을 불러요.",
       observe: "차탄은 큐브를 돌리기 전에 어떤 표정을 짓나요?",
-      related: ["carbot-ace", "carbot-hawk"],
+      related: ["carbot-ace", "carbot-hawk", "carbot-meister", "carbot-bon"],
       sources: [season, episodeOne],
       media: [cover("MaBBbr3Ss78", "시즌 1 · 1화 내 친구! 헬로 카봇", "브라보키즈")]
     },
@@ -1063,6 +1113,24 @@ globalThis.atlasOctonauts = [
       related: ["carbot-storm", "carbot-ace", "carbot-fron", "carbot-dandy", "carbot-sky"],
       sources: [season, episodeTwentyThree, video("헬로카봇 공식 시즌 1 · 펜타스톰 짧은 영상", "m2vuy5569PI")],
       media: [cover("m2vuy5569PI", "시즌 1 · 펜타스톰 짧은 영상")]
+    },
+    {
+      id: "carbot-meister",
+      name: "마이스터",
+      aliases: ["카봇 마이스터", "포니 마이스터", "Meister"],
+      role: "카봇들의 스승",
+      intro: "차탄과 카봇들에게 힘이 되어 주는 스승이에요.",
+      observe: "마이스터가 변신하면 빨간 자동차 문이 어디에 있나요?",
+      related: ["carbot-chatan", "carbot-ace"]
+    },
+    {
+      id: "carbot-bon",
+      name: "본",
+      aliases: ["카봇 본", "제네시스 쿠페 본", "Bon"],
+      role: "비밀 임무를 맡는 카봇",
+      intro: "스파이처럼 단서를 찾는 카봇이에요.",
+      observe: "로봇이 된 본의 어깨에도 자동차 바퀴가 보이나요?",
+      related: ["carbot-chatan", "carbot-hawk"]
     }
   ];
 }
@@ -1548,6 +1616,136 @@ globalThis.atlasWiki = {
         "caption": "시즌 1 · 펜타스톰 합체 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/61Is-i-Me2RzRIevO3eA5n0CwtsELDtP6J6EjA3H4_MWDP4kNtOHk5ttj1XumtUHGTXq0M7oB4IpD57M-RGBeK2T0I5a50QvC_ikNr-_aaab4IvWQsgMl1zz-EkFYgUT3p-vwfdvbo7afsiFzRQusA.webp"
+      }
+    ]
+  },
+  "wings-grand-albert": {
+    "description": "다알지 할아버지는 프로펠러가 달린 비행기예요. 이제는 여행에서 겪은 재미있는 이야기를 친구들에게 들려줘요.",
+    "sources": [
+      {
+        "label": "나무위키 · 출동! 슈퍼윙스/등장인물의 다알지 할아버지",
+        "url": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-2"
+      },
+      {
+        "label": "슈퍼윙스 스페인 공식 사이트 · 캐릭터 소개",
+        "url": "https://www.superwings.es/"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/lDx95zggljN8CRS0U-QIvJJJHFAWQexabBs_mmNorVnoeAVCItGjZKBmx6w8TTnuSm3_jqcfW5yCQtnETls-HCTsWQr-uguEbJH78BfWAimH9KxrobeeBmEZGVRs7zDMdwaqXFv1g8BFnlBfn_CXVw.webp",
+        "alt": "다알지 할아버지 캐릭터 그림",
+        "caption": "다알지 할아버지 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/lDx95zggljN8CRS0U-QIvJJJHFAWQexabBs_mmNorVnoeAVCItGjZKBmx6w8TTnuSm3_jqcfW5yCQtnETls-HCTsWQr-uguEbJH78BfWAimH9KxrobeeBmEZGVRs7zDMdwaqXFv1g8BFnlBfn_CXVw.webp"
+      }
+    ]
+  },
+  "wings-todd": {
+    "description": "두두는 땅을 파는 데 아주 능숙해요. 앞에 흙이나 벽이 막고 있으면 빙글빙글 도는 드릴로 길을 내요.",
+    "sources": [
+      {
+        "label": "나무위키 · 출동! 슈퍼윙스/등장인물의 두두",
+        "url": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-3"
+      },
+      {
+        "label": "슈퍼윙스 공식 채널 · 두두",
+        "url": "https://www.youtube.com/watch?v=2TzBy3TgD7g"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/LRUgvK1C0uQLAnRKdl9zNHPuN6641vU65ndU4vYT-W0qz6GUbodbqK2qH0GZr2G-fKDdUba1dqIbJTnFcR2jTJGrDdGU_ukdwUb4XjOVK9CCNzr3VNPGPAYh8z6hhj2x7h65UtYOhKOp2ODHvY7uVg.webp",
+        "alt": "두두 캐릭터 그림",
+        "caption": "두두 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/LRUgvK1C0uQLAnRKdl9zNHPuN6641vU65ndU4vYT-W0qz6GUbodbqK2qH0GZr2G-fKDdUba1dqIbJTnFcR2jTJGrDdGU_ukdwUb4XjOVK9CCNzr3VNPGPAYh8z6hhj2x7h65UtYOhKOp2ODHvY7uVg.webp"
+      }
+    ]
+  },
+  "octonauts-codish": {
+    "description": "코디쉬는 무와 대구를 닮았어요. 베지멀 친구들과 옥토포드에서 요리하고 농사를 지어요. 가끔 하는 장난에 친구들이 깜짝 놀라요.",
+    "sources": [
+      {
+        "label": "나무위키 · 베지멀의 코디쉬",
+        "url": "https://namu.wiki/w/%EB%B2%A0%EC%A7%80%EB%A9%80#s-2.2"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://static.wikia.nocookie.net/octonauts/images/3/3f/CodishFullRenderBG-Removed.png/revision/latest?cb=20210511181224",
+        "alt": "코디쉬 애니메이션판",
+        "caption": "코디쉬 애니메이션판",
+        "credit": "Octonauts Wiki (Fandom)",
+        "sourceUrl": "https://octonauts.fandom.com/wiki/Codish"
+      }
+    ]
+  },
+  "octonauts-barrot": {
+    "description": "배롯은 당근과 배스라는 물고기를 닮았어요. 튜닙을 좋아하고, 위험한 순간에 재빨리 달려가 해초를 지키기도 했어요.",
+    "sources": [
+      {
+        "label": "나무위키 · 베지멀의 배롯",
+        "url": "https://namu.wiki/w/%EB%B2%A0%EC%A7%80%EB%A9%80#s-2.3"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://static.wikia.nocookie.net/octonauts/images/1/10/Barrotransparent2.png/revision/latest/scale-to-width-down/268?cb=20210420131124",
+        "alt": "배롯 애니메이션판",
+        "caption": "배롯 애니메이션판",
+        "credit": "Octonauts Wiki (Fandom)",
+        "sourceUrl": "https://octonauts.fandom.com/wiki/Barrot"
+      }
+    ]
+  },
+  "carbot-meister": {
+    "description": "마이스터는 차탄 할아버지의 오랜 친구예요. 빨간 포니에서 로봇으로 변신하고, 어려운 일을 만난 친구들에게 먼저 해 보라고 용기를 줘요.",
+    "sources": [
+      {
+        "label": "나무위키 · 카봇 마이스터",
+        "url": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20%EB%A7%88%EC%9D%B4%EC%8A%A4%ED%84%B0"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/8x4Y2tMgi8BDXuQNwiYbTiIzLU8Igl9SZgkD0P0br2l3sCP8tQbby7FEi11kixXvEy2L-PoDF4ov37j0pQDAanFZ3bz9kULpxWsfrXN71leQoK1HG6byDo4Ascj5_MhkR-0M52rfUFLQwpayo2gXtg.webp",
+        "alt": "시즌 2 · 마이스터 로봇 모습",
+        "caption": "시즌 2 · 마이스터 로봇 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/8x4Y2tMgi8BDXuQNwiYbTiIzLU8Igl9SZgkD0P0br2l3sCP8tQbby7FEi11kixXvEy2L-PoDF4ov37j0pQDAanFZ3bz9kULpxWsfrXN71leQoK1HG6byDo4Ascj5_MhkR-0M52rfUFLQwpayo2gXtg.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/_JD36cCdHrjafecBav-m0OLJBeFWDC598pbL4XiHJDr-foMqJrAK2NZvuFd7sYbkcUGTeu3eMtYzIXGTi6Nj1yo829mN9B01-QZYHpBc7SIeqKtUQkyNtaAtWL4K3QPBkGImkYs1BXmBEoEbKj7Dww.webp",
+        "alt": "시즌 2 · 마이스터 자동차 모습",
+        "caption": "시즌 2 · 마이스터 자동차 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/_JD36cCdHrjafecBav-m0OLJBeFWDC598pbL4XiHJDr-foMqJrAK2NZvuFd7sYbkcUGTeu3eMtYzIXGTi6Nj1yo829mN9B01-QZYHpBc7SIeqKtUQkyNtaAtWL4K3QPBkGImkYs1BXmBEoEbKj7Dww.webp"
+      }
+    ]
+  },
+  "carbot-bon": {
+    "description": "본은 초록색 제네시스 쿠페에서 로봇으로 변신해요. 몸을 투명하게 만들어 숨어들거나, 특별한 장비로 단서를 찾아요.",
+    "sources": [
+      {
+        "label": "나무위키 · 카봇 본",
+        "url": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20%EB%B3%B8"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/3lRckWMWCxhgFwDx-dGWY9sd_IAKsLwOO_bolxx2lyaBPaHRByj1Jk7X4hcW5-zMD22xg3LaA1bgGV5UzwUG7kxYu2Kqeyf5s_ZkI7qCv9GvRY4jFOoPc-Ms6SYndyQBH-NWC6jz1O9s0lIx-8v7KQ.webp",
+        "alt": "시즌 2 · 본 로봇 모습",
+        "caption": "시즌 2 · 본 로봇 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/3lRckWMWCxhgFwDx-dGWY9sd_IAKsLwOO_bolxx2lyaBPaHRByj1Jk7X4hcW5-zMD22xg3LaA1bgGV5UzwUG7kxYu2Kqeyf5s_ZkI7qCv9GvRY4jFOoPc-Ms6SYndyQBH-NWC6jz1O9s0lIx-8v7KQ.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/sC41hjYPxDa2DzjLoP2kvr80S4Cm4kaM6WNdqy_Tgqk2aZ49gOX8pj8vJVmJ2ASpibg6dWkhYhLfvvJxeuvNdyCvvX606VNWxB9rBHSovKVRDRBmB4eebyMYmoyos7k701BoAuz8-QkFm53woBLz4w.webp",
+        "alt": "시즌 2 · 본 자동차 모습",
+        "caption": "시즌 2 · 본 자동차 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/sC41hjYPxDa2DzjLoP2kvr80S4Cm4kaM6WNdqy_Tgqk2aZ49gOX8pj8vJVmJ2ASpibg6dWkhYhLfvvJxeuvNdyCvvX606VNWxB9rBHSovKVRDRBmB4eebyMYmoyos7k701BoAuz8-QkFm53woBLz4w.webp"
       }
     ]
   }

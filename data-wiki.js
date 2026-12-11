@@ -480,5 +480,135 @@ globalThis.atlasWiki = {
         "sourceUrl": "https://i.namu.wiki/i/61Is-i-Me2RzRIevO3eA5n0CwtsELDtP6J6EjA3H4_MWDP4kNtOHk5ttj1XumtUHGTXq0M7oB4IpD57M-RGBeK2T0I5a50QvC_ikNr-_aaab4IvWQsgMl1zz-EkFYgUT3p-vwfdvbo7afsiFzRQusA.webp"
       }
     ]
+  },
+  "wings-grand-albert": {
+    "description": "다알지 할아버지는 프로펠러가 달린 비행기예요. 이제는 여행에서 겪은 재미있는 이야기를 친구들에게 들려줘요.",
+    "sources": [
+      {
+        "label": "나무위키 · 출동! 슈퍼윙스/등장인물의 다알지 할아버지",
+        "url": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-2"
+      },
+      {
+        "label": "슈퍼윙스 스페인 공식 사이트 · 캐릭터 소개",
+        "url": "https://www.superwings.es/"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/lDx95zggljN8CRS0U-QIvJJJHFAWQexabBs_mmNorVnoeAVCItGjZKBmx6w8TTnuSm3_jqcfW5yCQtnETls-HCTsWQr-uguEbJH78BfWAimH9KxrobeeBmEZGVRs7zDMdwaqXFv1g8BFnlBfn_CXVw.webp",
+        "alt": "다알지 할아버지 캐릭터 그림",
+        "caption": "다알지 할아버지 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/lDx95zggljN8CRS0U-QIvJJJHFAWQexabBs_mmNorVnoeAVCItGjZKBmx6w8TTnuSm3_jqcfW5yCQtnETls-HCTsWQr-uguEbJH78BfWAimH9KxrobeeBmEZGVRs7zDMdwaqXFv1g8BFnlBfn_CXVw.webp"
+      }
+    ]
+  },
+  "wings-todd": {
+    "description": "두두는 땅을 파는 데 아주 능숙해요. 앞에 흙이나 벽이 막고 있으면 빙글빙글 도는 드릴로 길을 내요.",
+    "sources": [
+      {
+        "label": "나무위키 · 출동! 슈퍼윙스/등장인물의 두두",
+        "url": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-3"
+      },
+      {
+        "label": "슈퍼윙스 공식 채널 · 두두",
+        "url": "https://www.youtube.com/watch?v=2TzBy3TgD7g"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/LRUgvK1C0uQLAnRKdl9zNHPuN6641vU65ndU4vYT-W0qz6GUbodbqK2qH0GZr2G-fKDdUba1dqIbJTnFcR2jTJGrDdGU_ukdwUb4XjOVK9CCNzr3VNPGPAYh8z6hhj2x7h65UtYOhKOp2ODHvY7uVg.webp",
+        "alt": "두두 캐릭터 그림",
+        "caption": "두두 캐릭터 그림",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/LRUgvK1C0uQLAnRKdl9zNHPuN6641vU65ndU4vYT-W0qz6GUbodbqK2qH0GZr2G-fKDdUba1dqIbJTnFcR2jTJGrDdGU_ukdwUb4XjOVK9CCNzr3VNPGPAYh8z6hhj2x7h65UtYOhKOp2ODHvY7uVg.webp"
+      }
+    ]
+  },
+  "octonauts-codish": {
+    "description": "코디쉬는 무와 대구를 닮았어요. 베지멀 친구들과 옥토포드에서 요리하고 농사를 지어요. 가끔 하는 장난에 친구들이 깜짝 놀라요.",
+    "sources": [
+      {
+        "label": "나무위키 · 베지멀의 코디쉬",
+        "url": "https://namu.wiki/w/%EB%B2%A0%EC%A7%80%EB%A9%80#s-2.2"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://static.wikia.nocookie.net/octonauts/images/3/3f/CodishFullRenderBG-Removed.png/revision/latest?cb=20210511181224",
+        "alt": "코디쉬 애니메이션판",
+        "caption": "코디쉬 애니메이션판",
+        "credit": "Octonauts Wiki (Fandom)",
+        "sourceUrl": "https://octonauts.fandom.com/wiki/Codish"
+      }
+    ]
+  },
+  "octonauts-barrot": {
+    "description": "배롯은 당근과 배스라는 물고기를 닮았어요. 튜닙을 좋아하고, 위험한 순간에 재빨리 달려가 해초를 지키기도 했어요.",
+    "sources": [
+      {
+        "label": "나무위키 · 베지멀의 배롯",
+        "url": "https://namu.wiki/w/%EB%B2%A0%EC%A7%80%EB%A9%80#s-2.3"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://static.wikia.nocookie.net/octonauts/images/1/10/Barrotransparent2.png/revision/latest/scale-to-width-down/268?cb=20210420131124",
+        "alt": "배롯 애니메이션판",
+        "caption": "배롯 애니메이션판",
+        "credit": "Octonauts Wiki (Fandom)",
+        "sourceUrl": "https://octonauts.fandom.com/wiki/Barrot"
+      }
+    ]
+  },
+  "carbot-meister": {
+    "description": "마이스터는 차탄 할아버지의 오랜 친구예요. 빨간 포니에서 로봇으로 변신하고, 어려운 일을 만난 친구들에게 먼저 해 보라고 용기를 줘요.",
+    "sources": [
+      {
+        "label": "나무위키 · 카봇 마이스터",
+        "url": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20%EB%A7%88%EC%9D%B4%EC%8A%A4%ED%84%B0"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/8x4Y2tMgi8BDXuQNwiYbTiIzLU8Igl9SZgkD0P0br2l3sCP8tQbby7FEi11kixXvEy2L-PoDF4ov37j0pQDAanFZ3bz9kULpxWsfrXN71leQoK1HG6byDo4Ascj5_MhkR-0M52rfUFLQwpayo2gXtg.webp",
+        "alt": "시즌 2 · 마이스터 로봇 모습",
+        "caption": "시즌 2 · 마이스터 로봇 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/8x4Y2tMgi8BDXuQNwiYbTiIzLU8Igl9SZgkD0P0br2l3sCP8tQbby7FEi11kixXvEy2L-PoDF4ov37j0pQDAanFZ3bz9kULpxWsfrXN71leQoK1HG6byDo4Ascj5_MhkR-0M52rfUFLQwpayo2gXtg.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/_JD36cCdHrjafecBav-m0OLJBeFWDC598pbL4XiHJDr-foMqJrAK2NZvuFd7sYbkcUGTeu3eMtYzIXGTi6Nj1yo829mN9B01-QZYHpBc7SIeqKtUQkyNtaAtWL4K3QPBkGImkYs1BXmBEoEbKj7Dww.webp",
+        "alt": "시즌 2 · 마이스터 자동차 모습",
+        "caption": "시즌 2 · 마이스터 자동차 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/_JD36cCdHrjafecBav-m0OLJBeFWDC598pbL4XiHJDr-foMqJrAK2NZvuFd7sYbkcUGTeu3eMtYzIXGTi6Nj1yo829mN9B01-QZYHpBc7SIeqKtUQkyNtaAtWL4K3QPBkGImkYs1BXmBEoEbKj7Dww.webp"
+      }
+    ]
+  },
+  "carbot-bon": {
+    "description": "본은 초록색 제네시스 쿠페에서 로봇으로 변신해요. 몸을 투명하게 만들어 숨어들거나, 특별한 장비로 단서를 찾아요.",
+    "sources": [
+      {
+        "label": "나무위키 · 카봇 본",
+        "url": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20%EB%B3%B8"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://i.namu.wiki/i/3lRckWMWCxhgFwDx-dGWY9sd_IAKsLwOO_bolxx2lyaBPaHRByj1Jk7X4hcW5-zMD22xg3LaA1bgGV5UzwUG7kxYu2Kqeyf5s_ZkI7qCv9GvRY4jFOoPc-Ms6SYndyQBH-NWC6jz1O9s0lIx-8v7KQ.webp",
+        "alt": "시즌 2 · 본 로봇 모습",
+        "caption": "시즌 2 · 본 로봇 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/3lRckWMWCxhgFwDx-dGWY9sd_IAKsLwOO_bolxx2lyaBPaHRByj1Jk7X4hcW5-zMD22xg3LaA1bgGV5UzwUG7kxYu2Kqeyf5s_ZkI7qCv9GvRY4jFOoPc-Ms6SYndyQBH-NWC6jz1O9s0lIx-8v7KQ.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/sC41hjYPxDa2DzjLoP2kvr80S4Cm4kaM6WNdqy_Tgqk2aZ49gOX8pj8vJVmJ2ASpibg6dWkhYhLfvvJxeuvNdyCvvX606VNWxB9rBHSovKVRDRBmB4eebyMYmoyos7k701BoAuz8-QkFm53woBLz4w.webp",
+        "alt": "시즌 2 · 본 자동차 모습",
+        "caption": "시즌 2 · 본 자동차 모습",
+        "credit": "나무위키 이미지",
+        "sourceUrl": "https://i.namu.wiki/i/sC41hjYPxDa2DzjLoP2kvr80S4Cm4kaM6WNdqy_Tgqk2aZ49gOX8pj8vJVmJ2ASpibg6dWkhYhLfvvJxeuvNdyCvvX606VNWxB9rBHSovKVRDRBmB4eebyMYmoyos7k701BoAuz8-QkFm53woBLz4w.webp"
+      }
+    ]
   }
 };

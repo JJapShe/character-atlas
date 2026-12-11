@@ -254,7 +254,9 @@ globalThis.atlasOctonauts = [
     "observe": "튜닙의 머리 위에는 무엇이 보이나요?",
     "related": [
       "octonauts-shellington",
-      "octonauts-peso"
+      "octonauts-peso",
+      "octonauts-codish",
+      "octonauts-barrot"
     ],
     "sources": [
       {
@@ -274,6 +276,36 @@ globalThis.atlasOctonauts = [
         "credit": "옥토넛 공식 사이트 · Meomi (Vicki Wong, Michael Murphy)",
         "sourceUrl": "https://www.octonauts.com/octonauts.html"
       }
+    ]
+  },
+  {
+    "id": "octonauts-codish",
+    "name": "코디쉬",
+    "aliases": [
+      "카디쉬",
+      "Codish"
+    ],
+    "role": "장난꾸러기 베지멀",
+    "intro": "분홍색 무를 닮은 베지멀이에요.",
+    "observe": "코디쉬 머리 위의 초록 잎을 세어 볼까요?",
+    "related": [
+      "octonauts-tunip",
+      "octonauts-barrot",
+      "octonauts-shellington"
+    ]
+  },
+  {
+    "id": "octonauts-barrot",
+    "name": "배롯",
+    "aliases": [
+      "Barrot"
+    ],
+    "role": "당근을 닮은 베지멀",
+    "intro": "주황색 당근처럼 둥근 머리를 가졌어요.",
+    "observe": "배롯의 머리와 꼬리는 각각 무슨 색인가요?",
+    "related": [
+      "octonauts-tunip",
+      "octonauts-codish"
     ]
   }
 ];

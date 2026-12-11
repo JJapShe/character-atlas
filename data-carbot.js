@@ -28,7 +28,7 @@
       intro: "큐브를 돌려 카봇을 불러요.",
       description: "차탄은 초등학교 1학년이에요. 선물로 받은 큐브를 돌리다가 에이스를 만나요. 도움이 필요할 때 카봇 친구들을 불러요.",
       observe: "차탄은 큐브를 돌리기 전에 어떤 표정을 짓나요?",
-      related: ["carbot-ace", "carbot-hawk"],
+      related: ["carbot-ace", "carbot-hawk", "carbot-meister", "carbot-bon"],
       sources: [season, episodeOne],
       media: [cover("MaBBbr3Ss78", "시즌 1 · 1화 내 친구! 헬로 카봇", "브라보키즈")]
     },
@@ -115,6 +115,24 @@
       related: ["carbot-storm", "carbot-ace", "carbot-fron", "carbot-dandy", "carbot-sky"],
       sources: [season, episodeTwentyThree, video("헬로카봇 공식 시즌 1 · 펜타스톰 짧은 영상", "m2vuy5569PI")],
       media: [cover("m2vuy5569PI", "시즌 1 · 펜타스톰 짧은 영상")]
+    },
+    {
+      id: "carbot-meister",
+      name: "마이스터",
+      aliases: ["카봇 마이스터", "포니 마이스터", "Meister"],
+      role: "카봇들의 스승",
+      intro: "차탄과 카봇들에게 힘이 되어 주는 스승이에요.",
+      observe: "마이스터가 변신하면 빨간 자동차 문이 어디에 있나요?",
+      related: ["carbot-chatan", "carbot-ace"]
+    },
+    {
+      id: "carbot-bon",
+      name: "본",
+      aliases: ["카봇 본", "제네시스 쿠페 본", "Bon"],
+      role: "비밀 임무를 맡는 카봇",
+      intro: "스파이처럼 단서를 찾는 카봇이에요.",
+      observe: "로봇이 된 본의 어깨에도 자동차 바퀴가 보이나요?",
+      related: ["carbot-chatan", "carbot-hawk"]
     }
   ];
 }
