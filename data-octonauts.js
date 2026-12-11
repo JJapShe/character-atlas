@@ -307,5 +307,185 @@ globalThis.atlasOctonauts = [
       "octonauts-tunip",
       "octonauts-codish"
     ]
+  },
+  {
+    "id": "octonauts-pinto",
+    "name": "핀토",
+    "aliases": ["Pinto"],
+    "role": "옥토 주니어 요원",
+    "intro": "페이소의 호기심 많은 동생이에요.",
+    "observe": "핀토의 발과 부리는 무슨 색인가요?",
+    "related": ["octonauts-peso", "octonauts-koshi"]
+  },
+  {
+    "id": "octonauts-koshi",
+    "name": "코쉬",
+    "aliases": ["Koshi"],
+    "role": "추리 소설을 좋아하는 주니어 요원",
+    "intro": "대쉬의 동생이자 책을 좋아하는 강아지예요.",
+    "observe": "코쉬의 귀는 대쉬의 귀와 얼마나 닮았나요?",
+    "related": ["octonauts-dashi", "octonauts-pinto"]
+  },
+  {
+    "id": "octonauts-marsh",
+    "name": "레인저 마쉬",
+    "aliases": ["Ranger Marsh", "마쉬"],
+    "role": "습지를 돌보는 순찰대원",
+    "intro": "트윅의 아빠이자 습지의 순찰대원이에요.",
+    "observe": "마쉬의 옷과 장비에서 습지 탐험에 어울리는 곳을 찾아볼까요?",
+    "related": ["octonauts-tweak", "octonauts-bud"]
+  },
+  {
+    "id": "octonauts-natquik",
+    "name": "낫퀵 교수",
+    "aliases": ["Professor Natquik", "낫퀵"],
+    "role": "북극곰 스카우트의 스승",
+    "intro": "바나클에게 북극을 살피는 법을 가르쳤어요.",
+    "observe": "낫퀵 교수의 뾰족한 귀는 어디에 보이나요?",
+    "related": ["octonauts-barnacles", "octonauts-tracker"]
+  },
+  {
+    "id": "octonauts-calico-jack",
+    "name": "칼리코 잭",
+    "aliases": ["Calico Jack"],
+    "role": "모험을 좋아하는 해적",
+    "intro": "콰지의 할아버지이자 유명한 해적이에요.",
+    "observe": "칼리코 잭의 얼굴은 콰지와 어떤 점이 닮았나요?",
+    "related": ["octonauts-kwazii", "octonauts-pete"]
+  },
+  {
+    "id": "octonauts-ryla",
+    "name": "라일라 대장",
+    "aliases": ["Ryla", "라일라"],
+    "role": "동굴 탐험가",
+    "intro": "대쉬와 친한 웜뱃 탐험가예요.",
+    "observe": "동굴을 탐험할 때 라일라의 어떤 장비가 도움이 될까요?",
+    "related": ["octonauts-dashi", "octonauts-coba"]
+  },
+  {
+    "id": "octonauts-min",
+    "name": "민",
+    "aliases": ["Min", "Min the Mapmaker"],
+    "role": "지도를 그리는 옥토 요원",
+    "intro": "양쯔강에 사는 레서판다예요.",
+    "observe": "민의 얼굴과 귀에서 흰 무늬를 찾아볼까요?",
+    "related": ["octonauts-inkling", "octonauts-paani"]
+  },
+  {
+    "id": "octonauts-paani",
+    "name": "포니",
+    "aliases": ["Paani"],
+    "role": "물을 연구하는 옥토 요원",
+    "intro": "동물들이 마실 물을 찾는 원숭이예요.",
+    "observe": "포니의 옷에서 물방울 무늬를 찾을 수 있나요?",
+    "related": ["octonauts-min", "octonauts-barnacles"]
+  },
+  {
+    "id": "octonauts-pearl",
+    "name": "펄",
+    "aliases": ["Pearl"],
+    "role": "바다를 연구하는 해달",
+    "intro": "셸링턴의 누나이자 페리 윙클의 엄마예요.",
+    "observe": "펄과 셸링턴의 얼굴에서 닮은 곳을 찾아볼까요?",
+    "related": ["octonauts-shellington", "octonauts-periwinkle"]
+  },
+  {
+    "id": "octonauts-tracker",
+    "name": "트래커",
+    "aliases": ["Tracker"],
+    "role": "북극곰 스카우트 대원",
+    "intro": "바나클의 북극곰 스카우트 후배예요.",
+    "observe": "트래커의 둥근 귀가 어디에 있나요?",
+    "related": ["octonauts-barnacles", "octonauts-natquik"]
+  },
+  {
+    "id": "octonauts-bud",
+    "name": "버드",
+    "aliases": ["Bud"],
+    "role": "물가의 비버 건축가",
+    "intro": "손재주가 좋은 비버 건축가예요.",
+    "observe": "버드의 앞니는 다른 친구들의 이와 어떻게 다른가요?",
+    "related": ["octonauts-tweak", "octonauts-marsh"]
+  },
+  {
+    "id": "octonauts-selva",
+    "name": "셀바",
+    "aliases": ["Selva"],
+    "role": "식물을 연구하는 옥토 요원",
+    "intro": "여러 식물을 돌보는 이구아나예요.",
+    "observe": "셀바의 몸과 꼬리는 어떤 색인가요?",
+    "related": ["octonauts-paani", "octonauts-shellington"]
+  },
+  {
+    "id": "octonauts-grouber",
+    "name": "그루버",
+    "aliases": ["Grouber"],
+    "role": "물고기 과자를 좋아하는 베지멀",
+    "intro": "덩치가 크고 몸이 보라색이에요.",
+    "observe": "그루버의 몸에서 보라색과 다른 색을 찾아볼까요?",
+    "related": ["octonauts-tunip", "octonauts-tominnow"]
+  },
+  {
+    "id": "octonauts-tominnow",
+    "name": "토미노",
+    "aliases": ["Tominnow"],
+    "role": "토마토를 닮은 베지멀",
+    "intro": "빨간 토마토를 닮은 베지멀이에요.",
+    "observe": "토미노의 꼬리와 토마토를 닮은 머리를 찾아볼까요?",
+    "related": ["octonauts-tunip", "octonauts-grouber"]
+  },
+  {
+    "id": "octonauts-bianca",
+    "name": "비앙카",
+    "aliases": ["Bianca"],
+    "role": "바나클의 쌍둥이 동생",
+    "intro": "바나클과 닮은 북극곰이에요.",
+    "observe": "바나클이랑 비앙카의 그림에서 닮은 곳은 어디인가요?",
+    "related": ["octonauts-barnacles", "octonauts-tracker"]
+  },
+  {
+    "id": "octonauts-periwinkle",
+    "name": "페리 윙클",
+    "aliases": ["Periwinkle", "페리윙클"],
+    "role": "아기 해달",
+    "intro": "펄의 아들이자 셸링턴의 조카예요.",
+    "observe": "페리 윙클의 수염은 얼굴 어디에 있나요?",
+    "related": ["octonauts-pearl", "octonauts-shellington"]
+  },
+  {
+    "id": "octonauts-boris",
+    "name": "보리스",
+    "aliases": ["Boris"],
+    "role": "일각고래 친구",
+    "intro": "바나클과 절친한 일각고래예요.",
+    "observe": "보리스의 긴 엄니는 머리 어디에서 나오나요?",
+    "related": ["octonauts-barnacles", "octonauts-tracker"]
+  },
+  {
+    "id": "octonauts-pete",
+    "name": "피트",
+    "aliases": ["Pete"],
+    "role": "콰지의 앵무새고기 조수",
+    "intro": "보물찾기를 하던 콰지가 만난 물고기예요.",
+    "observe": "피트는 입이 앵무새의 부리와 얼마나 닮았나요?",
+    "related": ["octonauts-kwazii", "octonauts-calico-jack"]
+  },
+  {
+    "id": "octonauts-coba",
+    "name": "코바",
+    "aliases": ["Coba"],
+    "role": "동굴에서 만난 아기 문어",
+    "intro": "해저 동굴에서 옥토넛이 만난 작은 문어예요.",
+    "observe": "작은 코바의 팔은 그림에서 몇 개 보이나요?",
+    "related": ["octonauts-peso", "octonauts-ryla", "octonauts-inkling"]
+  },
+  {
+    "id": "octonauts-mortimer",
+    "name": "몰티머 경",
+    "aliases": ["Mortimer"],
+    "role": "몸을 바꾸는 흉내문어",
+    "intro": "다른 바다 생물처럼 보이게 몸을 바꾸는 문어예요.",
+    "observe": "몰티머 경의 몸에는 어떤 줄무늬가 있나요?",
+    "related": ["octonauts-inkling", "octonauts-shellington"]
   }
 ];

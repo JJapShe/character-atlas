@@ -162,6 +162,247 @@ globalThis.atlasWings = (() => {
       intro: '코에 달린 커다란 드릴로 땅굴을 파요.',
       observe: '두두의 노란 안전모와 둥근 드릴을 찾아볼까요?',
       related: ['wings-grand-albert', 'wings-bello']
+    },
+    {
+      id: 'wings-jimbo',
+      name: '코보',
+      role: '첫 관제사',
+      intro: '관제탑에서 호기에게 배달 소식을 알려 줘요.',
+      observe: '코보가 쓰고 있는 모자를 찾아볼까요?',
+      related: ['wings-jett', 'wings-sky']
+    },
+    {
+      id: 'wings-big-wing',
+      name: '빅윙',
+      role: '대형 여객기',
+      intro: '커다란 날개를 가진 여객기예요.',
+      observe: '빅윙의 날개에 엔진이 몇 개 보이나요?',
+      related: ['wings-jett', 'wings-jimbo']
+    },
+    {
+      id: 'wings-roy',
+      name: '꽁지',
+      aliases: ['Roy', '로이'],
+      role: '공항 카트',
+      intro: '작은 기차처럼 생긴 공항 카트예요.',
+      observe: '꽁지의 바퀴는 몸의 어디에 있나요?',
+      related: ['wings-donnie', 'wings-jimbo']
+    },
+    {
+      id: 'wings-sechan',
+      name: '세찬',
+      role: '남극 비행기',
+      intro: '남극 이야기에서 만나는 비행기예요.',
+      observe: '세찬의 프로펠러가 달린 곳을 찾아볼까요?',
+      related: ['wings-jett', 'wings-bora']
+    },
+    {
+      id: 'wings-chase',
+      name: '에이스',
+      aliases: ['Chase'],
+      role: '변신하는 스파이 비행기',
+      intro: '임무에 맞춰 여러 탈것으로 변해요.',
+      observe: '에이스의 날개와 몸은 각각 무슨 색인가요?',
+      related: ['wings-jett', 'wings-paul']
+    },
+    {
+      id: 'wings-flip',
+      name: '피구',
+      aliases: ['Flip', '플리프'],
+      role: '운동을 좋아하는 비행기',
+      intro: '하늘을 나는 스포츠 선수예요.',
+      observe: '피구의 몸에서 운동복처럼 보이는 무늬를 찾아볼까요?',
+      related: ['wings-jett', 'wings-jerome']
+    },
+    {
+      id: 'wings-papa-truck',
+      name: '파파트럭',
+      role: '장비를 나르는 트럭',
+      intro: '필요한 장비를 실어 나르는 트럭이에요.',
+      observe: '로봇이 된 파파트럭에서 트럭 바퀴를 찾아볼까요?',
+      related: ['wings-donnie', 'wings-scoop', 'wings-remi']
+    },
+    {
+      id: 'wings-sky',
+      name: '하늘이',
+      aliases: ['하늘'],
+      role: '슈퍼윙스 관제사',
+      intro: '코보의 뒤를 이어 관제실에서 일해요.',
+      observe: '하늘이가 탄 발판의 색을 찾아볼까요?',
+      related: ['wings-jimbo', 'wings-jett']
+    },
+    {
+      id: 'wings-neo',
+      name: '네오',
+      role: '드론 비행기',
+      intro: '위험에 빠진 친구를 구하는 드론이에요.',
+      observe: '네오에서 드론을 닮은 부분을 찾아볼까요?',
+      related: ['wings-jett', 'wings-sky']
+    },
+    {
+      id: 'wings-scoop',
+      name: '포키',
+      aliases: ['Scoop', '스쿱'],
+      role: '만들기팀 굴착기',
+      intro: '커다란 삽으로 흙을 뜨는 굴착기예요.',
+      observe: '포키의 삽은 어디에 달려 있나요?',
+      related: ['wings-donnie', 'wings-remi', 'wings-papa-truck']
+    },
+    {
+      id: 'wings-remi',
+      name: '레미',
+      role: '만들기팀 레미콘',
+      intro: '빙글빙글 도는 통을 실은 차예요.',
+      observe: '레미의 시멘트 통은 어디에 있나요?',
+      related: ['wings-donnie', 'wings-scoop', 'wings-papa-truck']
+    },
+    {
+      id: 'wings-joy',
+      name: '조이',
+      role: '구조팀 구급차',
+      intro: '아리와 함께하는 구급차예요.',
+      observe: '조이의 앞과 위에서 구급차 표시를 찾아볼까요?',
+      related: ['wings-dizzy', 'wings-sparky']
+    },
+    {
+      id: 'wings-sparky',
+      name: '로키',
+      aliases: ['Sparky', '스파키'],
+      role: '구조팀 소방차',
+      intro: '물대포를 쓰는 소방차예요.',
+      observe: '로키의 빨간 몸 위에 어떤 장비가 보이나요?',
+      related: ['wings-dizzy', 'wings-joy']
+    },
+    {
+      id: 'wings-officer-kim',
+      name: '김순경',
+      role: '경찰팀 순찰차',
+      intro: '봉반장과 함께하는 경찰차예요.',
+      observe: '지붕의 경광등에서 어떤 색을 볼 수 있나요?',
+      related: ['wings-paul', 'wings-detective-bae']
+    },
+    {
+      id: 'wings-detective-bae',
+      name: '배형사',
+      role: '경찰팀 비행기',
+      intro: '하늘을 날 수 있는 경찰팀 형사예요.',
+      observe: '배형사의 커다란 프로펠러는 날개의 어느 쪽에 있나요?',
+      related: ['wings-paul', 'wings-officer-kim']
+    },
+    {
+      id: 'wings-astro',
+      name: '한별',
+      aliases: ['Astro', '아스트로', '한별이'],
+      role: '갤럭시팀 우주선',
+      intro: '샛별과 한 팀인 우주선이에요.',
+      observe: '한별의 날개 양쪽은 같은 모양인가요?',
+      related: ['wings-astra', 'wings-rover']
+    },
+    {
+      id: 'wings-rover',
+      name: '로버',
+      role: '갤럭시팀 우주 본부',
+      intro: '갤럭시팀의 커다란 우주 본부예요.',
+      observe: '로버에서 창문처럼 보이는 부분이 어디에 있나요?',
+      related: ['wings-astra', 'wings-astro']
+    },
+    {
+      id: 'wings-swampy',
+      name: '누피',
+      aliases: ['Swampy', '스웜피'],
+      role: '아쿠아팀 호버크래프트',
+      intro: '물 위를 미끄러지듯 움직이는 친구예요.',
+      observe: '누피의 몸 아래쪽은 어떤 모양인가요?',
+      related: ['wings-mira', 'wings-willy']
+    },
+    {
+      id: 'wings-willy',
+      name: '해리',
+      aliases: ['Willy', '윌리'],
+      role: '아쿠아팀 잠수함',
+      intro: '물속을 살피는 잠수함이에요.',
+      observe: '물속을 내다볼 수 있는 창이 어디에 있나요?',
+      related: ['wings-mira', 'wings-swampy']
+    },
+    {
+      id: 'wings-uju',
+      name: '우주',
+      role: '날아다니는 대원',
+      intro: '등에 날아다니는 장치를 달고 있어요.',
+      observe: '우주의 등에 달린 장치를 찾아볼까요?',
+      related: ['wings-jett', 'wings-sky']
+    },
+    {
+      id: 'wings-bucky',
+      name: '버키',
+      role: '곤충 비행기',
+      intro: '자연을 좋아하는 곤충 비행기예요.',
+      observe: '버키에서 곤충을 닮은 곳을 찾아볼까요?',
+      related: ['wings-bello', 'wings-jett']
+    },
+    {
+      id: 'wings-bora',
+      name: '보라',
+      role: '눈과 얼음의 달인',
+      intro: '스키를 타고 얼음에서 멋진 동작을 보여 줘요.',
+      observe: '보라색은 날개와 몸 중 어디에서 더 크게 보이나요?',
+      related: ['wings-sechan', 'wings-flip']
+    },
+    {
+      id: 'wings-sunny',
+      name: '써니',
+      role: '노래하는 비행기',
+      intro: '써니펫과 함께 노래하는 친구예요.',
+      observe: '써니의 얼굴과 날개에는 각각 어떤 색이 보이나요?',
+      related: ['wings-jerome', 'wings-jett']
+    },
+    {
+      id: 'wings-leo',
+      name: '레오',
+      role: '하늘을 나는 자동차',
+      intro: '레아와 아빠가 만든 날아다니는 자동차예요.',
+      observe: '자동차로 달릴 때 쓰는 바퀴가 로봇 몸 어디에 남아 있나요?',
+      related: ['wings-jett', 'wings-donnie']
+    },
+    {
+      id: 'wings-golden-boy',
+      name: '골든보이',
+      role: '황금빛 비행기',
+      intro: '호기의 배달에 끼어들곤 해요.',
+      observe: '골든보이의 몸에서 반짝이는 부분을 찾아볼까요?',
+      related: ['wings-jett', 'wings-jerome']
+    },
+    {
+      id: 'wings-narae',
+      name: '나래',
+      role: '항공박물관 친구',
+      intro: '국립항공박물관을 대표하는 캐릭터예요.',
+      observe: '나래의 그림에서 비행기를 떠올리게 하는 곳은 어디인가요?',
+      related: ['wings-jett', 'wings-grand-albert']
+    },
+    {
+      id: 'wings-jett-pet',
+      name: '호기펫',
+      role: '호기를 돕는 슈퍼펫',
+      intro: '작은 몸으로 호기와 함께 다녀요.',
+      observe: '호기펫의 빨간 몸과 둥근 날개 끝을 찾아볼까요?',
+      related: ['wings-jett', 'wings-dizzy-pet', 'wings-donnie-pet']
+    },
+    {
+      id: 'wings-dizzy-pet',
+      name: '아리펫',
+      role: '아리를 돕는 슈퍼펫',
+      intro: '아리와 닮은 분홍색 슈퍼펫이에요.',
+      observe: '아리펫의 분홍색 회전날개는 몇 개가 보이나요?',
+      related: ['wings-dizzy', 'wings-jett-pet', 'wings-donnie-pet']
+    },
+    {
+      id: 'wings-donnie-pet',
+      name: '도니펫',
+      role: '도니를 돕는 슈퍼펫',
+      intro: '도니와 함께하는 노란 슈퍼펫이에요.',
+      observe: '도니펫의 파란 부분을 모두 찾아볼까요?',
+      related: ['wings-donnie', 'wings-jett-pet', 'wings-dizzy-pet']
     }
   ];
 })();
