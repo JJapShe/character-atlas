@@ -39,6 +39,20 @@ globalThis.atlasPoli = [
         "caption": "폴리 로봇 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/Hicyw71R6sr1kSSeUb-dhmS8EcOdlyuPEO0bDpdN3mGb-jG8kLP67myNDq-hOFK6_6jY7UqMStHcAI97EonT8Wh5F5JyhwAAasRfs5uVexLpYvjNXNkz0lHkJJcjRYwQXN0Zeq-qUM1uxvqEF3ztmg.webp"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_177_thum.jpg",
+        "alt": "모래바람 속에서 나란히 선 폴리와 로이",
+        "caption": "모래바람 속에서 나란히 선 폴리와 로이",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
+      },
+      {
+        "url": "https://image.tving.com/ntgs/contents/CTC/caie/CAIE0400/com/20231205/0115/E004098234.jpg/dims/resize/F_webp,600",
+        "alt": "어두운 곳을 살피는 드로니·엠버·로이·폴리",
+        "caption": "어두운 곳을 살피는 드로니·엠버·로이·폴리",
+        "credit": "티빙 · 로이비쥬얼",
+        "sourceUrl": "https://www.tving.com/contents/P001750034"
       }
     ]
   },
@@ -81,6 +95,34 @@ globalThis.atlasPoli = [
         "caption": "로이 로봇 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/h9Zy1KJRrghlQ63IR4XFg2T_ZTA8Eo20qZe83h-uxeFgBN_MJLGpfTCjwPE_rj5NLQFtwDz_I9GGMk_FOK5AmXphrnJAVVwjQv5YSnlPgf9BIVj016DRGz6fdZ6XDJVepHLRahSOT1R1xooLsbqZzw.webp"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_177_thum.jpg",
+        "alt": "모래바람 속에서 나란히 선 폴리와 로이",
+        "caption": "모래바람 속에서 나란히 선 폴리와 로이",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_827_thum.jpg",
+        "alt": "바닷가를 함께 지나가는 드로니와 로이",
+        "caption": "바닷가를 함께 지나가는 드로니와 로이",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_286_thum.jpg",
+        "alt": "화재 현장에서 호스를 쓰는 로이",
+        "caption": "화재 현장에서 호스를 쓰는 로이",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
+      },
+      {
+        "url": "https://image.tving.com/ntgs/contents/CTC/caie/CAIE0400/com/20231205/0115/E004098234.jpg/dims/resize/F_webp,600",
+        "alt": "어두운 곳을 살피는 드로니·엠버·로이·폴리",
+        "caption": "어두운 곳을 살피는 드로니·엠버·로이·폴리",
+        "credit": "티빙 · 로이비쥬얼",
+        "sourceUrl": "https://www.tving.com/contents/P001750034"
       }
     ]
   },
@@ -123,6 +165,13 @@ globalThis.atlasPoli = [
         "caption": "엠버 로봇 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/1mqz_Uhc0z2GmZMy1pwMfcj2S2WFn6gDDBwHMyaSUTGkR20GeMHuLCPURFAWTd_DUjCq_0sbI74z52h8bgGa3drqIdwr9Yp_aO34kjpnVw9A66f0U0QVZ207jpbSg8lfWDonNx08gBzTJEk49L1L-g.webp"
+      },
+      {
+        "url": "https://image.tving.com/ntgs/contents/CTC/caie/CAIE0400/com/20231205/0115/E004098234.jpg/dims/resize/F_webp,600",
+        "alt": "어두운 곳을 살피는 드로니·엠버·로이·폴리",
+        "caption": "어두운 곳을 살피는 드로니·엠버·로이·폴리",
+        "credit": "티빙 · 로이비쥬얼",
+        "sourceUrl": "https://www.tving.com/contents/P001750034"
       }
     ]
   },
@@ -201,6 +250,20 @@ globalThis.atlasPoli = [
         "caption": "진 캐릭터 그림",
         "credit": "로보카폴리 공식 사이트 · ROI Visual / EBS",
         "sourceUrl": "https://www.robocarpoli.com/series/season1"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_549_thum.jpg",
+        "alt": "비행 장비와 헬멧을 착용한 진",
+        "caption": "비행 장비와 헬멧을 착용한 진",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_115_thum.jpg",
+        "alt": "등의 장비로 하늘을 나는 진",
+        "caption": "등의 장비로 하늘을 나는 진",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
       }
     ]
   },
@@ -377,6 +440,20 @@ globalThis.atlasPoli = [
         "caption": "샌디 자동차 모습과 로봇 모습",
         "credit": "로보카폴리 공식 사이트 · ROI Visual / EBS",
         "sourceUrl": "https://www.robocarpoli.com/series/season5"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_435_thum.jpg",
+        "alt": "모래 위에서 샌드보드를 타는 샌디",
+        "caption": "모래 위에서 샌드보드를 타는 샌디",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
+      },
+      {
+        "url": "https://cfm.yidio.com/images/movie/250842/backdrop-1280x720.jpg",
+        "alt": "사막에서 함께 출동하는 샌디·키튼·드로니",
+        "caption": "사막에서 함께 출동하는 샌디·키튼·드로니",
+        "credit": "Yidio · 작품 소개",
+        "sourceUrl": "https://www.yidio.com/movie/robocar-poli-special-the-story-of-the-desert-rescue/250842"
       }
     ]
   },
@@ -412,6 +489,13 @@ globalThis.atlasPoli = [
         "caption": "키튼 자동차 모습과 로봇 모습",
         "credit": "로보카폴리 공식 사이트 · ROI Visual / EBS",
         "sourceUrl": "https://www.robocarpoli.com/series/season5"
+      },
+      {
+        "url": "https://cfm.yidio.com/images/movie/250842/backdrop-1280x720.jpg",
+        "alt": "사막에서 함께 출동하는 샌디·키튼·드로니",
+        "caption": "사막에서 함께 출동하는 샌디·키튼·드로니",
+        "credit": "Yidio · 작품 소개",
+        "sourceUrl": "https://www.yidio.com/movie/robocar-poli-special-the-story-of-the-desert-rescue/250842"
       }
     ]
   },
@@ -447,6 +531,27 @@ globalThis.atlasPoli = [
         "caption": "드로니 비행 모습과 로봇 모습",
         "credit": "로보카폴리 공식 사이트 · ROI Visual / EBS",
         "sourceUrl": "https://www.robocarpoli.com/series/season5"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_827_thum.jpg",
+        "alt": "바닷가를 함께 지나가는 드로니와 로이",
+        "caption": "바닷가를 함께 지나가는 드로니와 로이",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
+      },
+      {
+        "url": "https://cfm.yidio.com/images/movie/250842/backdrop-1280x720.jpg",
+        "alt": "사막에서 함께 출동하는 샌디·키튼·드로니",
+        "caption": "사막에서 함께 출동하는 샌디·키튼·드로니",
+        "credit": "Yidio · 작품 소개",
+        "sourceUrl": "https://www.yidio.com/movie/robocar-poli-special-the-story-of-the-desert-rescue/250842"
+      },
+      {
+        "url": "https://image.tving.com/ntgs/contents/CTC/caie/CAIE0400/com/20231205/0115/E004098234.jpg/dims/resize/F_webp,600",
+        "alt": "어두운 곳을 살피는 드로니·엠버·로이·폴리",
+        "caption": "어두운 곳을 살피는 드로니·엠버·로이·폴리",
+        "credit": "티빙 · 로이비쥬얼",
+        "sourceUrl": "https://www.tving.com/contents/P001750034"
       }
     ]
   },
@@ -489,6 +594,13 @@ globalThis.atlasPoli = [
         "caption": "스푸키 애니메이션 장면",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/3jaxLo7fcxa1WdYQGg4I33KH_HjaSOCnAoDTO8ur9NBs6GC1hJFyU4DYAKeOJ4KPtQFgTUseu7yyUB1JtE2rvHJFZup0C7RxsZYIL-p3L21w9Iw4hlaZFiGsBTZWEqSavVsBnMq9iPlyifDMqmLFeQ.webp"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_382_thum.jpg",
+        "alt": "마을 정원 앞의 스푸키·클리니·포스티·데이지",
+        "caption": "마을 정원 앞의 스푸키·클리니·포스티·데이지",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
       }
     ]
   },
@@ -573,6 +685,13 @@ globalThis.atlasPoli = [
         "caption": "포스티 애니메이션 장면",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/hVnx7pjWHKxDWcMmMPNfurlqNZp5J3IRgyw3EWAjVrjDgk_kScdfzlFNxxxBINz37aZ4E4eeuNGkkxx2KdeGHRv1WdMe5hiMya6-R1yqUXUqBumMFryM1peD420D72Xv4S0Nshnr9TivGeZkjlMWMw.webp"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_382_thum.jpg",
+        "alt": "마을 정원 앞의 스푸키·클리니·포스티·데이지",
+        "caption": "마을 정원 앞의 스푸키·클리니·포스티·데이지",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
       }
     ]
   },
@@ -615,6 +734,13 @@ globalThis.atlasPoli = [
         "caption": "클리니 애니메이션 장면",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/XPBwyhh5WIU3ji4HTDx_LkThOAOODO8E3utgSSGuZV169dgiTxBuHHPzR1KXgujr8eJ2hVltulUlckHA8SnxGRsmhcGRV5PXRy5fz1KGKCLnTsImFVeuDxBD328ECgHoFusilJEYv1x1Wk4cHnvzMw.webp"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_382_thum.jpg",
+        "alt": "마을 정원 앞의 스푸키·클리니·포스티·데이지",
+        "caption": "마을 정원 앞의 스푸키·클리니·포스티·데이지",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
       }
     ]
   },
@@ -1325,6 +1451,13 @@ globalThis.atlasPoli = [
         "caption": "데이지 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/38Chf4ig3nTz6YHFBCNTUdILsuX4lzWWOq88vNVJN_URzK8m8vQRUrfIvwJ-bC-pidaSt2SDVc0r34a0r3hXOvksEgvFlnoeKZGmuIUTjVDFhOQSN3r5ehToUo9zpzuntGliru9qYaplV40tMLXU4Q.webp"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20220302/p1065599248404046_382_thum.jpg",
+        "alt": "마을 정원 앞의 스푸키·클리니·포스티·데이지",
+        "caption": "마을 정원 앞의 스푸키·클리니·포스티·데이지",
+        "credit": "아이러브캐릭터 · 로이비쥬얼",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
       }
     ]
   },

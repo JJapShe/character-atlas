@@ -1,11 +1,7 @@
 globalThis.atlasWings = (() => {
   const licensing = {
     label: '퍼니플럭스 캐릭터 소개',
-    url: 'https://inabooth.io/en/ip/INB-0OKV-TLJD',
-  };
-  const broadcaster = {
-    label: 'BS11 방송 캐릭터 소개',
-    url: 'https://www.bs11.jp/anime/superwings/',
+    url: 'https://inabooth.io/ko/ip/INB-0OKV-TLJD',
   };
   const guide = {
     label: 'Tiny Pop 캐릭터 안내',
@@ -15,16 +11,6 @@ globalThis.atlasWings = (() => {
     label: '슈퍼윙스 공식 시즌 4 예고편',
     url: 'https://www.youtube.com/watch?v=a8qmyq1Ya2Y',
   };
-
-  function broadcastImage(filename, name, alt) {
-    return {
-      url: 'https://www.bs11.jp/anime/img/' + filename + '.jpg',
-      alt,
-      caption: name + '의 방송 소개 그림',
-      credit: 'BS11 · © FunnyFlux / Alpha',
-      sourceUrl: broadcaster.url,
-    };
-  }
 
   return [
     {
@@ -36,8 +22,14 @@ globalThis.atlasWings = (() => {
       description: '호기는 세계 곳곳의 아이들에게 상자를 가져다줘요. 배달하다 어려운 일이 생기면 친구들에게 도움을 청해요.',
       observe: '호기의 빨간 날개는 어디에 있을까요?',
       related: ['wings-dizzy', 'wings-donnie', 'wings-jerome'],
-      sources: [licensing, guide, broadcaster],
-      media: [broadcastImage('chara-JET', '호기', '빨간색과 흰색 몸에 양옆으로 날개가 달린 호기')],
+      sources: [licensing, guide],
+      media: [{
+        url: "https://inabooth.io/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Finabooth-prod.firebasestorage.app%2Fproduction%2Fcharacter-files%2F0ded8bcc-3cf5-4f92-bb12-9162868ff538.jpg&w=3840&q=75",
+        alt: "호기 공식 한국어 소개 그림",
+        caption: "호기 공식 한국어 소개 그림",
+        credit: "퍼니플럭스 · 이나부스",
+        sourceUrl: "https://inabooth.io/ko/ip/INB-0OKV-TLJD",
+      }],
     },
     {
       id: 'wings-dizzy',
@@ -48,8 +40,14 @@ globalThis.atlasWings = (() => {
       description: '아리는 머리 위의 날개를 빙빙 돌려 날아요. 위험한 곳에 있는 친구를 구할 때는 구조 줄을 써요.',
       observe: '아리의 빙빙 도는 날개를 손가락으로 가리켜 볼까요?',
       related: ['wings-jett', 'wings-paul', 'wings-mira'],
-      sources: [licensing, guide, broadcaster],
-      media: [broadcastImage('chara-DIZZY', '아리', '머리 위에 회전 날개가 있는 분홍 헬리콥터 아리')],
+      sources: [licensing, guide],
+      media: [{
+        url: "https://inabooth.io/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Finabooth-prod.firebasestorage.app%2Fproduction%2Fcharacter-files%2Fbd349991-429d-4d00-b3ae-c8c8019935cb.jpg&w=3840&q=75",
+        alt: "아리 공식 한국어 소개 그림",
+        caption: "아리 공식 한국어 소개 그림",
+        credit: "퍼니플럭스 · 이나부스",
+        sourceUrl: "https://inabooth.io/ko/ip/INB-0OKV-TLJD",
+      }],
     },
     {
       id: 'wings-donnie',
@@ -60,8 +58,14 @@ globalThis.atlasWings = (() => {
       description: '도니는 공구 상자에서 연장을 꺼내요. 물건을 고치고 친구에게 필요한 것도 만들어요.',
       observe: '도니의 몸에서 노란 곳을 찾아볼까요?',
       related: ['wings-jett', 'wings-astra'],
-      sources: [licensing, guide, broadcaster],
-      media: [broadcastImage('chara-DONNY', '도니', '노란 몸과 파란 무늬가 보이는 도니')],
+      sources: [licensing, guide],
+      media: [{
+        url: "https://inabooth.io/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Finabooth-prod.firebasestorage.app%2Fproduction%2Fcharacter-files%2Fc7c73060-473d-431f-9c90-a1ddaf7eea60.jpg&w=3840&q=75",
+        alt: "도니 공식 한국어 소개 그림",
+        caption: "도니 공식 한국어 소개 그림",
+        credit: "퍼니플럭스 · 이나부스",
+        sourceUrl: "https://inabooth.io/ko/ip/INB-0OKV-TLJD",
+      }],
     },
     {
       id: 'wings-jerome',
@@ -75,9 +79,14 @@ globalThis.atlasWings = (() => {
       sources: [
         { label: '슈퍼윙스 공식 재롬 영상', url: 'https://www.youtube.com/watch?v=bsi2MsaGfew' },
         guide,
-        broadcaster,
       ],
-      media: [broadcastImage('chara-JEROM', '재롬', '파란 몸에 노란 무늬가 있는 재롬')],
+      media: [{
+        url: "https://i.namu.wiki/i/23ALfkHwC1cwbEpX4RwCy4MFTBp5ZNYoVgjWNmJxzHFaXte7UuImTNGKiH_LznWQUX_czaIDv3kD26fDDpmGGRt4IXl0tRim0wrAkv6sc0h4JHXRkzjuyUDz1srVsbhL6QOiB9qjNcVI9bfjok8mFA.webp",
+        alt: "재롬의 로봇 모습",
+        caption: "재롬의 로봇 모습",
+        credit: "나무위키 이미지",
+        sourceUrl: "https://namu.wiki/w/%EC%9E%AC%EB%A1%AC#s-1",
+      }],
     },
     {
       id: 'wings-mira',
@@ -91,9 +100,14 @@ globalThis.atlasWings = (() => {
       sources: [
         { label: '슈퍼윙스 공식 미나 영상', url: 'https://www.youtube.com/watch?v=q1Kazpq-mQo' },
         guide,
-        broadcaster,
       ],
-      media: [broadcastImage('chara-MILA', '미나', '초록색과 흰색 몸을 가진 미나')],
+      media: [{
+        url: "https://i.namu.wiki/i/MBK9-hlGU_PSaXhrRITF0IK7CuKbtp8b5WIfZizuKQUhnYxiL1meLVzsEbdO5jJkx3B3a3HpfDS0EjX5cUZ28ngwONxw6fkQjGjV1xHAaSFpxQfu2w1zubw9WyUJhq-JgInpghs6tWCgnn65HaKWqg.webp",
+        alt: "미나의 로봇 모습",
+        caption: "미나의 로봇 모습",
+        credit: "나무위키 이미지",
+        sourceUrl: "https://namu.wiki/w/%EB%AF%B8%EB%82%98(%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4)#s-1",
+      }],
     },
     {
       id: 'wings-paul',
@@ -104,8 +118,14 @@ globalThis.atlasWings = (() => {
       description: '봉반장은 공항을 돌며 비행기와 짐이 안전한지 살펴요. 문제가 생기면 작은 단서도 잘 찾아요.',
       observe: '봉반장의 파란색과 흰색은 각각 어디에 있을까요?',
       related: ['wings-jett', 'wings-dizzy'],
-      sources: [licensing, guide, broadcaster],
-      media: [broadcastImage('chara-POLE', '봉반장', '파란색과 흰색 몸을 가진 경찰 비행기 봉반장')],
+      sources: [licensing, guide],
+      media: [{
+        url: "https://inabooth.io/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Finabooth-prod.firebasestorage.app%2Fproduction%2Fcharacter-files%2F71391fb5-8972-4b28-9643-aa6f42161026.jpg&w=3840&q=75",
+        alt: "봉반장 공식 한국어 소개 그림",
+        caption: "봉반장 공식 한국어 소개 그림",
+        credit: "퍼니플럭스 · 이나부스",
+        sourceUrl: "https://inabooth.io/ko/ip/INB-0OKV-TLJD",
+      }],
     },
     {
       id: 'wings-astra',
@@ -141,9 +161,14 @@ globalThis.atlasWings = (() => {
       sources: [
         { label: '슈퍼윙스 공식 주주 영상', url: 'https://www.youtube.com/watch?v=_UvhkVrEhk8' },
         guide,
-        broadcaster,
       ],
-      media: [broadcastImage('chara-BELO', '주주', '얼룩말처럼 줄무늬가 있는 프로펠러 비행기 주주')],
+      media: [{
+        url: "https://i.namu.wiki/i/5BFW4u54l0HSteNXQpIiN6dOAtjWH6WXGl7BH6H45VyisiBgICzPCI7AcEPpA-TVQdgCZarhHOus7z5gBTluWrTRd5_TVNIRUkXV_n5uIVKiACG-Du1ZijOw0zOUobrhkffUT3uo3lk5DiygQSl73w.webp",
+        alt: "주주의 로봇 모습",
+        caption: "주주의 로봇 모습",
+        credit: "나무위키 이미지",
+        sourceUrl: "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-2",
+      }],
     },
     {
       id: 'wings-grand-albert',
