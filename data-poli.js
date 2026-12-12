@@ -74,6 +74,20 @@ globalThis.atlasPoli = [
         "caption": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
         "credit": "로보카폴리 TV · 공식 한국어 영상",
         "sourceUrl": "https://www.youtube.com/watch?v=Seh6rpVMCKM"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/BdjCHJ0A28W8WLsLBPAHLw/1200x675.jpg",
+        "alt": "폴리 앞에서 자전거를 타는 제니",
+        "caption": "폴리 앞에서 자전거를 타는 제니",
+        "credit": "Apple TV 한국 · 로이비쥬얼",
+        "sourceUrl": "https://tv.apple.com/kr/episode/episode/umc.cmc.4uuuz3guucddgxhssidfd00cl"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/_WJ_tnbELZw/hq3.jpg",
+        "alt": "항구에 모인 크레인 삼형제와 테리·폴리·로이·헬리",
+        "caption": "항구에 모인 크레인 삼형제와 테리·폴리·로이·헬리",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=_WJ_tnbELZw"
       }
     ]
   },
@@ -158,6 +172,13 @@ globalThis.atlasPoli = [
         "caption": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
         "credit": "로보카폴리 TV · 공식 한국어 영상",
         "sourceUrl": "https://www.youtube.com/watch?v=Seh6rpVMCKM"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/_WJ_tnbELZw/hq3.jpg",
+        "alt": "항구에 모인 크레인 삼형제와 테리·폴리·로이·헬리",
+        "caption": "항구에 모인 크레인 삼형제와 테리·폴리·로이·헬리",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=_WJ_tnbELZw"
       }
     ]
   },
@@ -270,6 +291,20 @@ globalThis.atlasPoli = [
         "caption": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
         "credit": "로보카폴리 TV · 공식 한국어 영상",
         "sourceUrl": "https://www.youtube.com/watch?v=Seh6rpVMCKM"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/wdnZRSpdIn8/hqdefault.jpg",
+        "alt": "늪에 빠진 맥스를 구조하는 헬리",
+        "caption": "늪에 빠진 맥스를 구조하는 헬리",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=wdnZRSpdIn8"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/_WJ_tnbELZw/hq3.jpg",
+        "alt": "항구에 모인 크레인 삼형제와 테리·폴리·로이·헬리",
+        "caption": "항구에 모인 크레인 삼형제와 테리·폴리·로이·헬리",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=_WJ_tnbELZw"
       }
     ]
   },
@@ -320,6 +355,13 @@ globalThis.atlasPoli = [
         "caption": "등의 장비로 하늘을 나는 진",
         "credit": "아이러브캐릭터 · 로이비쥬얼",
         "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=1065599248404046"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/H08EfcBXG76jv3HlLxQzfA/1200x675.jpg",
+        "alt": "행사장에서 진과 나란히 선 머스티",
+        "caption": "행사장에서 진과 나란히 선 머스티",
+        "credit": "Apple TV 한국 · 로이비쥬얼",
+        "sourceUrl": "https://tv.apple.com/kr/episode/episode/umc.cmc.2d2yqggl44si7p9ra1sk0lle2"
       }
     ]
   },
@@ -706,6 +748,13 @@ globalThis.atlasPoli = [
         "caption": "골목길에서 캡과 함께 선 폴리와 엠버",
         "credit": "Apple TV 한국 · 로보카폴리",
         "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%80%E1%85%A9%E1%86%AF%E1%84%86%E1%85%A9%E1%86%A8%E1%84%80%E1%85%B5%E1%86%AF%E1%84%8B%E1%85%A6%E1%84%89%E1%85%A5-%E1%84%8C%E1%85%A1%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8E%E1%85%A1%E1%84%85%E1%85%B3%E1%86%AF-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%82%E1%85%A1%E1%84%86%E1%85%A7%E1%86%AB/umc.cmc.19t6srp994btnr7nzoa7tankz?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
+      },
+      {
+        "url": "https://photos.tf1.fr/1200/720/robocar-poli-s01-e26-un-nouvel-habitant-a-vroom-ville-91670065-1697129229-dd6132-2d03ed-0%401x.jpg",
+        "alt": "도로에서 나란히 선 후퍼와 캡",
+        "caption": "도로에서 나란히 선 후퍼와 캡",
+        "credit": "TF1+ · 로보카 폴리",
+        "sourceUrl": "https://www.tf1.fr/fr-lu/tf1/robocar-poli/videos/robocar-poli-s01-e26-un-nouvel-habitant-a-vroom-ville-91670065.html"
       }
     ]
   },
@@ -836,6 +885,20 @@ globalThis.atlasPoli = [
         "caption": "덤푸 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/hNSw5rIwdBo-E3vTCYIpb4oyTcdK1qjWt-0KvKJVwd41rhpHYOW_5idQ51upp-qOZKF7VMNTq2In4koQVvLwCDmkp2lQq1Dh_qFaLIDj-fhfP5jRaEH8t38pHn_noIULW-ikAkzONQ98KFMjk2YwZg.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/AESwJ0ubNRk/hqdefault.jpg",
+        "alt": "덤푸·맥스·포크·브루너가 모인 중장비 친구들 영상 표지",
+        "caption": "덤푸·맥스·포크·브루너가 모인 중장비 친구들 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=AESwJ0ubNRk"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/AESwJ0ubNRk/hq2.jpg",
+        "alt": "공사장에 모인 브루너·포크·덤푸",
+        "caption": "공사장에 모인 브루너·포크·덤푸",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=AESwJ0ubNRk"
       }
     ]
   },
@@ -875,6 +938,20 @@ globalThis.atlasPoli = [
         "caption": "무지개색 공을 든 브루너",
         "credit": "로보카폴리 TV · 공식 한국어 영상",
         "sourceUrl": "https://www.youtube.com/watch?v=cbww6ck5kY8"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/AESwJ0ubNRk/hqdefault.jpg",
+        "alt": "덤푸·맥스·포크·브루너가 모인 중장비 친구들 영상 표지",
+        "caption": "덤푸·맥스·포크·브루너가 모인 중장비 친구들 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=AESwJ0ubNRk"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/AESwJ0ubNRk/hq2.jpg",
+        "alt": "공사장에 모인 브루너·포크·덤푸",
+        "caption": "공사장에 모인 브루너·포크·덤푸",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=AESwJ0ubNRk"
       }
     ]
   },
@@ -907,6 +984,20 @@ globalThis.atlasPoli = [
         "caption": "맥스 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/EE2mmCcxFi-nFCmeueJH5hIVB1uklPeMq0YgIV1skdnPs1dJC_bL3mQl8695yM_B60iIvBtrjqz3tTPWrjsk7F36JF_EwdoA9XdFUBbr2W4E2juiVS18S3bV219mq5uUD0WinSzT9QfTpkE5gEOzcQ.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/AESwJ0ubNRk/hqdefault.jpg",
+        "alt": "덤푸·맥스·포크·브루너가 모인 중장비 친구들 영상 표지",
+        "caption": "덤푸·맥스·포크·브루너가 모인 중장비 친구들 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=AESwJ0ubNRk"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/wdnZRSpdIn8/hqdefault.jpg",
+        "alt": "늪에 빠진 맥스를 구조하는 헬리",
+        "caption": "늪에 빠진 맥스를 구조하는 헬리",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=wdnZRSpdIn8"
       }
     ]
   },
@@ -939,6 +1030,27 @@ globalThis.atlasPoli = [
         "caption": "포크 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/vtBu1uB53fDbuq88F3zZoh5ZX02B9LJUirv5GeQVQvoEeLIdr3x_7Ruz1cusqNOiaUzGst5tDvHXJlQuMryVD0DTwg0Hg_Ex370p0S_nl_M2BTcLfFOAeAhXE3ataVbqQeuhtCrxdsRgsR_blNYHaw.webp"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/SbQnQ9GMXwvbZ87EiVag1Q/1200x675.jpg",
+        "alt": "나무 그루터기 곁에 선 포크",
+        "caption": "나무 그루터기 곁에 선 포크",
+        "credit": "Apple TV 한국 · 로이비쥬얼",
+        "sourceUrl": "https://tv.apple.com/kr/episode/episode/umc.cmc.52nthsj65dmmxp02toguju5dv"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/AESwJ0ubNRk/hqdefault.jpg",
+        "alt": "덤푸·맥스·포크·브루너가 모인 중장비 친구들 영상 표지",
+        "caption": "덤푸·맥스·포크·브루너가 모인 중장비 친구들 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=AESwJ0ubNRk"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/AESwJ0ubNRk/hq2.jpg",
+        "alt": "공사장에 모인 브루너·포크·덤푸",
+        "caption": "공사장에 모인 브루너·포크·덤푸",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=AESwJ0ubNRk"
       }
     ]
   },
@@ -970,6 +1082,13 @@ globalThis.atlasPoli = [
         "caption": "믹키 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/q7e6Va2t9GB71Gywx29CI35tjV7CpxRTOrQTqnKyEvkMG-__4cEsmgfJvR9fwW0ysDAjdJ4Cr0RgvN027DOig_uV2m0Tn_8018z1MdvFNprP_pLn7IW8mNwoPQd0i-ieR1giUETKKAsho-W03cNfyg.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/Ucmp3tVU7Hs/hqdefault.jpg",
+        "alt": "공사장에 있는 믹키가 나온 영상 표지",
+        "caption": "공사장에 있는 믹키가 나온 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=Ucmp3tVU7Hs"
       }
     ]
   },
@@ -1050,6 +1169,13 @@ globalThis.atlasPoli = [
         "caption": "캠프 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/WC3q5epL4Tv9kEeVyCnsWcJrmZxNCYJAq_68-nWa762riEzA7wom7jLs4geo6I2gvMFeBhu0Nt5tWJ9a2XMCh3apeN8XmUBaDT75Gt8DehGJDrrDIoloxQuiOrScRc4kVFxiEVSGRLgCHUj5soGplw.webp"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/gzkSsCIdmrx-ELJ3UzFcgQ/1200x675.jpg",
+        "alt": "산불 주의 표지판 곁의 캠프",
+        "caption": "산불 주의 표지판 곁의 캠프",
+        "credit": "Apple TV 한국 · 로이비쥬얼",
+        "sourceUrl": "https://tv.apple.com/kr/episode/episode/umc.cmc.3varb9p30fijjsg804ra9gxjk"
       }
     ]
   },
@@ -1081,6 +1207,20 @@ globalThis.atlasPoli = [
         "caption": "로디 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/5tJdcTnH1T7fZedJkUmFp2OItFmJ1IG7RolDnIPPXfbHsXwIElw4sOWMbgfyXf_ai543UySq_ZWUQZz7hiRirhyGFM44Tog2v9Y7X6toCknPWuHf3rmJTbYaScmNT7WDPrkdEuQuaIDROhogo55kRg.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/J7OCe3kcgQ4/hqdefault.jpg",
+        "alt": "브루니와 로디·미니·베니가 함께 나온 영상 표지",
+        "caption": "브루니와 로디·미니·베니가 함께 나온 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=J7OCe3kcgQ4"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/J7OCe3kcgQ4/hq1.jpg",
+        "alt": "비밀기지 안에 함께 있는 미니와 로디",
+        "caption": "비밀기지 안에 함께 있는 미니와 로디",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=J7OCe3kcgQ4"
       }
     ]
   },
@@ -1119,6 +1259,13 @@ globalThis.atlasPoli = [
         "caption": "비 오는 날 거리에 함께 선 로이·폴리·베니",
         "credit": "Apple TV 한국 · 로보카폴리",
         "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%87%E1%85%B5-%E1%84%8B%E1%85%A9%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%82%E1%85%A1%E1%86%AF-%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%AE%E1%84%8E%E1%85%B5%E1%86%A8/umc.cmc.5n59d8dau2odpcgazxsqsdcfy?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/J7OCe3kcgQ4/hqdefault.jpg",
+        "alt": "브루니와 로디·미니·베니가 함께 나온 영상 표지",
+        "caption": "브루니와 로디·미니·베니가 함께 나온 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=J7OCe3kcgQ4"
       }
     ]
   },
@@ -1150,6 +1297,27 @@ globalThis.atlasPoli = [
         "caption": "미니 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/UnH3wuQebo4wKgFxJzCfZCXXus670gCSQGxcgpWXRQ3OERBIzJHEUcevanKK33AJHG4KYRi95HWhg8ZZKWEya8ogbElufOG8hg56K7sVEeq93V5DovZIxl8KN7XToboQt43AIt6OvvchzabWzAyiLA.webp"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/eL_xcDmvJLPHlcx8T8UJnQ/1200x675.jpg",
+        "alt": "비밀기지에서 윙크하는 미니",
+        "caption": "비밀기지에서 윙크하는 미니",
+        "credit": "Apple TV 한국 · 로이비쥬얼",
+        "sourceUrl": "https://tv.apple.com/kr/episode/episode/umc.cmc.4a3dy8lw2ev24oza6x81nalk9"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/J7OCe3kcgQ4/hqdefault.jpg",
+        "alt": "브루니와 로디·미니·베니가 함께 나온 영상 표지",
+        "caption": "브루니와 로디·미니·베니가 함께 나온 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=J7OCe3kcgQ4"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/J7OCe3kcgQ4/hq1.jpg",
+        "alt": "비밀기지 안에 함께 있는 미니와 로디",
+        "caption": "비밀기지 안에 함께 있는 미니와 로디",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=J7OCe3kcgQ4"
       }
     ]
   },
@@ -1181,6 +1349,13 @@ globalThis.atlasPoli = [
         "caption": "브루니 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/SjbAiQZXS3D23CYl1O6ZAg_Gjj2CoZEgNRn_cp3PVus6z2xXPRA84r5LTKyTYhuzIC2GFi-sCzYkYay9am3c_F4U8MSx6j-oPsKRQ3OLSNmeibjK4OvyWz7Q2QpHVXptnqiWjEuz2d4GH2g0LhI_Hg.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/J7OCe3kcgQ4/hqdefault.jpg",
+        "alt": "브루니와 로디·미니·베니가 함께 나온 영상 표지",
+        "caption": "브루니와 로디·미니·베니가 함께 나온 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=J7OCe3kcgQ4"
       }
     ]
   },
@@ -1211,6 +1386,13 @@ globalThis.atlasPoli = [
         "caption": "머스티 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/3uCjcJ4SozTgJyKzlczEGtOV4bgPPmdisHuOBNLQL2cFJV7SjNrfFEJp4ax8oA2OacR-YsBf7emijaM-e1DF54Jcs298d6K1wayjXXf5Dcv_YKrvxWrGjRCwGVCIfR67gefBYmuPp_FLq5BzfId0Cw.webp"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/H08EfcBXG76jv3HlLxQzfA/1200x675.jpg",
+        "alt": "행사장에서 진과 나란히 선 머스티",
+        "caption": "행사장에서 진과 나란히 선 머스티",
+        "credit": "Apple TV 한국 · 로이비쥬얼",
+        "sourceUrl": "https://tv.apple.com/kr/episode/episode/umc.cmc.2d2yqggl44si7p9ra1sk0lle2"
       }
     ]
   },
@@ -1242,6 +1424,20 @@ globalThis.atlasPoli = [
         "caption": "테리 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/cnf5kmrXXNcVZZmDeYjc3iaqYzt0cUMBPNTyAvRghmiYvdkfVlsFsQQJbitq3QiruXfDEhFr8JxnV00OL7Y2mzf8XyYKwqFP-9w8z8E6-AMNdqCkBfFpuvclcB80vzPKeehKMBCIOhlXgOBLKq4zBg.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/yQZ0wqgpkFQ/hqdefault.jpg",
+        "alt": "항구의 리프티·크레인 삼형제·씨씨·마린·테리가 나온 영상 표지",
+        "caption": "항구의 리프티·크레인 삼형제·씨씨·마린·테리가 나온 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=yQZ0wqgpkFQ"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/_WJ_tnbELZw/hq3.jpg",
+        "alt": "항구에 모인 크레인 삼형제와 테리·폴리·로이·헬리",
+        "caption": "항구에 모인 크레인 삼형제와 테리·폴리·로이·헬리",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=_WJ_tnbELZw"
       }
     ]
   },
@@ -1273,6 +1469,20 @@ globalThis.atlasPoli = [
         "caption": "리프티 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/qy4zMRFYo4Z--brcfIOlQh2f2JBiMJXFW-pjjY6U9WEKoPhCHnhIooAV-Y_4JU9QSqM2zFEqEGsykdaqhbpKbDVR_6hZFQN8Dy6Pa0MNRlCrSpjZkU1WbuuvgBrT-kISwaVuWlQidGvs7Jd7lOxW1Q.webp"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/sGGRd78cCDdjSPW_t-FkWg/1200x675.jpg",
+        "alt": "숲길에 서 있는 리프티",
+        "caption": "숲길에 서 있는 리프티",
+        "credit": "Apple TV 한국 · 로이비쥬얼",
+        "sourceUrl": "https://tv.apple.com/kr/episode/episode/umc.cmc.3u1qxw53u3ug014lrmxj9r9ks"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/yQZ0wqgpkFQ/hqdefault.jpg",
+        "alt": "항구의 리프티·크레인 삼형제·씨씨·마린·테리가 나온 영상 표지",
+        "caption": "항구의 리프티·크레인 삼형제·씨씨·마린·테리가 나온 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=yQZ0wqgpkFQ"
       }
     ]
   },
@@ -1303,6 +1513,13 @@ globalThis.atlasPoli = [
         "caption": "마린 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/gONyKgNV2Fzkj621-wV4EHnCbQgaOyCm-jL3lezpxldNYHcGHEY_4g5hBwBpvP9QPaS2hsWnBfyc7yYNajiR7XVpaL9e1vX8jlbC4YomBoUP6eZ12bG5IZ94iZpD_mHROkUCod2gRuWAAGMqfcR-7A.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/yQZ0wqgpkFQ/hqdefault.jpg",
+        "alt": "항구의 리프티·크레인 삼형제·씨씨·마린·테리가 나온 영상 표지",
+        "caption": "항구의 리프티·크레인 삼형제·씨씨·마린·테리가 나온 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=yQZ0wqgpkFQ"
       }
     ]
   },
@@ -1334,6 +1551,13 @@ globalThis.atlasPoli = [
         "caption": "씨씨 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/xyiI7pV0l6kW70C_m87MfNM998XFMF8X3jYEGp--kvJUlZY0JlsKA_DYgcslnXfJfhsy_Btm6GTx0pCnFikan_ZD6rOgQ33C2IJRzNFI7EhlZ2LMoBoehYC5zRK4Ne3mJhYWIenToIxF7AmFtmT01g.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/yQZ0wqgpkFQ/hqdefault.jpg",
+        "alt": "항구의 리프티·크레인 삼형제·씨씨·마린·테리가 나온 영상 표지",
+        "caption": "항구의 리프티·크레인 삼형제·씨씨·마린·테리가 나온 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=yQZ0wqgpkFQ"
       }
     ]
   },
@@ -1368,6 +1592,20 @@ globalThis.atlasPoli = [
         "caption": "레키·레티·레피 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/Bur7MgCe3Ej4cRLA17Bjb2P3In9vrLepTqiCged0DE1Elebo0PwHxqBcoCzWLDeFTkxF08P4CSuCOIb2FcuTXed4S_xFeyvXnfC0mYdV9x4W2i4PJ3dMfQAbxIQS0WShRhW43bgvi9x9tl7qzhio7w.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/yQZ0wqgpkFQ/hqdefault.jpg",
+        "alt": "항구의 리프티·크레인 삼형제·씨씨·마린·테리가 나온 영상 표지",
+        "caption": "항구의 리프티·크레인 삼형제·씨씨·마린·테리가 나온 영상 표지",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=yQZ0wqgpkFQ"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/_WJ_tnbELZw/hq3.jpg",
+        "alt": "항구에 모인 크레인 삼형제와 테리·폴리·로이·헬리",
+        "caption": "항구에 모인 크레인 삼형제와 테리·폴리·로이·헬리",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=_WJ_tnbELZw"
       }
     ]
   },
@@ -1398,6 +1636,13 @@ globalThis.atlasPoli = [
         "caption": "타이탄 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/mwR48qCQSE45D6vemT4ohLlRvVmeiOkYJbL9bgDMalS-gNaBegn-9vYFmvMt7GqvTQhg8ph3oB0drcr1CZZhOPKXIfZsJ_aYYtX5SP7lsckUjxrLwjwEhIhlPK1RJfaOq18qzZGcGWZZyZNjZd3cEA.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/m_JpE1Ywqe0/hq1.jpg",
+        "alt": "길에 서 있는 타이탄",
+        "caption": "길에 서 있는 타이탄",
+        "credit": "로보카폴리 안전스쿨 · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=m_JpE1Ywqe0"
       }
     ]
   },
@@ -1429,6 +1674,13 @@ globalThis.atlasPoli = [
         "caption": "후퍼 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/IUEdqmPLCPiQY2SCU2PleGmRRKiNDb86jJDveBQetF9d46AF2NpENzJ_Vu4vLJp4DHb6uiC15UNgAoFQXcl7vN4ATCZE8qAoBMDKIPkwXE2ZM5fplFeKOCCPL3iRZpy9rSCcjDwovJJ_cu1UePU2AA.webp"
+      },
+      {
+        "url": "https://photos.tf1.fr/1200/720/robocar-poli-s01-e26-un-nouvel-habitant-a-vroom-ville-91670065-1697129229-dd6132-2d03ed-0%401x.jpg",
+        "alt": "도로에서 나란히 선 후퍼와 캡",
+        "caption": "도로에서 나란히 선 후퍼와 캡",
+        "credit": "TF1+ · 로보카 폴리",
+        "sourceUrl": "https://www.tf1.fr/fr-lu/tf1/robocar-poli/videos/robocar-poli-s01-e26-un-nouvel-habitant-a-vroom-ville-91670065.html"
       }
     ]
   },
@@ -1673,6 +1925,13 @@ globalThis.atlasPoli = [
         "caption": "스테이시 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/B12O47RoaV_pj9xectVsKugkNWe-QbMtbKbSsEd2wp95Uq5CBCJJXAw5jfH-l7kMdlNm8zK3z9m-EZErZEHneA.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/npTewtZiTh0/hq3.jpg",
+        "alt": "충전소 앞에 선 스테이시",
+        "caption": "충전소 앞에 선 스테이시",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=npTewtZiTh0"
       }
     ]
   },
@@ -1764,6 +2023,13 @@ globalThis.atlasPoli = [
         "caption": "메어리 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/uGbQQvgL9bR2it-FYQMxJS7pCL5st_H3CUIkpgmI4Lq5wnZ5hGWrQl-SbrkL2GdamN_Pq0_Dr5ObchEtZtUkDw.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/_WJ_tnbELZw/hq1.jpg",
+        "alt": "숲길에 서 있는 메어리",
+        "caption": "숲길에 서 있는 메어리",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=_WJ_tnbELZw"
       }
     ]
   },
@@ -1803,6 +2069,13 @@ globalThis.atlasPoli = [
         "caption": "상자를 든 케빈과 두기",
         "credit": "Apple TV 한국 · 로보카폴리",
         "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%92%E1%85%AC%E1%86%BC%E1%84%83%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%84%83%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%AB%E1%84%82%E1%85%A5%E1%86%AF-%E1%84%84%E1%85%A2%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A5%E1%87%82%E1%84%80%E1%85%A6/umc.cmc.7d9upolw366tawujo6pc71q1j?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/m_JpE1Ywqe0/hq3.jpg",
+        "alt": "함께 서 있는 두기·수지·케빈",
+        "caption": "함께 서 있는 두기·수지·케빈",
+        "credit": "로보카폴리 안전스쿨 · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=m_JpE1Ywqe0"
       }
     ]
   },
@@ -1842,6 +2115,13 @@ globalThis.atlasPoli = [
         "caption": "상자를 든 케빈과 두기",
         "credit": "Apple TV 한국 · 로보카폴리",
         "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%92%E1%85%AC%E1%86%BC%E1%84%83%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%84%83%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%AB%E1%84%82%E1%85%A5%E1%86%AF-%E1%84%84%E1%85%A2%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A5%E1%87%82%E1%84%80%E1%85%A6/umc.cmc.7d9upolw366tawujo6pc71q1j?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/m_JpE1Ywqe0/hq3.jpg",
+        "alt": "함께 서 있는 두기·수지·케빈",
+        "caption": "함께 서 있는 두기·수지·케빈",
+        "credit": "로보카폴리 안전스쿨 · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=m_JpE1Ywqe0"
       }
     ]
   },
@@ -1873,6 +2153,13 @@ globalThis.atlasPoli = [
         "caption": "제니 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/m7BVEMbCyLXdxyzMjwL_UHzYbErpSVwpjXP5ReIQvp5s8KCx7V2pLovP-9Uuppj44-x7r7X0QiAYF0H5-nSGfGvhvOgKqBks_MhV6lAlTMGjLtd_aWKPIBw1b0R10crF2YWGk2J7oO2TFwHVKYNRiQ.webp"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/BdjCHJ0A28W8WLsLBPAHLw/1200x675.jpg",
+        "alt": "폴리 앞에서 자전거를 타는 제니",
+        "caption": "폴리 앞에서 자전거를 타는 제니",
+        "credit": "Apple TV 한국 · 로이비쥬얼",
+        "sourceUrl": "https://tv.apple.com/kr/episode/episode/umc.cmc.4uuuz3guucddgxhssidfd00cl"
       }
     ]
   },
@@ -1904,6 +2191,13 @@ globalThis.atlasPoli = [
         "caption": "수지 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/W5qV-7R_2iw2m1BgK3asVDhYcB8xavWVi829dOwUh0zyCfGJSoUkGNiHr5phmb4jU7CfvdknMBMwFLxtFXiyYi3G-3REwx3MSgz03FbdXAOgHfveMhMAwPtstRoD3_hi37LEEl-vbOibNvf9ppEbcQ.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/m_JpE1Ywqe0/hq3.jpg",
+        "alt": "함께 서 있는 두기·수지·케빈",
+        "caption": "함께 서 있는 두기·수지·케빈",
+        "credit": "로보카폴리 안전스쿨 · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=m_JpE1Ywqe0"
       }
     ]
   },
@@ -1938,6 +2232,41 @@ globalThis.atlasPoli = [
         "caption": "피터 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/EDB-dr1X3utjZms5Tu_MGd2kZItwkXdcatplGMLpZJNtLd7eGZUMIrcsy3SxEfcg6CZ_xF-bznedqY9NFTs1FbYwqLqsZiuwns1-UDLh1VSsT8VBulDETtm660EQAtmLx6fPpb2Kp1WqhrTHxA9fLw.webp"
+      },
+      {
+        "url": "https://static.ebs.co.kr/images/bhp/public/images/2018/08/30/13/5/9/4f523b42-e96a-4b9d-8a20-825b6846ba86.jpg",
+        "alt": "EBS 한국어 인물 소개에 나온 피터·조니·신디·찰스·루시",
+        "caption": "EBS 한국어 인물 소개에 나온 피터·조니·신디·찰스·루시",
+        "credit": "EBS · 로보카 폴리",
+        "sourceUrl": "https://home.ebs.co.kr/poli/etc/28/htmlMenu"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/o0KkmUsRImI/hq1.jpg",
+        "alt": "나란히 앉아 있는 피터·루시·조니",
+        "caption": "나란히 앉아 있는 피터·루시·조니",
+        "credit": "로보카폴리 안전스쿨 · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=o0KkmUsRImI"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/o0KkmUsRImI/hq2.jpg",
+        "alt": "운동장에 함께 있는 피터와 조니",
+        "caption": "운동장에 함께 있는 피터와 조니",
+        "credit": "로보카폴리 안전스쿨 · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=o0KkmUsRImI"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/fHIKDY7vfSQ/hq2.jpg",
+        "alt": "함께 웃고 있는 루시와 피터",
+        "caption": "함께 웃고 있는 루시와 피터",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=fHIKDY7vfSQ"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/fHIKDY7vfSQ/hq3.jpg",
+        "alt": "사탕을 보는 피터와 루시",
+        "caption": "사탕을 보는 피터와 루시",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=fHIKDY7vfSQ"
       }
     ]
   },
@@ -1969,6 +2298,27 @@ globalThis.atlasPoli = [
         "caption": "조니 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/FDNT4FjY_7VauhIdz43LLpW4LiSvxn8pw3yP3zKFvoKVauwflX0hb0WcfvnYNJ4BHnYM8FAemnVxJB-jDW3e4nKst1CZ_9_-8o8BT-l1BeSAeToFVXtVo68lMundHv0D-gxDH1MsccQZ3JUi1CB9Ow.webp"
+      },
+      {
+        "url": "https://static.ebs.co.kr/images/bhp/public/images/2018/08/30/13/5/9/4f523b42-e96a-4b9d-8a20-825b6846ba86.jpg",
+        "alt": "EBS 한국어 인물 소개에 나온 피터·조니·신디·찰스·루시",
+        "caption": "EBS 한국어 인물 소개에 나온 피터·조니·신디·찰스·루시",
+        "credit": "EBS · 로보카 폴리",
+        "sourceUrl": "https://home.ebs.co.kr/poli/etc/28/htmlMenu"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/o0KkmUsRImI/hq1.jpg",
+        "alt": "나란히 앉아 있는 피터·루시·조니",
+        "caption": "나란히 앉아 있는 피터·루시·조니",
+        "credit": "로보카폴리 안전스쿨 · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=o0KkmUsRImI"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/o0KkmUsRImI/hq2.jpg",
+        "alt": "운동장에 함께 있는 피터와 조니",
+        "caption": "운동장에 함께 있는 피터와 조니",
+        "credit": "로보카폴리 안전스쿨 · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=o0KkmUsRImI"
       }
     ]
   },
@@ -2002,6 +2352,13 @@ globalThis.atlasPoli = [
         "caption": "신디 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/HmRv-LPfUFBLP-xUZalezpB92ztugepXIEHySttiCuoyiiwz1wggQ7KCzBRmnLG_xD4PfhsdWcCV60yaJlRh0wf53w_caY5naho37myOPWiLgx3Gi13YhbXaEfFmyNHppp8wecYcaDDhLIxm8fsTtg.webp"
+      },
+      {
+        "url": "https://static.ebs.co.kr/images/bhp/public/images/2018/08/30/13/5/9/4f523b42-e96a-4b9d-8a20-825b6846ba86.jpg",
+        "alt": "EBS 한국어 인물 소개에 나온 피터·조니·신디·찰스·루시",
+        "caption": "EBS 한국어 인물 소개에 나온 피터·조니·신디·찰스·루시",
+        "credit": "EBS · 로보카 폴리",
+        "sourceUrl": "https://home.ebs.co.kr/poli/etc/28/htmlMenu"
       }
     ]
   },
@@ -2033,6 +2390,20 @@ globalThis.atlasPoli = [
         "caption": "찰스 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/YtBfFPxHjcFUZI41QvYq8TNizZDrt8U-4SJAR2JFaJjV2InnrD1mV3cgmwUx9tbZBmgkXlp0U-XkIuJxqRKA7S9Z3ryZJgnq71O6rMLfYNhZxh1CqCUrGWbqNvEaZfCTt9zrbUDiWvibTYLg_GyF7w.webp"
+      },
+      {
+        "url": "https://static.ebs.co.kr/images/bhp/public/images/2018/08/30/13/5/9/4f523b42-e96a-4b9d-8a20-825b6846ba86.jpg",
+        "alt": "EBS 한국어 인물 소개에 나온 피터·조니·신디·찰스·루시",
+        "caption": "EBS 한국어 인물 소개에 나온 피터·조니·신디·찰스·루시",
+        "credit": "EBS · 로보카 폴리",
+        "sourceUrl": "https://home.ebs.co.kr/poli/etc/28/htmlMenu"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/o0KkmUsRImI/hq3.jpg",
+        "alt": "놀이터에 서 있는 찰스",
+        "caption": "놀이터에 서 있는 찰스",
+        "credit": "로보카폴리 안전스쿨 · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=o0KkmUsRImI"
       }
     ]
   },
@@ -2063,6 +2434,34 @@ globalThis.atlasPoli = [
         "caption": "루시 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/emNrEMDLnYWm_DZtdOPi3hPKCjj1EQTsqC1VcNmbBoxXQ3NXfNP_HhDxaKbsSi2wJxikIRa39nOVd8ZlLQucBxyn_h-yXTC2ad_x5mcgeNmqe3b2R-cM4HBB2cFsz8xocCnhK-hC4LIV9L4L0ka0xw.webp"
+      },
+      {
+        "url": "https://static.ebs.co.kr/images/bhp/public/images/2018/08/30/13/5/9/4f523b42-e96a-4b9d-8a20-825b6846ba86.jpg",
+        "alt": "EBS 한국어 인물 소개에 나온 피터·조니·신디·찰스·루시",
+        "caption": "EBS 한국어 인물 소개에 나온 피터·조니·신디·찰스·루시",
+        "credit": "EBS · 로보카 폴리",
+        "sourceUrl": "https://home.ebs.co.kr/poli/etc/28/htmlMenu"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/o0KkmUsRImI/hq1.jpg",
+        "alt": "나란히 앉아 있는 피터·루시·조니",
+        "caption": "나란히 앉아 있는 피터·루시·조니",
+        "credit": "로보카폴리 안전스쿨 · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=o0KkmUsRImI"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/fHIKDY7vfSQ/hq2.jpg",
+        "alt": "함께 웃고 있는 루시와 피터",
+        "caption": "함께 웃고 있는 루시와 피터",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=fHIKDY7vfSQ"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/fHIKDY7vfSQ/hq3.jpg",
+        "alt": "사탕을 보는 피터와 루시",
+        "caption": "사탕을 보는 피터와 루시",
+        "credit": "로보카폴리 TV · 로이비쥬얼",
+        "sourceUrl": "https://www.youtube.com/watch?v=fHIKDY7vfSQ"
       }
     ]
   }
