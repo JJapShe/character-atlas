@@ -53,6 +53,27 @@ globalThis.atlasPoli = [
         "caption": "어두운 곳을 살피는 드로니·엠버·로이·폴리",
         "credit": "티빙 · 로이비쥬얼",
         "sourceUrl": "https://www.tving.com/contents/P001750034"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/4ZbvnPQQGBOnS3VlaHQOJA/1200x675.jpg",
+        "alt": "골목길에서 캡과 함께 선 폴리와 엠버",
+        "caption": "골목길에서 캡과 함께 선 폴리와 엠버",
+        "credit": "Apple TV 한국 · 로보카폴리",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%80%E1%85%A9%E1%86%AF%E1%84%86%E1%85%A9%E1%86%A8%E1%84%80%E1%85%B5%E1%86%AF%E1%84%8B%E1%85%A6%E1%84%89%E1%85%A5-%E1%84%8C%E1%85%A1%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8E%E1%85%A1%E1%84%85%E1%85%B3%E1%86%AF-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%82%E1%85%A1%E1%84%86%E1%85%A7%E1%86%AB/umc.cmc.19t6srp994btnr7nzoa7tankz?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/qya3XqPa8XauURPGNevplA/1200x675.jpg",
+        "alt": "비 오는 날 거리에 함께 선 로이·폴리·베니",
+        "caption": "비 오는 날 거리에 함께 선 로이·폴리·베니",
+        "credit": "Apple TV 한국 · 로보카폴리",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%87%E1%85%B5-%E1%84%8B%E1%85%A9%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%82%E1%85%A1%E1%86%AF-%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%AE%E1%84%8E%E1%85%B5%E1%86%A8/umc.cmc.5n59d8dau2odpcgazxsqsdcfy?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/Seh6rpVMCKM/hqdefault.jpg",
+        "alt": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
+        "caption": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
+        "credit": "로보카폴리 TV · 공식 한국어 영상",
+        "sourceUrl": "https://www.youtube.com/watch?v=Seh6rpVMCKM"
       }
     ]
   },
@@ -123,6 +144,20 @@ globalThis.atlasPoli = [
         "caption": "어두운 곳을 살피는 드로니·엠버·로이·폴리",
         "credit": "티빙 · 로이비쥬얼",
         "sourceUrl": "https://www.tving.com/contents/P001750034"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/qya3XqPa8XauURPGNevplA/1200x675.jpg",
+        "alt": "비 오는 날 거리에 함께 선 로이·폴리·베니",
+        "caption": "비 오는 날 거리에 함께 선 로이·폴리·베니",
+        "credit": "Apple TV 한국 · 로보카폴리",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%87%E1%85%B5-%E1%84%8B%E1%85%A9%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%82%E1%85%A1%E1%86%AF-%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%AE%E1%84%8E%E1%85%B5%E1%86%A8/umc.cmc.5n59d8dau2odpcgazxsqsdcfy?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/Seh6rpVMCKM/hqdefault.jpg",
+        "alt": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
+        "caption": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
+        "credit": "로보카폴리 TV · 공식 한국어 영상",
+        "sourceUrl": "https://www.youtube.com/watch?v=Seh6rpVMCKM"
       }
     ]
   },
@@ -172,6 +207,20 @@ globalThis.atlasPoli = [
         "caption": "어두운 곳을 살피는 드로니·엠버·로이·폴리",
         "credit": "티빙 · 로이비쥬얼",
         "sourceUrl": "https://www.tving.com/contents/P001750034"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/4ZbvnPQQGBOnS3VlaHQOJA/1200x675.jpg",
+        "alt": "골목길에서 캡과 함께 선 폴리와 엠버",
+        "caption": "골목길에서 캡과 함께 선 폴리와 엠버",
+        "credit": "Apple TV 한국 · 로보카폴리",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%80%E1%85%A9%E1%86%AF%E1%84%86%E1%85%A9%E1%86%A8%E1%84%80%E1%85%B5%E1%86%AF%E1%84%8B%E1%85%A6%E1%84%89%E1%85%A5-%E1%84%8C%E1%85%A1%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8E%E1%85%A1%E1%84%85%E1%85%B3%E1%86%AF-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%82%E1%85%A1%E1%84%86%E1%85%A7%E1%86%AB/umc.cmc.19t6srp994btnr7nzoa7tankz?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/Seh6rpVMCKM/hqdefault.jpg",
+        "alt": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
+        "caption": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
+        "credit": "로보카폴리 TV · 공식 한국어 영상",
+        "sourceUrl": "https://www.youtube.com/watch?v=Seh6rpVMCKM"
       }
     ]
   },
@@ -214,6 +263,13 @@ globalThis.atlasPoli = [
         "caption": "헬리 로봇 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/MWJ7zifR-eBhu268JKIAZ9fPp6Bgs1rDdmyVrE8ukWtxjloJJErCNhiuAx8NK9oV730k82W0GeORq-_emu3_jHntFlTy-_xyISKqXXMBr1EL0cLFxQ8HAF1lVjRSwIVNoxn5g_6s7_pWIqq7KbLGHQ.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/Seh6rpVMCKM/hqdefault.jpg",
+        "alt": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
+        "caption": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
+        "credit": "로보카폴리 TV · 공식 한국어 영상",
+        "sourceUrl": "https://www.youtube.com/watch?v=Seh6rpVMCKM"
       }
     ]
   },
@@ -643,6 +699,13 @@ globalThis.atlasPoli = [
         "caption": "캡 애니메이션 장면",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/ehiReSjrA-D2whuS8wACZfrjONQMlkvx9zGfyTe_6QNb_snEXFb_TeyRatRFBtTnwnamNKkZczZCQ-WXJuseB0qi3jlSy-8wWVPF-ccpyT6VINgT_zGlBU6GDvdndJbdzmiiAF3KntYPAK-u3ZiDvA.webp"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/4ZbvnPQQGBOnS3VlaHQOJA/1200x675.jpg",
+        "alt": "골목길에서 캡과 함께 선 폴리와 엠버",
+        "caption": "골목길에서 캡과 함께 선 폴리와 엠버",
+        "credit": "Apple TV 한국 · 로보카폴리",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%80%E1%85%A9%E1%86%AF%E1%84%86%E1%85%A9%E1%86%A8%E1%84%80%E1%85%B5%E1%86%AF%E1%84%8B%E1%85%A6%E1%84%89%E1%85%A5-%E1%84%8C%E1%85%A1%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8E%E1%85%A1%E1%84%85%E1%85%B3%E1%86%AF-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%82%E1%85%A1%E1%84%86%E1%85%A7%E1%86%AB/umc.cmc.19t6srp994btnr7nzoa7tankz?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
       }
     ]
   },
@@ -805,6 +868,13 @@ globalThis.atlasPoli = [
         "caption": "브루너 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/5g31scUd11B72KcdBah49B2lAgYmTI50NaAaRKmuZZrTVzOr3jTusxSRWZTWcSc5MomChMt5dg2VKTKTgE73YgMiwNvCWoErM09LXJbjM5I-Gj7o35QegMqYDjqa7JBenm5Hv98oOjMz5MSP75SI0g.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/cbww6ck5kY8/hqdefault.jpg",
+        "alt": "무지개색 공을 든 브루너",
+        "caption": "무지개색 공을 든 브루너",
+        "credit": "로보카폴리 TV · 공식 한국어 영상",
+        "sourceUrl": "https://www.youtube.com/watch?v=cbww6ck5kY8"
       }
     ]
   },
@@ -936,6 +1006,20 @@ globalThis.atlasPoli = [
         "caption": "스쿨비 캐릭터 그림",
         "credit": "로보카폴리 공식 사이트 · ROI Visual / EBS",
         "sourceUrl": "https://www.robocarpoli.com/series/season1"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/eoeRnjMvjanAGT7HMIZcYw/1200x675.jpg",
+        "alt": "나무 울타리 옆을 지나는 스쿨비",
+        "caption": "나무 울타리 옆을 지나는 스쿨비",
+        "credit": "Apple TV 한국 · 로보카폴리",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%89%E1%85%B3%E1%86%BC%E1%84%92%E1%85%A1%E1%86%B8%E1%84%8E%E1%85%A1-%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%92%E1%85%A1%E1%84%80%E1%85%A6-%E1%84%90%E1%85%A1%E1%84%80%E1%85%A9-%E1%84%82%E1%85%A2%E1%84%85%E1%85%B5%E1%84%80%E1%85%B5/umc.cmc.3cqx1njqhtk9cf7o02770fnvp?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/Seh6rpVMCKM/hqdefault.jpg",
+        "alt": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
+        "caption": "브룸스타운에서 모인 폴리·엠버·로이·헬리와 스쿨비",
+        "credit": "로보카폴리 TV · 공식 한국어 영상",
+        "sourceUrl": "https://www.youtube.com/watch?v=Seh6rpVMCKM"
       }
     ]
   },
@@ -1028,6 +1112,13 @@ globalThis.atlasPoli = [
         "caption": "베니 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/ToMbufOGyWUrpDHnfsbanXYp__eOc22x3bLzLo4RO9bTjKsjIzniGQKrUYC1tCC-7FpyjZbw9rSK7spw_Fg0uh-9P3zVCKZJe0iy6piYpYC_oOtnS3_JQq-dZ4XhGX0fxE6YGJTmou8vwmk0mzRZEw.webp"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/qya3XqPa8XauURPGNevplA/1200x675.jpg",
+        "alt": "비 오는 날 거리에 함께 선 로이·폴리·베니",
+        "caption": "비 오는 날 거리에 함께 선 로이·폴리·베니",
+        "credit": "Apple TV 한국 · 로보카폴리",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%87%E1%85%B5-%E1%84%8B%E1%85%A9%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%82%E1%85%A1%E1%86%AF-%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%AE%E1%84%8E%E1%85%B5%E1%86%A8/umc.cmc.5n59d8dau2odpcgazxsqsdcfy?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
       }
     ]
   },
@@ -1705,6 +1796,13 @@ globalThis.atlasPoli = [
         "caption": "케빈 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/7ys2BL_AUIXj-QuVs7iPzPcGu7FWr4vSMEbHKGydrS544Qfzvf6uO4XrdnpJ7sdw3b6YT7OGJpeFLW0z24NJEwLbKd_51qgHu-Kgb1U6-Huv1Kc0ldstIgLD4IuxQstXGbR-JAMta69qlBkoFUcZxQ.webp"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/eGNviZlEbbh7wjoY3WhiiA/1200x675.jpg",
+        "alt": "상자를 든 케빈과 두기",
+        "caption": "상자를 든 케빈과 두기",
+        "credit": "Apple TV 한국 · 로보카폴리",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%92%E1%85%AC%E1%86%BC%E1%84%83%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%84%83%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%AB%E1%84%82%E1%85%A5%E1%86%AF-%E1%84%84%E1%85%A2%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A5%E1%87%82%E1%84%80%E1%85%A6/umc.cmc.7d9upolw366tawujo6pc71q1j?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
       }
     ]
   },
@@ -1737,6 +1835,13 @@ globalThis.atlasPoli = [
         "caption": "두기 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/Zuy8100_HBnB-9iCb1SFd7X9d_vkunpuRBz767-x4FZF8UFGSWBV06dLJK0d6rom5vRgngWY60m8IenssYB822tPzP4-yxV6nLQ79GiaZHKBHqDI6t1sATaYTc-KASWeMgVul71v3kk6QO1_QmghKw.webp"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/eGNviZlEbbh7wjoY3WhiiA/1200x675.jpg",
+        "alt": "상자를 든 케빈과 두기",
+        "caption": "상자를 든 케빈과 두기",
+        "credit": "Apple TV 한국 · 로보카폴리",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%92%E1%85%AC%E1%86%BC%E1%84%83%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A9%E1%84%83%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%AB%E1%84%82%E1%85%A5%E1%86%AF-%E1%84%84%E1%85%A2%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A5%E1%87%82%E1%84%80%E1%85%A6/umc.cmc.7d9upolw366tawujo6pc71q1j?showId=umc.cmc.56nvlq2adg42ug6m8du6yy6ao"
       }
     ]
   },

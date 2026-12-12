@@ -28,6 +28,48 @@ globalThis.atlasWiki = {
         "caption": "시즌 4 · 호기의 슈퍼파워 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://namu.wiki/w/%ED%98%B8%EA%B8%B0(%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4)#s-5.4"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_1313.jpg",
+        "alt": "공항에 서 있는 코보와 호기·호기펫",
+        "caption": "공항에 서 있는 코보와 호기·호기펫",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_260.jpg",
+        "alt": "달 표면에 온 로버·도니·호기와 슈퍼펫",
+        "caption": "달 표면에 온 로버·도니·호기와 슈퍼펫",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_317.jpg",
+        "alt": "써니와 호기가 슈퍼펫들을 만난 장면",
+        "caption": "써니와 호기가 슈퍼펫들을 만난 장면",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/mU9ia9puTnLOR2f5psHAdA/1200x675.jpg",
+        "alt": "도로에 나란히 선 레오와 호기·호기펫",
+        "caption": "도로에 나란히 선 레오와 호기·호기펫",
+        "credit": "Apple TV 한국 · 출동! 슈퍼윙스",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%92%E1%85%A1%E1%84%82%E1%85%B3%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%AF-%E1%84%82%E1%85%A1%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%8C%E1%85%A1%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8E%E1%85%A1-%E1%84%85%E1%85%A6%E1%84%8B%E1%85%A9/umc.cmc.3os3928h80rnnyy44o6t4exv2?showId=umc.cmc.5che82k4xbnj4as4ezv3hjf0g"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/H8ED7xBNt5s/hqdefault.jpg",
+        "alt": "파란 자동차 레오와 곁에 선 코보·호기",
+        "caption": "파란 자동차 레오와 곁에 선 코보·호기",
+        "credit": "슈퍼윙스 · 공식 한국어 영상",
+        "sourceUrl": "https://www.youtube.com/watch?v=H8ED7xBNt5s"
+      },
+      {
+        "url": "https://www.ilovecharacter.com/news/data/20210514/p1065602284513651_885_thum.jpg",
+        "alt": "국립항공박물관 행사에서 함께 선 나래와 호기 캐릭터",
+        "caption": "국립항공박물관 행사에서 함께 선 나래와 호기 캐릭터",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://www.ilovecharacter.com/news/newsview.php?ncode=1065602284513651"
       }
     ]
   },
@@ -74,6 +116,13 @@ globalThis.atlasWiki = {
         "caption": "아리·조이·로키의 구조팀",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://namu.wiki/w/%EC%95%84%EB%A6%AC(%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4)#s-5.3"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_237.jpg",
+        "alt": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "caption": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
       }
     ]
   },
@@ -120,6 +169,20 @@ globalThis.atlasWiki = {
         "caption": "도니·포키·레미가 함께한 만들기팀",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://namu.wiki/w/%EB%8F%84%EB%8B%88(%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4)#s-5.3"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_237.jpg",
+        "alt": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "caption": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_260.jpg",
+        "alt": "달 표면에 온 로버·도니·호기와 슈퍼펫",
+        "caption": "달 표면에 온 로버·도니·호기와 슈퍼펫",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
       }
     ]
   },
@@ -195,6 +258,13 @@ globalThis.atlasWiki = {
         "caption": "봉반장의 로봇 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-2"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_237.jpg",
+        "alt": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "caption": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
       }
     ]
   },
@@ -224,6 +294,13 @@ globalThis.atlasWiki = {
         "caption": "샛별의 로봇 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://namu.wiki/w/%EC%83%9B%EB%B3%84(%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4)#s-1"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_237.jpg",
+        "alt": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "caption": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
       }
     ]
   },
@@ -288,6 +365,20 @@ globalThis.atlasWiki = {
         "caption": "바닷가에서 동물들을 만난 대쉬와 바나클",
         "credit": "씨네21 · 국내 개봉 자료",
         "sourceUrl": "https://cine21.com/movie/info/?movie_id=58570"
+      },
+      {
+        "url": "https://cdn.iview.abc.net.au/thumbs/3600/zx/ZX8930A001S00_668b807d2b9b4_3600.jpg",
+        "alt": "얼음 위에 모인 바나클·비앙카·페이소와 북극곰 가족",
+        "caption": "얼음 위에 모인 바나클·비앙카·페이소와 북극곰 가족",
+        "credit": "ABC iview · 북극 대탐험",
+        "sourceUrl": "https://iview.abc.net.au/show/octonauts-and-the-great-arctic-adventure"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2026/0107/62958_695e1ef7caad4[H500].jpg",
+        "alt": "탐험선 안에서 함께 선 트래커·대쉬·바나클",
+        "caption": "탐험선 안에서 함께 선 트래커·대쉬·바나클",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드 : 육지생물 구조작전",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=62958"
       }
     ]
   },
@@ -334,6 +425,13 @@ globalThis.atlasWiki = {
         "caption": "콰지·칼리코 잭·튜닙·토미노와 아기 나무늘보",
         "credit": "ABC iview · 방영 장면",
         "sourceUrl": "https://iview.abc.net.au/show/octonauts-above-and-beyond/series/0/video/ZW3552A010S00"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2025/0819/62513_68a40ded535ca[H500].jpg",
+        "alt": "빨간 탐험기를 타고 날아가는 트래커와 콰지",
+        "caption": "빨간 탐험기를 타고 날아가는 트래커와 콰지",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드: 콰지의 깜짝 어드벤처",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=62513"
       }
     ]
   },
@@ -373,6 +471,13 @@ globalThis.atlasWiki = {
         "caption": "순록 무리 사이의 페이소와 포니",
         "credit": "씨네21 · 국내 개봉 자료",
         "sourceUrl": "https://cine21.com/movie/info/?movie_id=58570"
+      },
+      {
+        "url": "https://cdn.iview.abc.net.au/thumbs/3600/zx/ZX8930A001S00_668b807d2b9b4_3600.jpg",
+        "alt": "얼음 위에 모인 바나클·비앙카·페이소와 북극곰 가족",
+        "caption": "얼음 위에 모인 바나클·비앙카·페이소와 북극곰 가족",
+        "credit": "ABC iview · 북극 대탐험",
+        "sourceUrl": "https://iview.abc.net.au/show/octonauts-and-the-great-arctic-adventure"
       }
     ]
   },
@@ -412,6 +517,20 @@ globalThis.atlasWiki = {
         "caption": "바닷가에서 동물들을 만난 대쉬와 바나클",
         "credit": "씨네21 · 국내 개봉 자료",
         "sourceUrl": "https://cine21.com/movie/info/?movie_id=58570"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2026/0828/63372_6a912298e5c2a[H500].jpg",
+        "alt": "동굴 앞에서 동물을 살피는 대쉬와 민",
+        "caption": "동굴 앞에서 동물을 살피는 대쉬와 민",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드 : 두근두근 대자연 어드벤처",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=63372"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2026/0107/62958_695e1ef7caad4[H500].jpg",
+        "alt": "탐험선 안에서 함께 선 트래커·대쉬·바나클",
+        "caption": "탐험선 안에서 함께 선 트래커·대쉬·바나클",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드 : 육지생물 구조작전",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=62958"
       }
     ]
   },
@@ -448,6 +567,13 @@ globalThis.atlasWiki = {
         "caption": "트윅 애니메이션판",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/5T3k0-Laca8Gh6uREGJ4WU4gyTEEKhepgsExh9DhMfO3WAybfUpOTDbrMZzuHNupw_Yfoxaln1GHyeFs0j9QL8N2zFMKduAPuBGOmrq1cCtk4reymTozDpMrghkXk5EHbQ1XhyTi6-e98EE-NAd66A.webp"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2026/0107/62958_695e1ef80095c[H500].jpg",
+        "alt": "나무 옆에서 이야기하는 트래커와 트윅",
+        "caption": "나무 옆에서 이야기하는 트래커와 트윅",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드 : 육지생물 구조작전",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=62958"
       }
     ]
   },
@@ -548,6 +674,13 @@ globalThis.atlasWiki = {
         "caption": "시즌 1 · 차탄과 에이스의 첫 만남",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/kyPKlmuNgxeSSD236esLzL0QDwKRgJNpCKRmV8ci2wsdk67IZBKS3dvY1mt6GawFyIusvOPv2zl3avFORZFFf2ay33beu7ucTsBMp5UqdUkj71s1lkBTpSl-vUmSFUZgeJxa_WtqLn2oUsNb1ab56g.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/mkIvlZTWIzU/hqdefault.jpg",
+        "alt": "카봇도감에 소개된 하이퍼빌디언과 차탄",
+        "caption": "카봇도감에 소개된 하이퍼빌디언과 차탄",
+        "credit": "헬로카봇 카봇도감 · 하이퍼빌디언",
+        "sourceUrl": "https://www.youtube.com/watch?v=mkIvlZTWIzU"
       }
     ]
   },
@@ -923,11 +1056,50 @@ globalThis.atlasWiki = {
     "description": "코보는 호기가 배달할 곳을 알려 주고 그 나라의 말과 풍습도 소개해요. 호기가 도움을 요청하면 임무에 맞는 슈퍼윙스를 골라 보내 줘요.",
     "sources": [
       {
+        "label": "로드오브보이스 · 엄상현 성우의 코보 출연작",
+        "url": "https://lordofvoice.com/sanghyunani10"
+      },
+      {
         "label": "나무위키 · 슈퍼윙스 등장인물의 코보",
         "url": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-2"
       }
     ],
     "media": [
+      {
+        "url": "https://cdn.imweb.me/upload/S201706205948b1144d9da/5b16d23720593.jpg",
+        "alt": "관제사 모자와 제복을 입은 코보",
+        "caption": "관제사 모자와 제복을 입은 코보",
+        "credit": "로드오브보이스 · 엄상현 성우 출연작",
+        "sourceUrl": "https://lordofvoice.com/sanghyunani10"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_1313.jpg",
+        "alt": "공항에 서 있는 코보와 호기·호기펫",
+        "caption": "공항에 서 있는 코보와 호기·호기펫",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
+      },
+      {
+        "url": "https://www.cartonionline.com/immagini/super_wings/jimbo.jpg",
+        "alt": "관제실에서 손을 내민 코보",
+        "caption": "관제실에서 손을 내민 코보",
+        "credit": "Cartoni Online · 슈퍼윙스",
+        "sourceUrl": "https://www.cartonionline.com/personaggi/super_wings.htm"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_237.jpg",
+        "alt": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "caption": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/H8ED7xBNt5s/hqdefault.jpg",
+        "alt": "파란 자동차 레오와 곁에 선 코보·호기",
+        "caption": "파란 자동차 레오와 곁에 선 코보·호기",
+        "credit": "슈퍼윙스 · 공식 한국어 영상",
+        "sourceUrl": "https://www.youtube.com/watch?v=H8ED7xBNt5s"
+      },
       {
         "url": "https://i.namu.wiki/i/rjgvj1bVBw6Cji639iRI_9P3AVYK3b-RhzrJs6FszTi7Ym9UcW9GMN4VXs8LMO9oCwzIFa4xRinoByVAqbBjRw.webp",
         "alt": "코보 캐릭터 그림",
@@ -1095,6 +1267,20 @@ globalThis.atlasWiki = {
         "caption": "하늘이의 관제사 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-3"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_237.jpg",
+        "alt": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "caption": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/JoBpjz7k2PkKWt1p0GsLwA/1200x675.jpg",
+        "alt": "눈 덮인 곳에 나란히 선 우주와 하늘이",
+        "caption": "눈 덮인 곳에 나란히 선 우주와 하늘이",
+        "credit": "Apple TV 한국 · 출동! 슈퍼윙스",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%92%E1%85%A1%E1%84%82%E1%85%B3%E1%86%AF%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%AA-%E1%84%8B%E1%85%AE%E1%84%8C%E1%85%AE%E1%84%8B%E1%85%B4-%E1%84%8E%E1%85%A5%E1%86%BA-%E1%84%8E%E1%85%AE%E1%86%AF%E1%84%83%E1%85%A9%E1%86%BC/umc.cmc.1ddhhyu7mz2fp7bqn54hvkl8s?showId=umc.cmc.5che82k4xbnj4as4ezv3hjf0g"
       }
     ]
   },
@@ -1334,6 +1520,13 @@ globalThis.atlasWiki = {
         "caption": "로버 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/KRp2PFNUhvJl2JRQlW95i-4bezjMoJL5Twmqj4ERvYC1RUUBvIkhew6Yj7GB_PFfOEMgpC6yI9uzQx8_dJiPuA.webp"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_260.jpg",
+        "alt": "달 표면에 온 로버·도니·호기와 슈퍼펫",
+        "caption": "달 표면에 온 로버·도니·호기와 슈퍼펫",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
       }
     ]
   },
@@ -1402,6 +1595,20 @@ globalThis.atlasWiki = {
         "caption": "우주 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/5WIxO2A_3L55HDthPQ7ABE0Nd_sgwCQdH2hlgllcg-r7y38GivRVoISfM1MTdTwdfhvtjiSM1Vvn35D-Fzi_4lmxU9XzOcwgzqRWchCt1zuI8R8eOBzw75jb7nXqTMudsuU2SnlegBOkEHTVsw_d9w.webp"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_237.jpg",
+        "alt": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "caption": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/JoBpjz7k2PkKWt1p0GsLwA/1200x675.jpg",
+        "alt": "눈 덮인 곳에 나란히 선 우주와 하늘이",
+        "caption": "눈 덮인 곳에 나란히 선 우주와 하늘이",
+        "credit": "Apple TV 한국 · 출동! 슈퍼윙스",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%92%E1%85%A1%E1%84%82%E1%85%B3%E1%86%AF%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%AA-%E1%84%8B%E1%85%AE%E1%84%8C%E1%85%AE%E1%84%8B%E1%85%B4-%E1%84%8E%E1%85%A5%E1%86%BA-%E1%84%8E%E1%85%AE%E1%86%AF%E1%84%83%E1%85%A9%E1%86%BC/umc.cmc.1ddhhyu7mz2fp7bqn54hvkl8s?showId=umc.cmc.5che82k4xbnj4as4ezv3hjf0g"
       }
     ]
   },
@@ -1456,6 +1663,13 @@ globalThis.atlasWiki = {
         "caption": "써니 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/zj1ZNG3rmAvmR7EuqJaTwX2mGyMj-RI-kv_GGdIw159hXqJ5LqWszljg6BXh0nKahzBT1wV4dW8lF04hOwFHRwD7988krX0KaZrg0O277u_At6za6j7CarpQK-WWCcj8rLTkhttQKgOSQRR0-lBjVg.webp"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_317.jpg",
+        "alt": "써니와 호기가 슈퍼펫들을 만난 장면",
+        "caption": "써니와 호기가 슈퍼펫들을 만난 장면",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
       }
     ]
   },
@@ -1474,6 +1688,20 @@ globalThis.atlasWiki = {
         "caption": "레오 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/FKLiFnjULLvJv9qe1FoAWEERi9bngjexu14jJ6YyNgd6-Wu_F1yazUQbYXExNVFtgHa3UBp4sMeH3elXOGszB9hmln-gKovRltysCJgoYUP-rJ4FG5T2s7Xv4Bbs7-9yFBE09jYbOdueZ3WnhiNRBg.webp"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/mU9ia9puTnLOR2f5psHAdA/1200x675.jpg",
+        "alt": "도로에 나란히 선 레오와 호기·호기펫",
+        "caption": "도로에 나란히 선 레오와 호기·호기펫",
+        "credit": "Apple TV 한국 · 출동! 슈퍼윙스",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%92%E1%85%A1%E1%84%82%E1%85%B3%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%AF-%E1%84%82%E1%85%A1%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%8C%E1%85%A1%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8E%E1%85%A1-%E1%84%85%E1%85%A6%E1%84%8B%E1%85%A9/umc.cmc.3os3928h80rnnyy44o6t4exv2?showId=umc.cmc.5che82k4xbnj4as4ezv3hjf0g"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/H8ED7xBNt5s/hqdefault.jpg",
+        "alt": "파란 자동차 레오와 곁에 선 코보·호기",
+        "caption": "파란 자동차 레오와 곁에 선 코보·호기",
+        "credit": "슈퍼윙스 · 공식 한국어 영상",
+        "sourceUrl": "https://www.youtube.com/watch?v=H8ED7xBNt5s"
       }
     ]
   },
@@ -1524,6 +1752,13 @@ globalThis.atlasWiki = {
         "caption": "나래 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/SNh-8jQ-WcoWOwxD5HgWN7iMZ55ar8thVLBZMvWBhHGD6WO6nDNimFfPO-WDxj_4cWXjhaZXjKI9rHemlSOqD_icsgtUxtfduSqBr30uxOZBVJFJFGn8s3ejo8LIBf3mFIPBQy3MjFu1vvPGmC1L6Q.webp"
+      },
+      {
+        "url": "https://www.ilovecharacter.com/news/data/20210514/p1065602284513651_885_thum.jpg",
+        "alt": "국립항공박물관 행사에서 함께 선 나래와 호기 캐릭터",
+        "caption": "국립항공박물관 행사에서 함께 선 나래와 호기 캐릭터",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://www.ilovecharacter.com/news/newsview.php?ncode=1065602284513651"
       }
     ]
   },
@@ -1678,6 +1913,27 @@ globalThis.atlasWiki = {
         "caption": "민 애니메이션 이미지",
         "credit": "Octonauts Wiki (Fandom)",
         "sourceUrl": "https://octonauts.fandom.com/wiki/Min_the_Mapmaker"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2026/0828/63372_6a912298cd54a[H500].jpg",
+        "alt": "숲에서 나란히 선 민과 포니",
+        "caption": "숲에서 나란히 선 민과 포니",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드 : 두근두근 대자연 어드벤처",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=63372"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2026/0828/63372_6a912298bcb98[H500].jpg",
+        "alt": "캥거루를 만난 셀바와 민",
+        "caption": "캥거루를 만난 셀바와 민",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드 : 두근두근 대자연 어드벤처",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=63372"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2026/0828/63372_6a912298e5c2a[H500].jpg",
+        "alt": "동굴 앞에서 동물을 살피는 대쉬와 민",
+        "caption": "동굴 앞에서 동물을 살피는 대쉬와 민",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드 : 두근두근 대자연 어드벤처",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=63372"
       }
     ]
   },
@@ -1710,6 +1966,13 @@ globalThis.atlasWiki = {
         "caption": "산양과 함께 산을 오르는 바나클과 포니",
         "credit": "씨네21 · 국내 개봉 자료",
         "sourceUrl": "https://cine21.com/movie/info/?movie_id=58570"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2026/0828/63372_6a912298cd54a[H500].jpg",
+        "alt": "숲에서 나란히 선 민과 포니",
+        "caption": "숲에서 나란히 선 민과 포니",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드 : 두근두근 대자연 어드벤처",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=63372"
       }
     ]
   },
@@ -1746,6 +2009,27 @@ globalThis.atlasWiki = {
         "caption": "트래커 애니메이션 이미지",
         "credit": "Octonauts Wiki (Fandom)",
         "sourceUrl": "https://octonauts.fandom.com/wiki/Tracker"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2025/0819/62513_68a40ded535ca[H500].jpg",
+        "alt": "빨간 탐험기를 타고 날아가는 트래커와 콰지",
+        "caption": "빨간 탐험기를 타고 날아가는 트래커와 콰지",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드: 콰지의 깜짝 어드벤처",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=62513"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2026/0107/62958_695e1ef7caad4[H500].jpg",
+        "alt": "탐험선 안에서 함께 선 트래커·대쉬·바나클",
+        "caption": "탐험선 안에서 함께 선 트래커·대쉬·바나클",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드 : 육지생물 구조작전",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=62958"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2026/0107/62958_695e1ef80095c[H500].jpg",
+        "alt": "나무 옆에서 이야기하는 트래커와 트윅",
+        "caption": "나무 옆에서 이야기하는 트래커와 트윅",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드 : 육지생물 구조작전",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=62958"
       }
     ]
   },
@@ -1782,6 +2066,13 @@ globalThis.atlasWiki = {
         "caption": "셀바 애니메이션 이미지",
         "credit": "Octonauts Wiki (Fandom)",
         "sourceUrl": "https://octonauts.fandom.com/wiki/Selva"
+      },
+      {
+        "url": "https://image.cine21.com/resize/cine21/still/2026/0828/63372_6a912298bcb98[H500].jpg",
+        "alt": "캥거루를 만난 셀바와 민",
+        "caption": "캥거루를 만난 셀바와 민",
+        "credit": "씨네21 · 바다 탐험대 옥토넛 어보브 앤 비욘드 : 두근두근 대자연 어드벤처",
+        "sourceUrl": "https://cine21.com/movie/info/?movie_id=63372"
       }
     ]
   },
@@ -1899,6 +2190,13 @@ globalThis.atlasWiki = {
         "caption": "비앙카 애니메이션 이미지",
         "credit": "Octonauts Wiki (Fandom)",
         "sourceUrl": "https://octonauts.fandom.com/wiki/Bianca"
+      },
+      {
+        "url": "https://cdn.iview.abc.net.au/thumbs/3600/zx/ZX8930A001S00_668b807d2b9b4_3600.jpg",
+        "alt": "얼음 위에 모인 바나클·비앙카·페이소와 북극곰 가족",
+        "caption": "얼음 위에 모인 바나클·비앙카·페이소와 북극곰 가족",
+        "credit": "ABC iview · 북극 대탐험",
+        "sourceUrl": "https://iview.abc.net.au/show/octonauts-and-the-great-arctic-adventure"
       }
     ]
   },
@@ -1916,6 +2214,13 @@ globalThis.atlasWiki = {
         "alt": "페리 윙클 애니메이션 이미지",
         "caption": "페리 윙클 애니메이션 이미지",
         "credit": "Octonauts Wiki (Fandom)",
+        "sourceUrl": "https://octonauts.fandom.com/wiki/Periwinkle"
+      },
+      {
+        "url": "https://vignette.wikia.nocookie.net/octonauts/images/1/1d/Periwinkle.png/revision/latest?cb=20180504234952",
+        "alt": "푸른 하늘 아래 페리 윙클의 모습",
+        "caption": "푸른 하늘 아래 페리 윙클의 모습",
+        "credit": "옥토넛 팬 위키 · 페리윙클",
         "sourceUrl": "https://octonauts.fandom.com/wiki/Periwinkle"
       }
     ]
@@ -2604,6 +2909,13 @@ globalThis.atlasWiki = {
         "caption": "썬더 경찰 헬리콥터 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/g0FMc7_S5E6CxHZY_qw0tQJtOhI3-RRlWk4UfL3jh2boLCiOT5nSL8bbvhv0dl7nVtDYkw4-gLXu--klAB7xqd1n-gl01BjCWFvC0JPyhXnqHwDr4d-8xMwFK9lbKoy23i6bC1T4YkzlFSkP8hxWjw.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/uMe7JNsfqZ8Sm6UwyPiN_e18Cl7y5G6_Kvtgt_HL1idIItB8ZQTUyarALFexzZUhR6J84N9sm3ihZ3d0Dsg6Wrq8tJBm0T7956nRfq60-wvC7sTqS1zv_pMfsO7V_tQyuIYlBIXMBKfELJd6T5Y-3w.webp",
+        "alt": "썬더의 올스타 헬리콥터 모습 · 완구",
+        "caption": "썬더의 올스타 헬리콥터 모습 · 완구",
+        "credit": "나무위키 · 캐릭터 문서",
+        "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20K-%EC%BA%85%EC%8A%A4"
       }
     ]
   },
@@ -2622,6 +2934,13 @@ globalThis.atlasWiki = {
         "caption": "스피드 경찰 지휘차 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/X5jOLQOsB79jLKZ8mkSzf80CF7LuO9i9mgm9WrVwqewGzPXDrK_OlSRQILppP3jV7_ZzRibL3N-OQN_ucjz_M38h-BoI1BRtKhDvtKnXsZoYFa_L2O-tSkirytDTZrk_50AFZWzIp34yI74DDbi2PQ.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/A0o3LEITKdwgCHez9UNE9ngnREX5PoBfbjzyelOhYtXAjStlaKhGWwsna-MFPYRmm1tQjcKRGQyAeQt2ue6xsbJMc-vmUboDZXZWmfd3GYL9qwwk5BqOLx2QrjcbExPA7k2_mQPZgzRR92A1_E8hVw.webp",
+        "alt": "스피드의 올스타 지휘차 모습 · 완구",
+        "caption": "스피드의 올스타 지휘차 모습 · 완구",
+        "credit": "나무위키 · 캐릭터 문서",
+        "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20K-%EC%BA%85%EC%8A%A4"
       }
     ]
   },
@@ -2640,6 +2959,13 @@ globalThis.atlasWiki = {
         "caption": "터보 경찰 장갑차 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/h_sw_dAj3LJPBbhUOPF6r9A9lNuub7Vz22HoSSXFVTVGq_Mw_wcNUECV0JXgoVZvpb-8iwGx6LXMqFQpH4MHjbYR6PhfhcYEDokLuyzA545mXtnnassu5b3M-q2bGD1gSZf_tMD0IkLTFBj5zjojSw.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/J4bpmAcdri_hsqevPEd17913LhYzbUckLioLJhFc3hI2jgZ4Po-qk0HZVWGRRDHgY4Jew2HqH9YbUwsYPKF9oLjP_SrBdlysuoHpLJo8dGOOflskbzo2U0zkkrsfoI7BpBTOSABM_K_OKUhr2Lv8Gg.webp",
+        "alt": "터보의 올스타 장갑차 모습 · 완구",
+        "caption": "터보의 올스타 장갑차 모습 · 완구",
+        "credit": "나무위키 · 캐릭터 문서",
+        "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20K-%EC%BA%85%EC%8A%A4"
       }
     ]
   },
@@ -2658,6 +2984,13 @@ globalThis.atlasWiki = {
         "caption": "캅스 경찰 버스 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/QA2EkuIOFJsSZrdFLafU0gs_SKyK-QDMLeAaAhXBNqP9O0YVq2tzYZ1wV8mLMLItAhfRqtfZOmvftRbTDkUnAxS7UFFSIcboExnh1xW_0KoEt1nsY-aXnyHZBqUpVDUbuYt3ysguuiiCviRooqHRbg.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/pm5VmapvPJBk4S7Mp3VFO15rO_KnQ65BdP6Um9vXDOEHwwHwY7DDj2KfXxd5LB0Mvf07hbcjBIuBJJyYK1IKSOokPDMxAuCYqTIVMQKFPsG9BQplOFbt9mmSIZ1jS-ViZcaoMq46goIK9J9NfoAIlg.webp",
+        "alt": "캅스의 올스타 경찰 버스 모습 · 완구",
+        "caption": "캅스의 올스타 경찰 버스 모습 · 완구",
+        "credit": "나무위키 · 캐릭터 문서",
+        "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20K-%EC%BA%85%EC%8A%A4"
       }
     ]
   },
@@ -2852,6 +3185,13 @@ globalThis.atlasWiki = {
         "caption": "하이퍼빌디언 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/NbycxoL0pfF_DWFJfLL2sV7oU8r0l_-P9p7iIS5uL2WMs2NiJWc5N6VvCTUtrw6mvse49FpthuyRBXgGSnWAjUd3Wiy15XkIx_v86P19CVwJcZhVtHQvrQ5dExYFIsEHVZyioVDSCyCqOjYbDjQV6A.webp"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/mkIvlZTWIzU/hqdefault.jpg",
+        "alt": "카봇도감에 소개된 하이퍼빌디언과 차탄",
+        "caption": "카봇도감에 소개된 하이퍼빌디언과 차탄",
+        "credit": "헬로카봇 카봇도감 · 하이퍼빌디언",
+        "sourceUrl": "https://www.youtube.com/watch?v=mkIvlZTWIzU"
       }
     ]
   },
@@ -3189,6 +3529,13 @@ globalThis.atlasWiki = {
         "caption": "펭토킹 캐릭터 그림",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://i.namu.wiki/i/d6nZXAfEG5jkPVFtrHqlvFVrbrZt-4P6pgfPHkfGhzEqYE8keFs5QNv-fG8PNCxMgU20UVmhbDyPIch23FkuT9hJRpxLfDiYT6ex4jNTYfX5g8L818ALHc3nNmgfJPkw1jVPKgUCV32ynxoyBa3Gow.webp"
+      },
+      {
+        "url": "https://i.namu.wiki/i/JsV2Coct89_ARcq13kReGycpwfE3sAkvanfbew9TqWfcRUXvxaUx8WpyEOOa0nJio0NHIqj8zu-Ad33szlBesTcXrVesa0Kl9g8XgKKPXQA85D40FOMCYwXParY2796BADXHAIg5VRW_-Fv-Do3Pug.webp",
+        "alt": "분홍색 나비넥타이를 맨 펭토킹의 초기 디자인",
+        "caption": "분홍색 나비넥타이를 맨 펭토킹의 초기 디자인",
+        "credit": "나무위키 · 캐릭터 문서",
+        "sourceUrl": "https://namu.wiki/w/%ED%8E%AD%ED%86%A0%ED%82%B9"
       }
     ]
   },
@@ -3289,6 +3636,34 @@ globalThis.atlasWiki = {
         "caption": "호기펫·아리펫·도니펫이 함께 나온 슈퍼펫 장면",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-6"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_1313.jpg",
+        "alt": "공항에 서 있는 코보와 호기·호기펫",
+        "caption": "공항에 서 있는 코보와 호기·호기펫",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_260.jpg",
+        "alt": "달 표면에 온 로버·도니·호기와 슈퍼펫",
+        "caption": "달 표면에 온 로버·도니·호기와 슈퍼펫",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_317.jpg",
+        "alt": "써니와 호기가 슈퍼펫들을 만난 장면",
+        "caption": "써니와 호기가 슈퍼펫들을 만난 장면",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/mU9ia9puTnLOR2f5psHAdA/1200x675.jpg",
+        "alt": "도로에 나란히 선 레오와 호기·호기펫",
+        "caption": "도로에 나란히 선 레오와 호기·호기펫",
+        "credit": "Apple TV 한국 · 출동! 슈퍼윙스",
+        "sourceUrl": "https://tv.apple.com/kr/episode/%E1%84%92%E1%85%A1%E1%84%82%E1%85%B3%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%AF-%E1%84%82%E1%85%A1%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%8C%E1%85%A1%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8E%E1%85%A1-%E1%84%85%E1%85%A6%E1%84%8B%E1%85%A9/umc.cmc.3os3928h80rnnyy44o6t4exv2?showId=umc.cmc.5che82k4xbnj4as4ezv3hjf0g"
       }
     ]
   },
@@ -3314,6 +3689,13 @@ globalThis.atlasWiki = {
         "caption": "호기펫·아리펫·도니펫이 함께 나온 슈퍼펫 장면",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-6"
+      },
+      {
+        "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_317.jpg",
+        "alt": "써니와 호기가 슈퍼펫들을 만난 장면",
+        "caption": "써니와 호기가 슈퍼펫들을 만난 장면",
+        "credit": "아이러브캐릭터 · 퍼니플럭스",
+        "sourceUrl": "https://ilovecharacter.com/news/newsview.php?ncode=179568766311506"
       }
     ]
   },
