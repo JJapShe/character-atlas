@@ -140,10 +140,11 @@ h1, h2, h3, p { margin: 0; }
 .hero-car span::after { content: ""; position: absolute; inset: -5px; transform: translateX(315%); border: inherit; border-radius: inherit; background: inherit; }
 
 .worlds { margin-top: 17px; }
-#world-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+#world-nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 [data-world="wings"], [data-series="wings"] { --tint: #fae1ce; --deep: #854424; --terrain: #f2b183; --terrain-light: #fff2db; }
 [data-world="octonauts"], [data-series="octonauts"] { --tint: #d5eee7; --deep: #246455; --terrain: #86c6ba; --terrain-light: #effaf1; }
 [data-world="carbot"], [data-series="carbot"] { --tint: #eae0f7; --deep: #5d477e; --terrain: #baabde; --terrain-light: #f6edff; }
+[data-world="poli"], [data-series="poli"] { --tint: #dceafc; --deep: #244f86; --terrain: #9ebde8; --terrain-light: #eff6ff; }
 .world-tile {
   position: relative;
   isolation: isolate;
@@ -198,6 +199,8 @@ h1, h2, h3, p { margin: 0; }
 .world-car { transform: rotate(8deg); }
 .world-car::before { background: #766298; }
 .world-car::after { background: #efe3ff; }
+[data-world="poli"] .world-car::before { background: #2d609c; }
+[data-world="poli"] .world-car::after { background: #eff6ff; }
 
 .results { margin-top: 31px; padding-bottom: 60px; }
 .results-head, .results-heading, .results-tools { display: flex; align-items: center; gap: 11px; }
@@ -379,6 +382,7 @@ body:has(#detail[open]) { overflow: hidden; }
 @media (max-width: 930px) {
   .layout { width: calc(100% - 48px); }
   .hero { min-height: 288px; }
+  #world-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 }
 @media (max-width: 650px) {

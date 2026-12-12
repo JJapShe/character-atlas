@@ -5,6 +5,7 @@
     wings: { label: '출동! 슈퍼윙스', icon: '✈️', records: globalThis.atlasWings },
     octonauts: { label: '바다 탐험대 옥토넛', icon: '🐙', records: globalThis.atlasOctonauts },
     carbot: { label: '헬로카봇', icon: '🤖', records: globalThis.atlasCarbot },
+    poli: { label: '로보카 폴리', icon: '🚓', records: globalThis.atlasPoli },
   };
   const normalize = (value) => String(value ?? '').normalize('NFKC').toLowerCase().replace(/\s+/gu, '');
   const friends = Object.entries(worlds).flatMap(([series, world]) => (world.records ?? []).map((record) => {
