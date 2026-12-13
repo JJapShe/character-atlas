@@ -953,7 +953,7 @@ globalThis.atlasWiki = {
         "alt": "골드렉스 올스타 완구 상자에 그려진 골드렉스와 차탄",
         "caption": "골드렉스 올스타 완구 상자에 그려진 골드렉스와 차탄",
         "credit": "무신사 · 초이락 완구",
-        "sourceUrl": "https://www.musinsa.com/products/4100066"
+        "sourceUrl": "https://image.msscdn.net/thumbnails/images/goods_img/20240502/4100066/4100066_17146115247721_big.jpg?w=1200"
       }
     ]
   },
@@ -2777,7 +2777,7 @@ globalThis.atlasWiki = {
         "alt": "골드렉스 올스타 완구 상자에 그려진 골드렉스와 차탄",
         "caption": "골드렉스 올스타 완구 상자에 그려진 골드렉스와 차탄",
         "credit": "무신사 · 초이락 완구",
-        "sourceUrl": "https://www.musinsa.com/products/4100066"
+        "sourceUrl": "https://image.msscdn.net/thumbnails/images/goods_img/20240502/4100066/4100066_17146115247721_big.jpg?w=1200"
       }
     ]
   },
@@ -2981,7 +2981,7 @@ globalThis.atlasWiki = {
         "alt": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
         "caption": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
         "credit": "판매처 제공 · 초이락 완구",
-        "sourceUrl": "https://www.ebay.com/itm/116417806673"
+        "sourceUrl": "https://i.ebayimg.com/images/g/QaIAAOSwmuJnWi1e/s-l1200.jpg"
       }
     ]
   },
@@ -2999,7 +2999,7 @@ globalThis.atlasWiki = {
         "alt": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
         "caption": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
         "credit": "판매처 제공 · 초이락 완구",
-        "sourceUrl": "https://www.ebay.com/itm/116417806673"
+        "sourceUrl": "https://i.ebayimg.com/images/g/QaIAAOSwmuJnWi1e/s-l1200.jpg"
       }
     ]
   },
@@ -3017,7 +3017,7 @@ globalThis.atlasWiki = {
         "alt": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
         "caption": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
         "credit": "판매처 제공 · 초이락 완구",
-        "sourceUrl": "https://www.ebay.com/itm/116417806673"
+        "sourceUrl": "https://i.ebayimg.com/images/g/QaIAAOSwmuJnWi1e/s-l1200.jpg"
       }
     ]
   },
@@ -3035,7 +3035,7 @@ globalThis.atlasWiki = {
         "alt": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
         "caption": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
         "credit": "판매처 제공 · 초이락 완구",
-        "sourceUrl": "https://www.ebay.com/itm/116417806673"
+        "sourceUrl": "https://i.ebayimg.com/images/g/QaIAAOSwmuJnWi1e/s-l1200.jpg"
       }
     ]
   },
