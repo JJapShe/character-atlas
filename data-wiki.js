@@ -225,6 +225,13 @@ globalThis.atlasWiki = {
         "caption": "눈 내린 마을에서 아이들과 함께한 도니·호기·보라",
         "credit": "슈퍼윙스 · 공식 영상",
         "sourceUrl": "https://www.youtube.com/watch?v=CKwZ6EdO6UA"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/QPPA_QtaLpA/hqdefault.jpg",
+        "alt": "도니와 포키·레미가 함께 나온 건설팀 영상 표지",
+        "caption": "도니와 포키·레미가 함께 나온 건설팀 영상 표지",
+        "credit": "슈퍼윙스 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=QPPA_QtaLpA"
       }
     ]
   },
@@ -926,6 +933,27 @@ globalThis.atlasWiki = {
         "caption": "블래스터·스타비와 스타블래스터가 나온 완구 상자",
         "credit": "초이락 공식 제품 안내",
         "sourceUrl": "https://hellocarbot.choirock.com/bbs/board.php?bo_table=product&page=16"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/vadprGoSBuc/hqdefault.jpg",
+        "alt": "로드세이버와 차탄이 함께 나온 카봇도감 영상 표지",
+        "caption": "로드세이버와 차탄이 함께 나온 카봇도감 영상 표지",
+        "credit": "헬로카봇 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=vadprGoSBuc"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/z-4t-6HuH5M/hqdefault.jpg",
+        "alt": "아티와 차탄이 함께 나온 카봇도감 영상 표지",
+        "caption": "아티와 차탄이 함께 나온 카봇도감 영상 표지",
+        "credit": "헬로카봇 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=z-4t-6HuH5M"
+      },
+      {
+        "url": "https://image.msscdn.net/thumbnails/images/goods_img/20240502/4100066/4100066_17146115247721_big.jpg?w=1200",
+        "alt": "골드렉스 올스타 완구 상자에 그려진 골드렉스와 차탄",
+        "caption": "골드렉스 올스타 완구 상자에 그려진 골드렉스와 차탄",
+        "credit": "무신사 · 초이락 완구",
+        "sourceUrl": "https://www.musinsa.com/products/4100066"
       }
     ]
   },
@@ -1344,13 +1372,6 @@ globalThis.atlasWiki = {
         "caption": "파란 자동차 레오와 곁에 선 코보·호기",
         "credit": "슈퍼윙스 · 공식 한국어 영상",
         "sourceUrl": "https://www.youtube.com/watch?v=H8ED7xBNt5s"
-      },
-      {
-        "url": "https://i.namu.wiki/i/rjgvj1bVBw6Cji639iRI_9P3AVYK3b-RhzrJs6FszTi7Ym9UcW9GMN4VXs8LMO9oCwzIFa4xRinoByVAqbBjRw.webp",
-        "alt": "코보 캐릭터 그림",
-        "caption": "코보 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/rjgvj1bVBw6Cji639iRI_9P3AVYK3b-RhzrJs6FszTi7Ym9UcW9GMN4VXs8LMO9oCwzIFa4xRinoByVAqbBjRw.webp"
       }
     ]
   },
@@ -1363,13 +1384,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/EYPEXk4pAg9u6h306BOVFHtQtY23nDp_wYXdd8D-CND_AtLW05Qk_59bEV3iwQ0jMerXsi16Wmvs1vIDpOn8rZs4sF88v_esK8D6-yyyjLlMmOzmmJEF93sZFD6_jeDDK2rOUETWO4e2qp8Bsi2nxA.webp",
-        "alt": "빅윙 캐릭터 그림",
-        "caption": "빅윙 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/EYPEXk4pAg9u6h306BOVFHtQtY23nDp_wYXdd8D-CND_AtLW05Qk_59bEV3iwQ0jMerXsi16Wmvs1vIDpOn8rZs4sF88v_esK8D6-yyyjLlMmOzmmJEF93sZFD6_jeDDK2rOUETWO4e2qp8Bsi2nxA.webp"
-      },
       {
         "url": "https://i.ytimg.com/vi/N3g2fHQPvYU/hqdefault.jpg",
         "alt": "빅윙과 호기가 나란히 나는 한국어 영상 표지",
@@ -1389,13 +1403,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/qgeK9ujN-Swx0LWEiSKAyu81GzBfr_Ff8JCDmrLIIQyg8SoyKjU20yr9atZBYd_QOGEqOudFuf3BgIj09-Ib1EQhCPYd2paUa1igEdVR1lvPwet0NmX2Avm_cseABIJOuX2j9rqqGNA4gGJBXvAYUg.webp",
-        "alt": "꽁지 캐릭터 그림",
-        "caption": "꽁지 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/qgeK9ujN-Swx0LWEiSKAyu81GzBfr_Ff8JCDmrLIIQyg8SoyKjU20yr9atZBYd_QOGEqOudFuf3BgIj09-Ib1EQhCPYd2paUa1igEdVR1lvPwet0NmX2Avm_cseABIJOuX2j9rqqGNA4gGJBXvAYUg.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/ZRI8JeXavx0HZ9GWWtVcQpMCypNDG7makCEl6V9VU6zDkz_AwL-q0BsdK5kcUJr-BeyuJUpHFRHSkRWcdjWWuhXiv6Gbkq9evwYpm0RhN9g4Rk1eMXVFVs410WkWM34EhxVERYMFvmFYXPdXRtc1Pg.webp",
         "alt": "슈퍼꽁지로 변신한 꽁지",
         "caption": "슈퍼꽁지로 변신한 꽁지",
@@ -1410,17 +1417,13 @@ globalThis.atlasWiki = {
       {
         "label": "나무위키 · 슈퍼윙스 등장인물의 세찬",
         "url": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-2"
+      },
+      {
+        "label": "슈퍼윙스 공식 채널 · 세찬이 등장하는 펭귄 수송 작전",
+        "url": "https://www.youtube.com/watch?v=ZLK-c_8sPR0"
       }
     ],
-    "media": [
-      {
-        "url": "https://i.namu.wiki/i/mtvUbk5VkPULlcVy0Mx0BzoDq_4JMAdiAYIdXo69BbFlcsUtvrgXIlFIuCiYat3cwPPbBXG50c0bZ7a9lQvpG9liUhAwZPDkz-BsnloqytSfxbQt3rk5gMrTHc-eidGg3R_iF5GzI1Epal7WgIHY_A.webp",
-        "alt": "세찬 캐릭터 그림",
-        "caption": "세찬 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/mtvUbk5VkPULlcVy0Mx0BzoDq_4JMAdiAYIdXo69BbFlcsUtvrgXIlFIuCiYat3cwPPbBXG50c0bZ7a9lQvpG9liUhAwZPDkz-BsnloqytSfxbQt3rk5gMrTHc-eidGg3R_iF5GzI1Epal7WgIHY_A.webp"
-      }
-    ]
+    "media": []
   },
   "wings-chase": {
     "description": "에이스는 진지한 성격의 스파이 비행기예요. 비행기 모습에서 다른 탈것으로 변해 임무를 해결해요.",
@@ -1431,13 +1434,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/owNI8K1vzI3Gv2N7hXYduCRC3BaFORToeNSj_R60HfiNarYmljuLPIEiDM_XXg_Y6rOjq9UyV__mh-uYQ2RyC96ODG7fcsRbPbp4fMgd9HJgNJH-kndNg6X7IbqMNjtTa6X3O4WXdSFnK0M54zbhUw.webp",
-        "alt": "에이스 캐릭터 그림",
-        "caption": "에이스 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/owNI8K1vzI3Gv2N7hXYduCRC3BaFORToeNSj_R60HfiNarYmljuLPIEiDM_XXg_Y6rOjq9UyV__mh-uYQ2RyC96ODG7fcsRbPbp4fMgd9HJgNJH-kndNg6X7IbqMNjtTa6X3O4WXdSFnK0M54zbhUw.webp"
-      },
       {
         "url": "https://i.namu.wiki/i/Z1oBjB3Rsy7jc32C49gTy7hH5PFc4tt9lVCNYkQ091dCfiCAbnaU490XlCpttVug-_300yXYKJHJceKafdqRVqVU2JiZA4r5Fz96IxVnYJUjXDy00haPtQzW8mMJHMhL5TC4ST103uw1XtNZlvEGsA.webp",
         "alt": "에이스의 로봇 모습",
@@ -1457,13 +1453,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/eC6eV6U1aJfbt8jyE1BngpW5NIZxtd5M-y56apAIt0I-1Ttxma1KTa61RCWUNWzf55eQ_o9jf742SAWXOnrPNrLX0M6TM_eQqUVWmBz8Jn6BhiHdJgtqZ-Iud7qKij9hGBg1b3FpktwuAUfNxaQgaA.webp",
-        "alt": "피구 캐릭터 그림",
-        "caption": "피구 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/eC6eV6U1aJfbt8jyE1BngpW5NIZxtd5M-y56apAIt0I-1Ttxma1KTa61RCWUNWzf55eQ_o9jf742SAWXOnrPNrLX0M6TM_eQqUVWmBz8Jn6BhiHdJgtqZ-Iud7qKij9hGBg1b3FpktwuAUfNxaQgaA.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/vYaTl3CGva_e37YUmDj8V8SxPNcQTVxCY6kHcqM6Ev9WQcwtpVxfExHCDNnsewOIFyrPtfrGLkBkFnjyPlpVTwDwaPcZwOejzY5ujXpHc_FIfwPnVtG6A7klXqU-Qz2eCIOzHT7k1XVRbYZIG0sqcA.webp",
         "alt": "피구의 로봇 모습",
         "caption": "피구의 로봇 모습",
@@ -1482,13 +1471,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/KxnyviOVdF0APhH9wwOw6RRoVcfEyXJ3GYetsukBEkzTjp_kmdnBGCLf5kxxXuk7Yc-oRQ8aLdqkXVQaL5PB2LgZi2BaxlbJvaxqA9a_J78-v-YmuDcUAVhFTAsuvbSxs-UuDrFM6UnWfPrOeZJz8Q.webp",
-        "alt": "파파트럭 캐릭터 그림",
-        "caption": "파파트럭 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/KxnyviOVdF0APhH9wwOw6RRoVcfEyXJ3GYetsukBEkzTjp_kmdnBGCLf5kxxXuk7Yc-oRQ8aLdqkXVQaL5PB2LgZi2BaxlbJvaxqA9a_J78-v-YmuDcUAVhFTAsuvbSxs-UuDrFM6UnWfPrOeZJz8Q.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/ZedtYEBuXtulozi63owkA8FxqWQ5DBN5Cn7gEo50Ii9CKrWhnqDjNWo0Z0jPBgVeUw9kWajvaacMjRLlZGeSCgR4K8FH3LOi_4OWcTcLB12iM088lPq4jYLIE4zXnmP3NrHQv4VmmKbP334LVTetjQ.webp",
         "alt": "파파트럭의 트럭 모습",
         "caption": "파파트럭의 트럭 모습",
@@ -1506,13 +1488,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/Gbm_UMdRxJP_OVu26wrVP0SptPD63vRY2eMQGjf_8_BJxqA7ZD7o_hTJu61DIrBEwU-ZIoUORRC1pto1IgPoNi1VZZEYcZnuT9tpq_xxm-bUbXpes6Y0w9DiDoke8pbPJnbougjKewI2iUr1eF28oQ.webp",
-        "alt": "하늘이 캐릭터 그림",
-        "caption": "하늘이 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/Gbm_UMdRxJP_OVu26wrVP0SptPD63vRY2eMQGjf_8_BJxqA7ZD7o_hTJu61DIrBEwU-ZIoUORRC1pto1IgPoNi1VZZEYcZnuT9tpq_xxm-bUbXpes6Y0w9DiDoke8pbPJnbougjKewI2iUr1eF28oQ.webp"
-      },
       {
         "url": "https://i.namu.wiki/i/R_WH9r4Olfv2wcAgmKdusNV_iRCevOmVGllyACT1iMYEHzQfT9EloRgLyPp3eTYFBWNn7zMY9APUgWr1kPptf3Tb8yFPYVMnObciMiOOX1o0Kz0O5GsHo4D27vsObb7NJo4MgHytP8Zyi3f8Vyecfw.webp",
         "alt": "하늘이의 관제사 모습",
@@ -1546,13 +1521,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/WY7DAiUID9qjeACpd3UstQpw6n9avQs0MgkYvlqgwUp5zBVAmeyNe2uEg_IBB3EB2NWdJ7hxNjfs1aCzbFTBW7yfP-PTvMK0W_NV9u7GWJtCl3Y8OtcMZ6gDjCTu4YusiKVIB8m9zVVVZvmkhFy8kA.webp",
-        "alt": "네오 캐릭터 그림",
-        "caption": "네오 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/WY7DAiUID9qjeACpd3UstQpw6n9avQs0MgkYvlqgwUp5zBVAmeyNe2uEg_IBB3EB2NWdJ7hxNjfs1aCzbFTBW7yfP-PTvMK0W_NV9u7GWJtCl3Y8OtcMZ6gDjCTu4YusiKVIB8m9zVVVZvmkhFy8kA.webp"
-      },
-      {
         "url": "https://i.ytimg.com/vi/c1Yle-4EKnY/hqdefault.jpg",
         "alt": "아주 특별한 배달에 나선 네오의 한국어 영상 표지",
         "caption": "아주 특별한 배달에 나선 네오의 한국어 영상 표지",
@@ -1571,13 +1539,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/Eh4r4-EL056UbEMpyrZ_3nVhLiW1FcbYrdDtBeQHdpxQWtlCzo0S0iNcQ-sb8hESlHIBNonbG3os678rLoJJtGoO4ibLkYoh081RKHgm6LywS4eUHuQh_wbUjBpCMNss7zfz6jKpf4ewaUkbF6SMbw.webp",
-        "alt": "포키 캐릭터 그림",
-        "caption": "포키 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/Eh4r4-EL056UbEMpyrZ_3nVhLiW1FcbYrdDtBeQHdpxQWtlCzo0S0iNcQ-sb8hESlHIBNonbG3os678rLoJJtGoO4ibLkYoh081RKHgm6LywS4eUHuQh_wbUjBpCMNss7zfz6jKpf4ewaUkbF6SMbw.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/D_EiBA9OuERCypw3vo2-2vtNUoznRcAtyojmLuEJNZKnlViC456enOr11Z9MZAccTq1Dm11n6BZvslI0FDBmU1ZmzzvvS9OxcOI9Ot8mQlUKiTb8hDYgOpm0XzmBsqvea0fLefaF42lRNMmDY41wng.webp",
         "alt": "도니·포키·레미가 함께한 만들기팀",
         "caption": "도니·포키·레미가 함께한 만들기팀",
@@ -1590,6 +1551,13 @@ globalThis.atlasWiki = {
         "caption": "포키의 로봇 모습",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-4"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/QPPA_QtaLpA/hqdefault.jpg",
+        "alt": "도니와 포키·레미가 함께 나온 건설팀 영상 표지",
+        "caption": "도니와 포키·레미가 함께 나온 건설팀 영상 표지",
+        "credit": "슈퍼윙스 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=QPPA_QtaLpA"
       }
     ]
   },
@@ -1603,13 +1571,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/PpPqbfBcSQNjKlxG-8HoI0cAoU8gUfSl0cJgCBJ0JP93d3J3a9w6_P9pEu8jpq8SGybEeYKkstknPVGLqOn0b27sa_CkX9Qldb8buxDd4y5hXwHpShsILeTjgESyuBLSGxHvUJdx7h_hZ6XFRwIDLw.webp",
-        "alt": "레미 캐릭터 그림",
-        "caption": "레미 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/PpPqbfBcSQNjKlxG-8HoI0cAoU8gUfSl0cJgCBJ0JP93d3J3a9w6_P9pEu8jpq8SGybEeYKkstknPVGLqOn0b27sa_CkX9Qldb8buxDd4y5hXwHpShsILeTjgESyuBLSGxHvUJdx7h_hZ6XFRwIDLw.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/D_EiBA9OuERCypw3vo2-2vtNUoznRcAtyojmLuEJNZKnlViC456enOr11Z9MZAccTq1Dm11n6BZvslI0FDBmU1ZmzzvvS9OxcOI9Ot8mQlUKiTb8hDYgOpm0XzmBsqvea0fLefaF42lRNMmDY41wng.webp",
         "alt": "도니·포키·레미가 함께한 만들기팀",
         "caption": "도니·포키·레미가 함께한 만들기팀",
@@ -1622,6 +1583,13 @@ globalThis.atlasWiki = {
         "caption": "뒷부분의 레미콘 통이 보이는 레미",
         "credit": "나무위키 이미지",
         "sourceUrl": "https://namu.wiki/w/%EC%B6%9C%EB%8F%99!%20%EC%8A%88%ED%8D%BC%EC%9C%99%EC%8A%A4/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC#s-4"
+      },
+      {
+        "url": "https://i.ytimg.com/vi/QPPA_QtaLpA/hqdefault.jpg",
+        "alt": "도니와 포키·레미가 함께 나온 건설팀 영상 표지",
+        "caption": "도니와 포키·레미가 함께 나온 건설팀 영상 표지",
+        "credit": "슈퍼윙스 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=QPPA_QtaLpA"
       }
     ]
   },
@@ -1634,13 +1602,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/MS7tZrjB4Pa9jnmAG7fRUGgCg4SIEdbC6ORGSArzY_WsBaBfgLheudDKQOSsQqAAUteEx-JN5WfWBGvXm7I6pvUjDO81cfkkkxX7lDjO_pKiV3xphBfcoiMd8c4-2bDpkrO4-9--X8dJsOe_TXO9SQ.webp",
-        "alt": "조이 캐릭터 그림",
-        "caption": "조이 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/MS7tZrjB4Pa9jnmAG7fRUGgCg4SIEdbC6ORGSArzY_WsBaBfgLheudDKQOSsQqAAUteEx-JN5WfWBGvXm7I6pvUjDO81cfkkkxX7lDjO_pKiV3xphBfcoiMd8c4-2bDpkrO4-9--X8dJsOe_TXO9SQ.webp"
-      },
       {
         "url": "https://i.namu.wiki/i/FzfVo1XRCUgyX_MXUEjY553no7e8Qo8s8qO_WAbFSiAe96AtbPYBNSsyXG3aFdugMjxt4jHhirrxG8r14Lc21jUS__7dDs5wsBtKw5rFk3D4oga_hT6E7HJn5iG9NTpXOyJ-vK2QBqh9UYBpSntp3w.webp",
         "alt": "아리·조이·로키의 구조팀",
@@ -1667,13 +1628,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/GgWK2Ue_aQE7jcjYcCfrEbgHGE71iw5ukHAT6oDH27u_bHG7xm-q-HwuK7LvzRDlH87nSCapvZrWw5kxrrnpBQZ6-llvJQaZ51zmTSD21BkT0twBM3lT1GbxNFLxjQWytS9Y-_ojySeCSyvlNsbKug.webp",
-        "alt": "로키 캐릭터 그림",
-        "caption": "로키 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/GgWK2Ue_aQE7jcjYcCfrEbgHGE71iw5ukHAT6oDH27u_bHG7xm-q-HwuK7LvzRDlH87nSCapvZrWw5kxrrnpBQZ6-llvJQaZ51zmTSD21BkT0twBM3lT1GbxNFLxjQWytS9Y-_ojySeCSyvlNsbKug.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/FzfVo1XRCUgyX_MXUEjY553no7e8Qo8s8qO_WAbFSiAe96AtbPYBNSsyXG3aFdugMjxt4jHhirrxG8r14Lc21jUS__7dDs5wsBtKw5rFk3D4oga_hT6E7HJn5iG9NTpXOyJ-vK2QBqh9UYBpSntp3w.webp",
         "alt": "아리·조이·로키의 구조팀",
         "caption": "아리·조이·로키의 구조팀",
@@ -1699,13 +1653,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/8PKJhKNC_5H_GyV--BQtl-SKeG5wgCUeJdlxTGJAoCPqf4dhxZvH6vRcbTILtZDiPVW_LULq7VT_RpJ3KxrC2vdp13CasQrRwgV2EkWo_uaiTLRJrRgqWMtrraO44vsEtk-RZa8xjBjySiAl93731A.webp",
-        "alt": "김순경 캐릭터 그림",
-        "caption": "김순경 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/8PKJhKNC_5H_GyV--BQtl-SKeG5wgCUeJdlxTGJAoCPqf4dhxZvH6vRcbTILtZDiPVW_LULq7VT_RpJ3KxrC2vdp13CasQrRwgV2EkWo_uaiTLRJrRgqWMtrraO44vsEtk-RZa8xjBjySiAl93731A.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/-gOIYKuR8vaj162AraoStOQTLrNYlcROGPJIwe8aPRv3aEnerHnIuo5ZrOG9_S0xqIPy9_GqgmHp32d2O6sZdeeDNxVAN-gW5VYJaZGycTGLAVY9xGP_oDLRouHrErtypklATIhdZZ-Xw97ETKS8NA.webp",
         "alt": "김순경의 로봇 모습",
         "caption": "김순경의 로봇 모습",
@@ -1723,13 +1670,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/87IV7_M00qJI8RvqM-f6mHvnGecjzZQ5T0dz93np2Scvq5_exhyoDbKL6pH42KoJjsCH7HtjW5_Ug0ojfcLr6eF6CAV6DhZQFuhCfjM8tFyxjS336L-vHadEY0vOlvauiJn-6oNZh49UX1GBnWn4EQ.webp",
-        "alt": "배형사 캐릭터 그림",
-        "caption": "배형사 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/87IV7_M00qJI8RvqM-f6mHvnGecjzZQ5T0dz93np2Scvq5_exhyoDbKL6pH42KoJjsCH7HtjW5_Ug0ojfcLr6eF6CAV6DhZQFuhCfjM8tFyxjS336L-vHadEY0vOlvauiJn-6oNZh49UX1GBnWn4EQ.webp"
-      },
       {
         "url": "https://i.namu.wiki/i/bviY_zsMZqs1v0hJi2FpqYFJBMMX_frMcV2cCxJu7Nms97yqqcPFdjTRWbfMkrz_jI3OCCzfFxLBnhG80JXb7dEQkC8yO1tHExBNhFi0c8PIUCQvY8HGBtVdnEkySJ0eO4RWa-1a5xxLtsAeqNFDug.webp",
         "alt": "하늘을 나는 경찰 비행기 배형사",
@@ -1749,13 +1689,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/O1CxLyXh-YujB_CrbY5ZRDemhgXdtvcIXtBlziRtfzxvVJR3oS4gtXfi_86E-jhKc8-cOvqi-saEu2hZgAmIVg8kAiPhGLWslzQJ7egZjVNFE0BjECtHTdhosyFM0807GEEIk4lKG8tMPaKahoMtog.webp",
-        "alt": "한별 캐릭터 그림",
-        "caption": "한별 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/O1CxLyXh-YujB_CrbY5ZRDemhgXdtvcIXtBlziRtfzxvVJR3oS4gtXfi_86E-jhKc8-cOvqi-saEu2hZgAmIVg8kAiPhGLWslzQJ7egZjVNFE0BjECtHTdhosyFM0807GEEIk4lKG8tMPaKahoMtog.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/ye_7H1w_DJ2adYzjNIbrqA13xHMZpDh5cJm_WkKHwzv0_c9jVJcD-9c1dpDkBRZtejTfrsp7bUifgWhR8MxyUDzSLSgvSwEJSdEVEpgQw_l0my6YlAfE7EswoxzkgD5XIXdfRbpmvoaOSFU1dQv5lg.webp",
         "alt": "한별의 로봇 모습",
         "caption": "한별의 로봇 모습",
@@ -1773,13 +1706,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/KRp2PFNUhvJl2JRQlW95i-4bezjMoJL5Twmqj4ERvYC1RUUBvIkhew6Yj7GB_PFfOEMgpC6yI9uzQx8_dJiPuA.webp",
-        "alt": "로버 캐릭터 그림",
-        "caption": "로버 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/KRp2PFNUhvJl2JRQlW95i-4bezjMoJL5Twmqj4ERvYC1RUUBvIkhew6Yj7GB_PFfOEMgpC6yI9uzQx8_dJiPuA.webp"
-      },
       {
         "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_260.jpg",
         "alt": "달 표면에 온 로버·도니·호기와 슈퍼펫",
@@ -1799,13 +1725,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/oaxvCNWKo7S755FBskdx0Rz6KWNGuLaxawoyph-5TCepRKCCtSsfcZHqUSlLv-ORpMCJ9Ls9KjN1JMj42Co4KhYJwoi4IBgNvCjxfOASqWiT9y474dv3wr1z9VJHOOPESfaMi475JskHKzV7lcIPbg.webp",
-        "alt": "누피 캐릭터 그림",
-        "caption": "누피 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/oaxvCNWKo7S755FBskdx0Rz6KWNGuLaxawoyph-5TCepRKCCtSsfcZHqUSlLv-ORpMCJ9Ls9KjN1JMj42Co4KhYJwoi4IBgNvCjxfOASqWiT9y474dv3wr1z9VJHOOPESfaMi475JskHKzV7lcIPbg.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/voZu6y6iVtCA1nraEfSVVO08q4iGKKpcBDe84twBDVL7hGqHJft3RuCY-aU4F23LaNgkYh1RJvJ15xwVApaUgdojzz8-J2Ri6DidLBFVn1bc0GWhy3RHYZknkBD11ka3P7N_eyY2mjmpMOn_lIO3wg.webp",
         "alt": "미나·누피·해리의 아쿠아팀",
         "caption": "미나·누피·해리의 아쿠아팀",
@@ -1824,13 +1743,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/MndgZTe-Vsn8Jbf7dcBVhC-aVgSdAFXppntGjY1IKP_qhcex3eNoEg6LgP6a-WbccQ0vdv9nd8CLvCGeLTCpzSjgu5FYd7_uk5Qj5k6MbIKLVKu74X85uNIVCY-9pdZaT64by2uAepxX3RyvTUkJGw.webp",
-        "alt": "해리 캐릭터 그림",
-        "caption": "해리 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/MndgZTe-Vsn8Jbf7dcBVhC-aVgSdAFXppntGjY1IKP_qhcex3eNoEg6LgP6a-WbccQ0vdv9nd8CLvCGeLTCpzSjgu5FYd7_uk5Qj5k6MbIKLVKu74X85uNIVCY-9pdZaT64by2uAepxX3RyvTUkJGw.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/voZu6y6iVtCA1nraEfSVVO08q4iGKKpcBDe84twBDVL7hGqHJft3RuCY-aU4F23LaNgkYh1RJvJ15xwVApaUgdojzz8-J2Ri6DidLBFVn1bc0GWhy3RHYZknkBD11ka3P7N_eyY2mjmpMOn_lIO3wg.webp",
         "alt": "미나·누피·해리의 아쿠아팀",
         "caption": "미나·누피·해리의 아쿠아팀",
@@ -1848,13 +1760,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/5WIxO2A_3L55HDthPQ7ABE0Nd_sgwCQdH2hlgllcg-r7y38GivRVoISfM1MTdTwdfhvtjiSM1Vvn35D-Fzi_4lmxU9XzOcwgzqRWchCt1zuI8R8eOBzw75jb7nXqTMudsuU2SnlegBOkEHTVsw_d9w.webp",
-        "alt": "우주 캐릭터 그림",
-        "caption": "우주 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/5WIxO2A_3L55HDthPQ7ABE0Nd_sgwCQdH2hlgllcg-r7y38GivRVoISfM1MTdTwdfhvtjiSM1Vvn35D-Fzi_4lmxU9XzOcwgzqRWchCt1zuI8R8eOBzw75jb7nXqTMudsuU2SnlegBOkEHTVsw_d9w.webp"
-      },
       {
         "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_237.jpg",
         "alt": "코보와 우주·하늘이, 공항에 모인 슈퍼윙스",
@@ -1881,13 +1786,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/93Nc9xU3HTJC1rID4x1_hJS_kmTkufrmxXqADy63ri6MEbsfQhdu8uHdlr1McMsO7U819AV95HPX_worcFzaviDQuBvW9dSdGLtlUFt4YGwM7tv4skIefadnSxb7LUThhq2u0OXtSp4zQt-oTgVsew.webp",
-        "alt": "버키 캐릭터 그림",
-        "caption": "버키 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/93Nc9xU3HTJC1rID4x1_hJS_kmTkufrmxXqADy63ri6MEbsfQhdu8uHdlr1McMsO7U819AV95HPX_worcFzaviDQuBvW9dSdGLtlUFt4YGwM7tv4skIefadnSxb7LUThhq2u0OXtSp4zQt-oTgVsew.webp"
-      },
-      {
         "url": "https://i.ytimg.com/vi/XBCUBF0uTZ4/hq3.jpg",
         "alt": "꽃밭 위를 나란히 나는 아리·호기·버키",
         "caption": "꽃밭 위를 나란히 나는 아리·호기·버키",
@@ -1913,13 +1811,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/EPdgpIAXwOOibU-EJmCRYgNbi5p7si6t9Jq0lPZpheSufVo6hjwmho865Y8NNCynElLL6h4FFuiTEkwkykD6s-jR_YLUKkLka9XVpqm71sGpw05upI2OZn-KjreOyEGhXk5wIMAEtMRk6G-omf9IEA.webp",
-        "alt": "보라 캐릭터 그림",
-        "caption": "보라 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/EPdgpIAXwOOibU-EJmCRYgNbi5p7si6t9Jq0lPZpheSufVo6hjwmho865Y8NNCynElLL6h4FFuiTEkwkykD6s-jR_YLUKkLka9XVpqm71sGpw05upI2OZn-KjreOyEGhXk5wIMAEtMRk6G-omf9IEA.webp"
-      },
-      {
         "url": "https://i.ytimg.com/vi/CKwZ6EdO6UA/hq3.jpg",
         "alt": "눈 내린 마을에서 아이들과 함께한 도니·호기·보라",
         "caption": "눈 내린 마을에서 아이들과 함께한 도니·호기·보라",
@@ -1938,13 +1829,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/zj1ZNG3rmAvmR7EuqJaTwX2mGyMj-RI-kv_GGdIw159hXqJ5LqWszljg6BXh0nKahzBT1wV4dW8lF04hOwFHRwD7988krX0KaZrg0O277u_At6za6j7CarpQK-WWCcj8rLTkhttQKgOSQRR0-lBjVg.webp",
-        "alt": "써니 캐릭터 그림",
-        "caption": "써니 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/zj1ZNG3rmAvmR7EuqJaTwX2mGyMj-RI-kv_GGdIw159hXqJ5LqWszljg6BXh0nKahzBT1wV4dW8lF04hOwFHRwD7988krX0KaZrg0O277u_At6za6j7CarpQK-WWCcj8rLTkhttQKgOSQRR0-lBjVg.webp"
-      },
-      {
         "url": "https://ilovecharacter.com/news/data/20210302/p179568766311506_317.jpg",
         "alt": "써니와 호기가 슈퍼펫들을 만난 장면",
         "caption": "써니와 호기가 슈퍼펫들을 만난 장면",
@@ -1962,13 +1846,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/FKLiFnjULLvJv9qe1FoAWEERi9bngjexu14jJ6YyNgd6-Wu_F1yazUQbYXExNVFtgHa3UBp4sMeH3elXOGszB9hmln-gKovRltysCJgoYUP-rJ4FG5T2s7Xv4Bbs7-9yFBE09jYbOdueZ3WnhiNRBg.webp",
-        "alt": "레오 캐릭터 그림",
-        "caption": "레오 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/FKLiFnjULLvJv9qe1FoAWEERi9bngjexu14jJ6YyNgd6-Wu_F1yazUQbYXExNVFtgHa3UBp4sMeH3elXOGszB9hmln-gKovRltysCJgoYUP-rJ4FG5T2s7Xv4Bbs7-9yFBE09jYbOdueZ3WnhiNRBg.webp"
-      },
       {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/mU9ia9puTnLOR2f5psHAdA/1200x675.jpg",
         "alt": "도로에 나란히 선 레오와 호기·호기펫",
@@ -1995,13 +1872,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/07NObqkb9WGa1V7E4nahcWi3hj9A01xcG_VCLHPOdClAyr-yfxrRFkKF7QQk03lpz1CniOi4aIRNPGUtvGmxHpE-9ja99ncdkmBOSLD28flBLnOgAKOHpPg5Qcze1ZuII95VRtOqwOurfsvgEmFk0A.webp",
-        "alt": "골든보이 캐릭터 그림",
-        "caption": "골든보이 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/07NObqkb9WGa1V7E4nahcWi3hj9A01xcG_VCLHPOdClAyr-yfxrRFkKF7QQk03lpz1CniOi4aIRNPGUtvGmxHpE-9ja99ncdkmBOSLD28flBLnOgAKOHpPg5Qcze1ZuII95VRtOqwOurfsvgEmFk0A.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/yKu9iY9JK3SNpOZeYKMfLh9Dsbv-nZd1NLaw23V7iwzSPMSNpR2GdIIZ9QLX-YyGbaWAX0CvJqNRBqB8V27qlmM0--jLPG3Hqj0PeDmbaaX-RwIAWXtSU_SJEe4p8SKPaRIB0R6AI4Kl5zCfV3U5xw.webp",
         "alt": "첫 등장 장면의 골든보이",
         "caption": "첫 등장 장면의 골든보이",
@@ -2026,13 +1896,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/SNh-8jQ-WcoWOwxD5HgWN7iMZ55ar8thVLBZMvWBhHGD6WO6nDNimFfPO-WDxj_4cWXjhaZXjKI9rHemlSOqD_icsgtUxtfduSqBr30uxOZBVJFJFGn8s3ejo8LIBf3mFIPBQy3MjFu1vvPGmC1L6Q.webp",
-        "alt": "나래 캐릭터 그림",
-        "caption": "나래 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/SNh-8jQ-WcoWOwxD5HgWN7iMZ55ar8thVLBZMvWBhHGD6WO6nDNimFfPO-WDxj_4cWXjhaZXjKI9rHemlSOqD_icsgtUxtfduSqBr30uxOZBVJFJFGn8s3ejo8LIBf3mFIPBQy3MjFu1vvPGmC1L6Q.webp"
-      },
       {
         "url": "https://www.ilovecharacter.com/news/data/20210514/p1065602284513651_885_thum.jpg",
         "alt": "국립항공박물관 행사에서 함께 선 나래와 호기 캐릭터",
@@ -2664,25 +2527,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/mvKZdFv055IEMzX0ovF9KQV13viqxiOSiTBg57Y3nV_3YQOVeUPgZkoxMSVr46byhW5VZb27Ltsw5hvIZAtQMZqXf7Qcd2YBRSJavX2KGqXcJcv0QImmo9NivukNX8LH5kdV3RRXSh6wIfmcczj-Iw.webp",
-        "alt": "아티 캐릭터 그림",
-        "caption": "아티 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/mvKZdFv055IEMzX0ovF9KQV13viqxiOSiTBg57Y3nV_3YQOVeUPgZkoxMSVr46byhW5VZb27Ltsw5hvIZAtQMZqXf7Qcd2YBRSJavX2KGqXcJcv0QImmo9NivukNX8LH5kdV3RRXSh6wIfmcczj-Iw.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/Mm0cCBcvQJd9w7b9z_ctwuouxGOXsFGHoFFdDU5TY8uhRp6q2DAVI_ua5A50DISDOMz5NX2goO-djRFEh7QlNU7S6J5vdgTEXaovR5bz_T7P4wm-Fku7HrzIloBgKDfxy-qOw_12Ep13HJLfaC-xIQ.webp",
-        "alt": "아티 자동차 모습",
-        "caption": "아티 자동차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/Mm0cCBcvQJd9w7b9z_ctwuouxGOXsFGHoFFdDU5TY8uhRp6q2DAVI_ua5A50DISDOMz5NX2goO-djRFEh7QlNU7S6J5vdgTEXaovR5bz_T7P4wm-Fku7HrzIloBgKDfxy-qOw_12Ep13HJLfaC-xIQ.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/iFuHWzrbiY4E1LeNArh854qV4Gs8x_Xj_nhP9hXShk3uVcfdyGGmM__YrsO9-tdtgrPmOcj--n5vBrezEgjCFhXux5gu5CCStAzRZk_i6mxMe_dCfvMS_bwIrnyrrEWSZuv2YQMnXcMbdNVcRneJqw.webp",
-        "alt": "아티 택시 모습",
-        "caption": "아티 택시 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/iFuHWzrbiY4E1LeNArh854qV4Gs8x_Xj_nhP9hXShk3uVcfdyGGmM__YrsO9-tdtgrPmOcj--n5vBrezEgjCFhXux5gu5CCStAzRZk_i6mxMe_dCfvMS_bwIrnyrrEWSZuv2YQMnXcMbdNVcRneJqw.webp"
+        "url": "https://i.ytimg.com/vi/z-4t-6HuH5M/hqdefault.jpg",
+        "alt": "아티와 차탄이 함께 나온 카봇도감 영상 표지",
+        "caption": "아티와 차탄이 함께 나온 카봇도감 영상 표지",
+        "credit": "헬로카봇 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=z-4t-6HuH5M"
       }
     ]
   },
@@ -2695,13 +2544,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/SxMbHWgTEwho2Ccx2stj4fYe-3y-eMfgxqokkPV-vCe27lSyF-E-cauBVPlc33F4v_6dcalL2Cvx_a19mkpaSdJc4o-1E5NdiLr_JOn4cnqaPjJhF4Zx6qd8Cit4D7S4g_Tp-daGNFc_tl3NQRP6nA.webp",
-        "alt": "카봇 삼총사 캐릭터 그림",
-        "caption": "카봇 삼총사 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/SxMbHWgTEwho2Ccx2stj4fYe-3y-eMfgxqokkPV-vCe27lSyF-E-cauBVPlc33F4v_6dcalL2Cvx_a19mkpaSdJc4o-1E5NdiLr_JOn4cnqaPjJhF4Zx6qd8Cit4D7S4g_Tp-daGNFc_tl3NQRP6nA.webp"
-      },
       {
         "url": "https://i.namu.wiki/i/ll2xeHYUwHMq7EFdaiR0WKqDTZdnMol5LmwcIo6ej3d9rmFYlCo2MweVuTIsv4sVRwNgZA5U4cWIBa1ynRWK-YvFsERBhqKTsD5HtV9jOek3gfO36UG8khJMvMaZiQ5VNuX27kXMBQIgYzglyBukfA.webp",
         "alt": "시즌 15 · 테이프 삼총사로 돌아온 나이트·루크·폰",
@@ -2720,20 +2562,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/AtnbYf6pdk24R2cHQOGyWwzlnZsfjvsFbmlXXYsRAfE--nlE_nQ9vlfuOm6ZA7xior4jPxSyGUuMZd3anxfZ46qnNA9RrFO-OSI0SFjp282J0y6XG-KFOduTT6NKqPz-7Mo0C3yrOO9Vq96s6ind2Q.webp",
-        "alt": "나이트 캐릭터 그림",
-        "caption": "나이트 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/AtnbYf6pdk24R2cHQOGyWwzlnZsfjvsFbmlXXYsRAfE--nlE_nQ9vlfuOm6ZA7xior4jPxSyGUuMZd3anxfZ46qnNA9RrFO-OSI0SFjp282J0y6XG-KFOduTT6NKqPz-7Mo0C3yrOO9Vq96s6ind2Q.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/cJXxvQ7XKAwfJ8atkfBG9GnZPvPQnsfQt5Dt7ixgf6KXmNn8SAnI84L5jSovYum88r6rR9oMajh6sxLAtCc-P6EShfuCshDQ4GkC5CJgn76iVfqEAAYq_ZnBO5zBWGQevEHYX1qbMBLvr-hoVLbOQQ.webp",
-        "alt": "나이트 스포츠카 모습",
-        "caption": "나이트 스포츠카 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/cJXxvQ7XKAwfJ8atkfBG9GnZPvPQnsfQt5Dt7ixgf6KXmNn8SAnI84L5jSovYum88r6rR9oMajh6sxLAtCc-P6EShfuCshDQ4GkC5CJgn76iVfqEAAYq_ZnBO5zBWGQevEHYX1qbMBLvr-hoVLbOQQ.webp"
-      },
       {
         "url": "https://i.namu.wiki/i/eTFeI6PiQ0pFzO-Vo-jyZjz1CXbvrVJQb6z9qr4wwNyuyRmIxRJn3O9OOe_TafTAAzWNR2T692DmBmkjsvtEJR5KtDnm7WZFdGxl9My8-1OEo-098Wy759FmAl0DJ_A7YbrcOPkntc_Ky3tJKjW8EQ.webp",
         "alt": "시즌 2 · 나이트·루크·폰 카봇 삼총사",
@@ -2773,13 +2601,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/lzY2PW0e7eydaAKoE703m2ZFDMDTL6KXSVZqapw6ugJWqZwoC82slSjyOcBW-Vq9yD9S6mMUvnqnFHyV45J6LEd7fE2q8EeadqUIDBqZKFDscaQYwbumb575W7TUZQlJcOVTSmhWfNptZFvNk6mxxQ.webp",
-        "alt": "루크 캐릭터 그림",
-        "caption": "루크 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/lzY2PW0e7eydaAKoE703m2ZFDMDTL6KXSVZqapw6ugJWqZwoC82slSjyOcBW-Vq9yD9S6mMUvnqnFHyV45J6LEd7fE2q8EeadqUIDBqZKFDscaQYwbumb575W7TUZQlJcOVTSmhWfNptZFvNk6mxxQ.webp"
-      },
       {
         "url": "https://i.namu.wiki/i/eTFeI6PiQ0pFzO-Vo-jyZjz1CXbvrVJQb6z9qr4wwNyuyRmIxRJn3O9OOe_TafTAAzWNR2T692DmBmkjsvtEJR5KtDnm7WZFdGxl9My8-1OEo-098Wy759FmAl0DJ_A7YbrcOPkntc_Ky3tJKjW8EQ.webp",
         "alt": "시즌 2 · 나이트·루크·폰 카봇 삼총사",
@@ -2834,13 +2655,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/hsEk-OPB-7jeKKt6bWKtgazJRCxa66MXobGf4d6zzVzFFZtzDow70vT53dKCxC3Sg-Phq0_XBjrYGcPZxziwMY28UsHHiedmxPL7xHWIKsZphVpistxzMxZav42-6bsPAzR_A5WnyBv4meLsPgQzrA.webp",
-        "alt": "폰 캐릭터 그림",
-        "caption": "폰 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/hsEk-OPB-7jeKKt6bWKtgazJRCxa66MXobGf4d6zzVzFFZtzDow70vT53dKCxC3Sg-Phq0_XBjrYGcPZxziwMY28UsHHiedmxPL7xHWIKsZphVpistxzMxZav42-6bsPAzR_A5WnyBv4meLsPgQzrA.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/eTFeI6PiQ0pFzO-Vo-jyZjz1CXbvrVJQb6z9qr4wwNyuyRmIxRJn3O9OOe_TafTAAzWNR2T692DmBmkjsvtEJR5KtDnm7WZFdGxl9My8-1OEo-098Wy759FmAl0DJ_A7YbrcOPkntc_Ky3tJKjW8EQ.webp",
         "alt": "시즌 2 · 나이트·루크·폰 카봇 삼총사",
         "caption": "시즌 2 · 나이트·루크·폰 카봇 삼총사",
@@ -2887,25 +2701,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/Ss789s2HZhh4qDpucxrTjl4_6TH9JE8jEncpPwrbBQfk4NGGQ3TFWyWhgZOOW2DTB_tQOAEEDjPPzaPEuQ5zK_fDIWlN3O_xYaKA2x4GYnPTtCajvAhmXxWQ29K6rcmhx5EeymXxCs-Z55pGv4YUHg.webp",
-        "alt": "트루 캐릭터 그림",
-        "caption": "트루 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/Ss789s2HZhh4qDpucxrTjl4_6TH9JE8jEncpPwrbBQfk4NGGQ3TFWyWhgZOOW2DTB_tQOAEEDjPPzaPEuQ5zK_fDIWlN3O_xYaKA2x4GYnPTtCajvAhmXxWQ29K6rcmhx5EeymXxCs-Z55pGv4YUHg.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/l2JXo5Z0JGXcOxzwzRsbXhJd9f_yLH0WquZNISb5c__3KMGYd3JucsUo3lOSYMEhI3ELBV7W97qdXV85xtyR3ef2jSfnoKUBJGj1apWCyEIbyBuRZmFmDFTfkK7gIJJpPHNGNe2hDfQH7ggGac298A.webp",
-        "alt": "트루 자동차 모습",
-        "caption": "트루 자동차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/l2JXo5Z0JGXcOxzwzRsbXhJd9f_yLH0WquZNISb5c__3KMGYd3JucsUo3lOSYMEhI3ELBV7W97qdXV85xtyR3ef2jSfnoKUBJGj1apWCyEIbyBuRZmFmDFTfkK7gIJJpPHNGNe2hDfQH7ggGac298A.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/gVY00DNdH0m1uXg3ssoy-kmOXuGrrIjnrtjLICTUKQqfVIcKHOeZIjZ1CaZ0SMiBoEbk9J7wKLTAiR9UfD9AMY-R9WOFuw4vucXDnZVN6yQ5BDLRy_DbY9eHaoVrkZ070QStn_8J0MpSeG_zl4UBvQ.webp",
-        "alt": "트루 폴리스 모습",
-        "caption": "트루 폴리스 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/gVY00DNdH0m1uXg3ssoy-kmOXuGrrIjnrtjLICTUKQqfVIcKHOeZIjZ1CaZ0SMiBoEbk9J7wKLTAiR9UfD9AMY-R9WOFuw4vucXDnZVN6yQ5BDLRy_DbY9eHaoVrkZ070QStn_8J0MpSeG_zl4UBvQ.webp"
+        "url": "https://i.ytimg.com/vi/f1nyqfxnuq0/hqdefault.jpg",
+        "alt": "트루와 트루 폴리스가 나온 공식 영상 표지",
+        "caption": "트루와 트루 폴리스가 나온 공식 영상 표지",
+        "credit": "헬로카봇 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=f1nyqfxnuq0"
       }
     ]
   },
@@ -2919,25 +2719,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/kk1lhDntPXQx2p_zCtDJOgxjc4XubhbymdQheTsWV48fIm5L1XOLGRiH_SYCoPLsoIAMNelGkDUUuUJ2y4W-AuCcy-gC0VLoWbAoyIKtY0ALXRVzuoujf2HH0DodGWJEPkigvM8Ove6g0H8NSqW5jA.webp",
-        "alt": "세이버 캐릭터 그림",
-        "caption": "세이버 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/kk1lhDntPXQx2p_zCtDJOgxjc4XubhbymdQheTsWV48fIm5L1XOLGRiH_SYCoPLsoIAMNelGkDUUuUJ2y4W-AuCcy-gC0VLoWbAoyIKtY0ALXRVzuoujf2HH0DodGWJEPkigvM8Ove6g0H8NSqW5jA.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/H4dHxuMd-pNo7legQoHRKbWZEtu4FgHsEaTizUrPjs-p0U2kiC_qohrBPa3tRR3QqUzEzzr3AjFUqiwB5ABmch6IYgADWI8hgvCAkbi8HEcAsfWCcsT0Jz29366AV6WiGCIIEIQNQiZVIMEF1mwQAw.webp",
-        "alt": "세이버 버스 모습",
-        "caption": "세이버 버스 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/H4dHxuMd-pNo7legQoHRKbWZEtu4FgHsEaTizUrPjs-p0U2kiC_qohrBPa3tRR3QqUzEzzr3AjFUqiwB5ABmch6IYgADWI8hgvCAkbi8HEcAsfWCcsT0Jz29366AV6WiGCIIEIQNQiZVIMEF1mwQAw.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/mbhfY0CI7fXeRvop3t-us1-VX2Vul0MwlPTQKDWIFvURdy0Cb1i7UFsqqJfvk7hwQge_Qfp74H3cmed7NBsS3hM8oEr3WCYM496-n8_cGUhXbCV_fIEogcKltbTPHecHv4TeV-sIRX9bMmzGpf8bHw.webp",
-        "alt": "로어 세이버 모습",
-        "caption": "로어 세이버 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/mbhfY0CI7fXeRvop3t-us1-VX2Vul0MwlPTQKDWIFvURdy0Cb1i7UFsqqJfvk7hwQge_Qfp74H3cmed7NBsS3hM8oEr3WCYM496-n8_cGUhXbCV_fIEogcKltbTPHecHv4TeV-sIRX9bMmzGpf8bHw.webp"
+        "url": "https://i.ytimg.com/vi/45FmGUaSUZM/hqdefault.jpg",
+        "alt": "파란 버스로 변신한 세이버가 나온 공식 영상 표지",
+        "caption": "파란 버스로 변신한 세이버가 나온 공식 영상 표지",
+        "credit": "헬로카봇 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=45FmGUaSUZM"
       }
     ]
   },
@@ -2951,18 +2737,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/IKuRGaA08ES_GCawVByvvzj9Db6BUG1LTVZj-NobTDrWY5UUwxnDgrH83yHj2gBa3zK6rDrwiN1LxgpKreysHjp1GoxCsdKIaB84JYcn758kNlv618se2vaD3NEl29fsWH1WjhsywjMczYHn_sbuEg.webp",
-        "alt": "로드세이버 캐릭터 그림",
-        "caption": "로드세이버 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/IKuRGaA08ES_GCawVByvvzj9Db6BUG1LTVZj-NobTDrWY5UUwxnDgrH83yHj2gBa3zK6rDrwiN1LxgpKreysHjp1GoxCsdKIaB84JYcn758kNlv618se2vaD3NEl29fsWH1WjhsywjMczYHn_sbuEg.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/EONDwCGwqgQnbqEP9iqiSVjd05Qi03m-BIidt_z-y-JvzK45JUl_7UntJihajXs9FbaejkMKwVv7WoyqQL2HzVXm7SpFSGy6RA4KVosH7X-BnoF8yG7qF8XnRlDYo88DMTokVYDKG2dZ_iZfSRnIug.webp",
-        "alt": "로드세이버의 곰 로봇 모습",
-        "caption": "로드세이버의 곰 로봇 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/EONDwCGwqgQnbqEP9iqiSVjd05Qi03m-BIidt_z-y-JvzK45JUl_7UntJihajXs9FbaejkMKwVv7WoyqQL2HzVXm7SpFSGy6RA4KVosH7X-BnoF8yG7qF8XnRlDYo88DMTokVYDKG2dZ_iZfSRnIug.webp"
+        "url": "https://i.ytimg.com/vi/vadprGoSBuc/hqdefault.jpg",
+        "alt": "로드세이버와 차탄이 함께 나온 카봇도감 영상 표지",
+        "caption": "로드세이버와 차탄이 함께 나온 카봇도감 영상 표지",
+        "credit": "헬로카봇 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=vadprGoSBuc"
       }
     ]
   },
@@ -2976,25 +2755,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/wpCCCCTPkVW5J5ed21_YfY5X6e63mNveMBB698IJAB_N2Id1zGL_Bt4emU4SyUtrKV94NrX_uoXBZ_-CkAdexU2CHdtKqZj7SyI_a9HJGBSjESLu3NB9MLpxUXKdERHq6cnUz2V4hWW0K5rMKzT-sA.webp",
-        "alt": "우가바 캐릭터 그림",
-        "caption": "우가바 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/wpCCCCTPkVW5J5ed21_YfY5X6e63mNveMBB698IJAB_N2Id1zGL_Bt4emU4SyUtrKV94NrX_uoXBZ_-CkAdexU2CHdtKqZj7SyI_a9HJGBSjESLu3NB9MLpxUXKdERHq6cnUz2V4hWW0K5rMKzT-sA.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/VpZRHrESLtcou-2KrheBCkDVLXcuXR5er5eaY741dkxqI_5qB1i47G7zihAtnFNktr0PC60JUAMxPOuSUITXTH34LeFQ9Bmmbdt6cKo1prejQyC6QI_ZCWxJ8drgeuNdCgSFgPhFa3Wg0MhHKDAILw.webp",
-        "alt": "우가바 자동차 모습",
-        "caption": "우가바 자동차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/VpZRHrESLtcou-2KrheBCkDVLXcuXR5er5eaY741dkxqI_5qB1i47G7zihAtnFNktr0PC60JUAMxPOuSUITXTH34LeFQ9Bmmbdt6cKo1prejQyC6QI_ZCWxJ8drgeuNdCgSFgPhFa3Wg0MhHKDAILw.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/_2s7G7OpSzT8R6m4BWG-59ntP052iOLWyDzFIGSjWbEjWSkBf4__H0TjttkD3Z9leOswx2uUFR5TW9K-WRWyZZKcOnvczLKfECm2Bgy4_WFNOaOWRIqP5dAYGsmiV8E4av8YIs_krRIEBGdlPGlA-Q.webp",
-        "alt": "우가바 캡틴 모습",
-        "caption": "우가바 캡틴 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/_2s7G7OpSzT8R6m4BWG-59ntP052iOLWyDzFIGSjWbEjWSkBf4__H0TjttkD3Z9leOswx2uUFR5TW9K-WRWyZZKcOnvczLKfECm2Bgy4_WFNOaOWRIqP5dAYGsmiV8E4av8YIs_krRIEBGdlPGlA-Q.webp"
+        "url": "https://i.ytimg.com/vi/B6rM1Qf4RAk/hqdefault.jpg",
+        "alt": "우가바와 우가바 캡틴이 나온 공식 영상 표지",
+        "caption": "우가바와 우가바 캡틴이 나온 공식 영상 표지",
+        "credit": "헬로카봇 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=B6rM1Qf4RAk"
       }
     ]
   },
@@ -3008,25 +2773,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/p_j55FHTGpqEDYAWShxxQS05P_jm9eR34D6Dc1mhyDGblGrUFc9vOxfYlfCopkKYAtZ2lxB7KyY3MwybFImQpOEVIDlIpb-ypbhzwwY-54OpnCyrNMrg9J_rnP0lk4-twQak-Z3c1TqzTHsAl3qhdQ.webp",
-        "alt": "골드렉스 캐릭터 그림",
-        "caption": "골드렉스 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/p_j55FHTGpqEDYAWShxxQS05P_jm9eR34D6Dc1mhyDGblGrUFc9vOxfYlfCopkKYAtZ2lxB7KyY3MwybFImQpOEVIDlIpb-ypbhzwwY-54OpnCyrNMrg9J_rnP0lk4-twQak-Z3c1TqzTHsAl3qhdQ.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/Qn20B_vyrpBkjv-wX4P79e7iI833id2BTtI4V_UNuigsZHV1Ak8uw9KA5tAomqy1awZLQ-yCElpmAXTOYSfMNsgjim3fuyJwooq64ziaGrPXtLg1td1_jaTOmQrq7T0eBUZT98_oc7BxxsmqNQNX_g.webp",
-        "alt": "골드렉스 자동차 모습",
-        "caption": "골드렉스 자동차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/Qn20B_vyrpBkjv-wX4P79e7iI833id2BTtI4V_UNuigsZHV1Ak8uw9KA5tAomqy1awZLQ-yCElpmAXTOYSfMNsgjim3fuyJwooq64ziaGrPXtLg1td1_jaTOmQrq7T0eBUZT98_oc7BxxsmqNQNX_g.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/myIy5QZyq24qtAklQ1eW8JtndLfFced3vBVbMQ95wB4OA7sOGBL6r0yTen5kc5pniaaKDgcseqM9UTjIEw-FDzBo2ALK2eODtaeW3EF6-LVpaeNhD0LTTg2QbSOYufH4hH6wcXFcCSJwnr3STxvsBw.webp",
-        "alt": "골드렉스 레스큐 모습",
-        "caption": "골드렉스 레스큐 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/myIy5QZyq24qtAklQ1eW8JtndLfFced3vBVbMQ95wB4OA7sOGBL6r0yTen5kc5pniaaKDgcseqM9UTjIEw-FDzBo2ALK2eODtaeW3EF6-LVpaeNhD0LTTg2QbSOYufH4hH6wcXFcCSJwnr3STxvsBw.webp"
+        "url": "https://image.msscdn.net/thumbnails/images/goods_img/20240502/4100066/4100066_17146115247721_big.jpg?w=1200",
+        "alt": "골드렉스 올스타 완구 상자에 그려진 골드렉스와 차탄",
+        "caption": "골드렉스 올스타 완구 상자에 그려진 골드렉스와 차탄",
+        "credit": "무신사 · 초이락 완구",
+        "sourceUrl": "https://www.musinsa.com/products/4100066"
       }
     ]
   },
@@ -3039,34 +2790,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/_HxqiaVQb9kB29Hv06C_tnShBvg_fce5TUEE5kHC4-sqYAGjAz1d7ajDDIaI8YanAEd8Yj3Qw54n64OeIjXJHtNDDxF2sNurbIl2FLJrPtdZgl2UP_I3p_UpGqQRqGTUKpsd36dMyDiTVpXdrpJgnw.webp",
-        "alt": "킹가이즈 캐릭터 그림",
-        "caption": "킹가이즈 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/_HxqiaVQb9kB29Hv06C_tnShBvg_fce5TUEE5kHC4-sqYAGjAz1d7ajDDIaI8YanAEd8Yj3Qw54n64OeIjXJHtNDDxF2sNurbIl2FLJrPtdZgl2UP_I3p_UpGqQRqGTUKpsd36dMyDiTVpXdrpJgnw.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/V6CnNXOONRd87EduB3f9yrkXfuQI1QEi6UN5S_nRBetzGAhnqXycovzeWiwMZBaBrKos7p-a91JeHSYhL8TFbqkS_djopWiFTiHzMwisTx87f8NedNlEDuOEqwIIGCp8fA_grnMbEnWQK5s1LDPCmA.webp",
-        "alt": "킹가이즈 독수리 모습",
-        "caption": "킹가이즈 독수리 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/V6CnNXOONRd87EduB3f9yrkXfuQI1QEi6UN5S_nRBetzGAhnqXycovzeWiwMZBaBrKos7p-a91JeHSYhL8TFbqkS_djopWiFTiHzMwisTx87f8NedNlEDuOEqwIIGCp8fA_grnMbEnWQK5s1LDPCmA.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/zBngXs9RwwOWd4RMZhwSq-NjYPfjYCVMWf0r_YySL5O3l5MnHGy6AOvOTf11BUspwvZQi1tgZKbCzYLGCYKvlkv0B-dI2x0HHkLC1W5zwnoCEOq6D7Ml9qTKEM8jKHLMKbn4JWMGjoUofEnYcfj4LQ.webp",
-        "alt": "킹가이즈 상어 모습",
-        "caption": "킹가이즈 상어 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/zBngXs9RwwOWd4RMZhwSq-NjYPfjYCVMWf0r_YySL5O3l5MnHGy6AOvOTf11BUspwvZQi1tgZKbCzYLGCYKvlkv0B-dI2x0HHkLC1W5zwnoCEOq6D7Ml9qTKEM8jKHLMKbn4JWMGjoUofEnYcfj4LQ.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/_y6MygN0QeE7F-h9cp5QQzxnAVNmfCA184WTjYCKzAZ5yYSC9S93B2La9WBAY_LHUECaNmOwuE1V2VEx-4F52ETykujc-tlFyG6fy9NLa0XGWqFd46hCVlmuMlziCrvCXX9dRfx1OcpQ7liXYxjrig.webp",
-        "alt": "킹가이즈 사자 모습",
-        "caption": "킹가이즈 사자 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/_y6MygN0QeE7F-h9cp5QQzxnAVNmfCA184WTjYCKzAZ5yYSC9S93B2La9WBAY_LHUECaNmOwuE1V2VEx-4F52ETykujc-tlFyG6fy9NLa0XGWqFd46hCVlmuMlziCrvCXX9dRfx1OcpQ7liXYxjrig.webp"
-      },
       {
         "url": "https://i.namu.wiki/i/3NxFB_XisFrlWVCf8ou_o3ohUWUqUbTJPzA636r8Lpg2KSFdbV3xY6j3nOiBD5I-JlhfUJb-0WiS5igFMN8ycOmo5rZQnjPxBZtw895510CzPGwt1vf0RvEJTHaexjlVn-V2QMe97--jLYlWpS4shQ.webp",
         "alt": "킹가이즈 X 로봇 모습",
@@ -3107,13 +2830,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/3ncIIiTDqMma4XCU2g-vfGAFYxrxfp1uW2C2rodtXFxPUEdpY0lV0_Pu1lVSBBbcYzsgFR5NKXm5wivliv2dYQEAT88IvFxNdo6MWfByhbxN10AoKlHpWjLYjUOzoUp8CVHQZazdVqq1RE9DI3DnrQ.webp",
-        "alt": "마이티가드 캐릭터 그림",
-        "caption": "마이티가드 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/3ncIIiTDqMma4XCU2g-vfGAFYxrxfp1uW2C2rodtXFxPUEdpY0lV0_Pu1lVSBBbcYzsgFR5NKXm5wivliv2dYQEAT88IvFxNdo6MWfByhbxN10AoKlHpWjLYjUOzoUp8CVHQZazdVqq1RE9DI3DnrQ.webp"
-      },
-      {
         "url": "https://hellocarbot.choirock.com/uploads/1719214978_99476.png",
         "alt": "시즌 14 · 마이티가드 X 공식 캐릭터 그림",
         "caption": "시즌 14 · 마이티가드 X 공식 캐릭터 그림",
@@ -3132,13 +2848,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/vcWNmzkbVo1Q9Mo--NOSRO1IGBMEVET3W-gs8yfnaZ5roiBqrWqzbGS_bLsanxdWhT9qwd6LTVjRUssUQ1Mt1bXkHRRpMfkzt5xsyAuREXDKfm0dVXFCCR3JJEIbLOkVe7qmekkdUVrJoYARscdKLA.webp",
-        "alt": "레디 소방지휘차 모습",
-        "caption": "레디 소방지휘차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/vcWNmzkbVo1Q9Mo--NOSRO1IGBMEVET3W-gs8yfnaZ5roiBqrWqzbGS_bLsanxdWhT9qwd6LTVjRUssUQ1Mt1bXkHRRpMfkzt5xsyAuREXDKfm0dVXFCCR3JJEIbLOkVe7qmekkdUVrJoYARscdKLA.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/HkMi0g0iL4Cg51uj_3IO4KS-pNsYXt4NUbjxP_AR8jL-bhtEZP2J8Z22io9JnvLjZ_4QuVhhj_BDzxj2tP8L_rYqVeDUpVQzLCsNZWtSqRmftoN6DyCSLP3pnEjSKPQrT8cTh0N2U8jUpHWCJww6VA.webp",
         "alt": "시즌 14 · 레디 X 소방지휘차 모습",
         "caption": "시즌 14 · 레디 X 소방지휘차 모습",
@@ -3156,13 +2865,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/FCs75eZDax6BWtb9XoYKgARD6h9EvdVHURFLUsbSbYk3VW5ma6Eb-QYIpOvpQlqxYRYgzVnrzlKlDzojGnhRkQWQiufT3H5vGXjWv3Sx3gEjcRRjJpIKzt0mC6UcQN8ZO3ctMsD7oT9Rs0lRY6JKSQ.webp",
-        "alt": "슈퍼패트론 캐릭터 그림",
-        "caption": "슈퍼패트론 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/FCs75eZDax6BWtb9XoYKgARD6h9EvdVHURFLUsbSbYk3VW5ma6Eb-QYIpOvpQlqxYRYgzVnrzlKlDzojGnhRkQWQiufT3H5vGXjWv3Sx3gEjcRRjJpIKzt0mC6UcQN8ZO3ctMsD7oT9Rs0lRY6JKSQ.webp"
-      },
       {
         "url": "https://i.ytimg.com/vi/EFdOnbYmxCw/hq3.jpg",
         "alt": "합체를 마친 슈퍼패트론",
@@ -3189,13 +2891,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/cGV3gKv2c1TF_4JKCDOIkqIr-4JRcE526WoIY2YwOTd32u_fNUOaxA96Glyo7fGX5X5_UPm4Ba62BpTHxqQkZq8wBr_32XTXzvpapHmXNI1810XKL3ns7tGcRpp0K94B3KeLpygyGf5bLmhhr05_Ig.webp",
-        "alt": "바둑이 캐릭터 그림",
-        "caption": "바둑이 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/cGV3gKv2c1TF_4JKCDOIkqIr-4JRcE526WoIY2YwOTd32u_fNUOaxA96Glyo7fGX5X5_UPm4Ba62BpTHxqQkZq8wBr_32XTXzvpapHmXNI1810XKL3ns7tGcRpp0K94B3KeLpygyGf5bLmhhr05_Ig.webp"
-      },
-      {
         "url": "https://i.ytimg.com/vi/MHX8wCX3zHE/hq2.jpg",
         "alt": "풀밭에서 차탄에게 다가온 바둑이",
         "caption": "풀밭에서 차탄에게 다가온 바둑이",
@@ -3213,13 +2908,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/qbMTTZln2za-_rbnTMz75GlRFqYvjXNBlBUlbNOhdvc6Si75o7TVU0WCnH3x27YF6Rzue5psGNfhOtlyikZb5cnKLICIlG8tQrAGuBhXEUZEnPGso1yq0eA77HGNN-yXOB1LLkQBKOdmydVBxEFTGg.webp",
-        "alt": "차산 캐릭터 그림",
-        "caption": "차산 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/qbMTTZln2za-_rbnTMz75GlRFqYvjXNBlBUlbNOhdvc6Si75o7TVU0WCnH3x27YF6Rzue5psGNfhOtlyikZb5cnKLICIlG8tQrAGuBhXEUZEnPGso1yq0eA77HGNN-yXOB1LLkQBKOdmydVBxEFTGg.webp"
-      },
       {
         "url": "https://i.ytimg.com/vi/IxLT4irYAEA/hqdefault.jpg",
         "alt": "가족 여행에서 한 차에 탄 차산·전다해·차탄",
@@ -3246,13 +2934,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/m47UI_Iqr3BFYNjFYktey_ocFWR8sF_N3NK6qXzG0063XV_9kT_zCL0SlYwlkRB7u1Eymsb-b9dm081e1s60VoBkoj1LwQ7aTTwGvQDMHwRvYfqZkW5FfLloJ_3vJRb6W9WGqCbxiFSmGxI9jZWMjw.webp",
-        "alt": "전다해 캐릭터 그림",
-        "caption": "전다해 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/m47UI_Iqr3BFYNjFYktey_ocFWR8sF_N3NK6qXzG0063XV_9kT_zCL0SlYwlkRB7u1Eymsb-b9dm081e1s60VoBkoj1LwQ7aTTwGvQDMHwRvYfqZkW5FfLloJ_3vJRb6W9WGqCbxiFSmGxI9jZWMjw.webp"
-      },
-      {
         "url": "https://i.ytimg.com/vi/IxLT4irYAEA/hqdefault.jpg",
         "alt": "가족 여행에서 한 차에 탄 차산·전다해·차탄",
         "caption": "가족 여행에서 한 차에 탄 차산·전다해·차탄",
@@ -3278,13 +2959,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/cJNolUTbcvyngk0qgOIEewwJ15Lv40rPoRCy2Jddl8mFi9TxuLRC65wjCLNOtinPD6UaznFeZJvqHoNqW1BI8VPZHKFFxiiiUWCj831LAscUnCOaKsQ9bebYWIfi48vhMuaqHLreoyJUcjfENXtl3Q.webp",
-        "alt": "K-캅스 캐릭터 그림",
-        "caption": "K-캅스 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/cJNolUTbcvyngk0qgOIEewwJ15Lv40rPoRCy2Jddl8mFi9TxuLRC65wjCLNOtinPD6UaznFeZJvqHoNqW1BI8VPZHKFFxiiiUWCj831LAscUnCOaKsQ9bebYWIfi48vhMuaqHLreoyJUcjfENXtl3Q.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/bWwze8BuCv0J3LvjtJXZ-UhElAXXaPiZc-iimoliC6gzPPbKRwAze7TDnUojLbUDosiZz76pOMpUNmVbHsaoSTwRolrSBpyhBi1yTQX4XTyW-FNKr6Lz2nhSWoh1gLuZUNtviU4wiH2N20Ttxq2MJQ.webp",
         "alt": "경찰특공대 K-캅스의 합체 모습",
         "caption": "경찰특공대 K-캅스의 합체 모습",
@@ -3303,18 +2977,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/g0FMc7_S5E6CxHZY_qw0tQJtOhI3-RRlWk4UfL3jh2boLCiOT5nSL8bbvhv0dl7nVtDYkw4-gLXu--klAB7xqd1n-gl01BjCWFvC0JPyhXnqHwDr4d-8xMwFK9lbKoy23i6bC1T4YkzlFSkP8hxWjw.webp",
-        "alt": "썬더 경찰 헬리콥터 모습",
-        "caption": "썬더 경찰 헬리콥터 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/g0FMc7_S5E6CxHZY_qw0tQJtOhI3-RRlWk4UfL3jh2boLCiOT5nSL8bbvhv0dl7nVtDYkw4-gLXu--klAB7xqd1n-gl01BjCWFvC0JPyhXnqHwDr4d-8xMwFK9lbKoy23i6bC1T4YkzlFSkP8hxWjw.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/uMe7JNsfqZ8Sm6UwyPiN_e18Cl7y5G6_Kvtgt_HL1idIItB8ZQTUyarALFexzZUhR6J84N9sm3ihZ3d0Dsg6Wrq8tJBm0T7956nRfq60-wvC7sTqS1zv_pMfsO7V_tQyuIYlBIXMBKfELJd6T5Y-3w.webp",
-        "alt": "썬더의 올스타 헬리콥터 모습 · 완구",
-        "caption": "썬더의 올스타 헬리콥터 모습 · 완구",
-        "credit": "나무위키 · 캐릭터 문서",
-        "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20K-%EC%BA%85%EC%8A%A4"
+        "url": "https://i.ebayimg.com/images/g/QaIAAOSwmuJnWi1e/s-l1200.jpg",
+        "alt": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
+        "caption": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
+        "credit": "판매처 제공 · 초이락 완구",
+        "sourceUrl": "https://www.ebay.com/itm/116417806673"
       }
     ]
   },
@@ -3328,18 +2995,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/X5jOLQOsB79jLKZ8mkSzf80CF7LuO9i9mgm9WrVwqewGzPXDrK_OlSRQILppP3jV7_ZzRibL3N-OQN_ucjz_M38h-BoI1BRtKhDvtKnXsZoYFa_L2O-tSkirytDTZrk_50AFZWzIp34yI74DDbi2PQ.webp",
-        "alt": "스피드 경찰 지휘차 모습",
-        "caption": "스피드 경찰 지휘차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/X5jOLQOsB79jLKZ8mkSzf80CF7LuO9i9mgm9WrVwqewGzPXDrK_OlSRQILppP3jV7_ZzRibL3N-OQN_ucjz_M38h-BoI1BRtKhDvtKnXsZoYFa_L2O-tSkirytDTZrk_50AFZWzIp34yI74DDbi2PQ.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/A0o3LEITKdwgCHez9UNE9ngnREX5PoBfbjzyelOhYtXAjStlaKhGWwsna-MFPYRmm1tQjcKRGQyAeQt2ue6xsbJMc-vmUboDZXZWmfd3GYL9qwwk5BqOLx2QrjcbExPA7k2_mQPZgzRR92A1_E8hVw.webp",
-        "alt": "스피드의 올스타 지휘차 모습 · 완구",
-        "caption": "스피드의 올스타 지휘차 모습 · 완구",
-        "credit": "나무위키 · 캐릭터 문서",
-        "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20K-%EC%BA%85%EC%8A%A4"
+        "url": "https://i.ebayimg.com/images/g/QaIAAOSwmuJnWi1e/s-l1200.jpg",
+        "alt": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
+        "caption": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
+        "credit": "판매처 제공 · 초이락 완구",
+        "sourceUrl": "https://www.ebay.com/itm/116417806673"
       }
     ]
   },
@@ -3353,18 +3013,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/h_sw_dAj3LJPBbhUOPF6r9A9lNuub7Vz22HoSSXFVTVGq_Mw_wcNUECV0JXgoVZvpb-8iwGx6LXMqFQpH4MHjbYR6PhfhcYEDokLuyzA545mXtnnassu5b3M-q2bGD1gSZf_tMD0IkLTFBj5zjojSw.webp",
-        "alt": "터보 경찰 장갑차 모습",
-        "caption": "터보 경찰 장갑차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/h_sw_dAj3LJPBbhUOPF6r9A9lNuub7Vz22HoSSXFVTVGq_Mw_wcNUECV0JXgoVZvpb-8iwGx6LXMqFQpH4MHjbYR6PhfhcYEDokLuyzA545mXtnnassu5b3M-q2bGD1gSZf_tMD0IkLTFBj5zjojSw.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/J4bpmAcdri_hsqevPEd17913LhYzbUckLioLJhFc3hI2jgZ4Po-qk0HZVWGRRDHgY4Jew2HqH9YbUwsYPKF9oLjP_SrBdlysuoHpLJo8dGOOflskbzo2U0zkkrsfoI7BpBTOSABM_K_OKUhr2Lv8Gg.webp",
-        "alt": "터보의 올스타 장갑차 모습 · 완구",
-        "caption": "터보의 올스타 장갑차 모습 · 완구",
-        "credit": "나무위키 · 캐릭터 문서",
-        "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20K-%EC%BA%85%EC%8A%A4"
+        "url": "https://i.ebayimg.com/images/g/QaIAAOSwmuJnWi1e/s-l1200.jpg",
+        "alt": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
+        "caption": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
+        "credit": "판매처 제공 · 초이락 완구",
+        "sourceUrl": "https://www.ebay.com/itm/116417806673"
       }
     ]
   },
@@ -3378,18 +3031,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/QA2EkuIOFJsSZrdFLafU0gs_SKyK-QDMLeAaAhXBNqP9O0YVq2tzYZ1wV8mLMLItAhfRqtfZOmvftRbTDkUnAxS7UFFSIcboExnh1xW_0KoEt1nsY-aXnyHZBqUpVDUbuYt3ysguuiiCviRooqHRbg.webp",
-        "alt": "캅스 경찰 버스 모습",
-        "caption": "캅스 경찰 버스 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/QA2EkuIOFJsSZrdFLafU0gs_SKyK-QDMLeAaAhXBNqP9O0YVq2tzYZ1wV8mLMLItAhfRqtfZOmvftRbTDkUnAxS7UFFSIcboExnh1xW_0KoEt1nsY-aXnyHZBqUpVDUbuYt3ysguuiiCviRooqHRbg.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/pm5VmapvPJBk4S7Mp3VFO15rO_KnQ65BdP6Um9vXDOEHwwHwY7DDj2KfXxd5LB0Mvf07hbcjBIuBJJyYK1IKSOokPDMxAuCYqTIVMQKFPsG9BQplOFbt9mmSIZ1jS-ViZcaoMq46goIK9J9NfoAIlg.webp",
-        "alt": "캅스의 올스타 경찰 버스 모습 · 완구",
-        "caption": "캅스의 올스타 경찰 버스 모습 · 완구",
-        "credit": "나무위키 · 캐릭터 문서",
-        "sourceUrl": "https://namu.wiki/w/%EC%B9%B4%EB%B4%87%20K-%EC%BA%85%EC%8A%A4"
+        "url": "https://i.ebayimg.com/images/g/QaIAAOSwmuJnWi1e/s-l1200.jpg",
+        "alt": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
+        "caption": "K-캅스 올스타 완구의 썬더·터보·스피드·캅스",
+        "credit": "판매처 제공 · 초이락 완구",
+        "sourceUrl": "https://www.ebay.com/itm/116417806673"
       }
     ]
   },
@@ -3403,18 +3049,18 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/WkPZdXwN-D4LUE__vfLf-7a9kxrseoW2H7E0aMQqtO8YNkb7-sS6-BsGC2dF6Puv7qLGQy8jF4dAGF3DPZ1wufB2yl86gXPX86FfyrFIrSGOGzrTGKX9EywB-p-o9HnJCJx7StjsvDwQE9Yd5LI8qA.webp",
-        "alt": "패트론 캐릭터 그림",
-        "caption": "패트론 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/WkPZdXwN-D4LUE__vfLf-7a9kxrseoW2H7E0aMQqtO8YNkb7-sS6-BsGC2dF6Puv7qLGQy8jF4dAGF3DPZ1wufB2yl86gXPX86FfyrFIrSGOGzrTGKX9EywB-p-o9HnJCJx7StjsvDwQE9Yd5LI8qA.webp"
+        "url": "https://i.ytimg.com/vi/bIhrH4lRVHE/hqdefault.jpg",
+        "alt": "노란 스쿨버스 패트론과 순찰차 스키드 완구",
+        "caption": "노란 스쿨버스 패트론과 순찰차 스키드 완구",
+        "credit": "토이 유니버스",
+        "sourceUrl": "https://www.youtube.com/watch?v=bIhrH4lRVHE"
       },
       {
-        "url": "https://i.namu.wiki/i/6w1HYjc3yfMBUCk4AFfLYMPX6SQVKjLmCJHYEqDNHtz6Z0e8VwmAwg23TIwtuGTIR5A5FTGpkrmcxrqU4mD3WWfGgwJ9GjoGRXVW9vbLhb_4ywvR7bcvwXgYUNLzh7BJjnrLW0wDkDmNvSBr4Qzr0Q.webp",
-        "alt": "패트론 스쿨버스 모습",
-        "caption": "패트론 스쿨버스 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/6w1HYjc3yfMBUCk4AFfLYMPX6SQVKjLmCJHYEqDNHtz6Z0e8VwmAwg23TIwtuGTIR5A5FTGpkrmcxrqU4mD3WWfGgwJ9GjoGRXVW9vbLhb_4ywvR7bcvwXgYUNLzh7BJjnrLW0wDkDmNvSBr4Qzr0Q.webp"
+        "url": "https://i.ytimg.com/vi/bIhrH4lRVHE/hq3.jpg",
+        "alt": "노란 스쿨버스 패트론 완구의 옆모습",
+        "caption": "노란 스쿨버스 패트론 완구의 옆모습",
+        "credit": "토이 유니버스",
+        "sourceUrl": "https://www.youtube.com/watch?v=bIhrH4lRVHE"
       }
     ]
   },
@@ -3428,18 +3074,18 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/8sKC3yyDq7n1Tu7PItDOZ8yS4Ms_95t2gw6Zw4l0zczYeaY00IQ-2ZL-OzA3AKnZM6mYWn6-1yVgnelJ1rgRTXJ26JKVD6n-riK8OJwMGtbtSYT-NzUuBC0CPiY6S_Ml4D1KtiRNUtq-gR0XOrjxZg.webp",
-        "alt": "스키드 캐릭터 그림",
-        "caption": "스키드 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/8sKC3yyDq7n1Tu7PItDOZ8yS4Ms_95t2gw6Zw4l0zczYeaY00IQ-2ZL-OzA3AKnZM6mYWn6-1yVgnelJ1rgRTXJ26JKVD6n-riK8OJwMGtbtSYT-NzUuBC0CPiY6S_Ml4D1KtiRNUtq-gR0XOrjxZg.webp"
+        "url": "https://i.ytimg.com/vi/bIhrH4lRVHE/hqdefault.jpg",
+        "alt": "노란 스쿨버스 패트론과 순찰차 스키드 완구",
+        "caption": "노란 스쿨버스 패트론과 순찰차 스키드 완구",
+        "credit": "토이 유니버스",
+        "sourceUrl": "https://www.youtube.com/watch?v=bIhrH4lRVHE"
       },
       {
-        "url": "https://i.namu.wiki/i/EiV3lf1U1DuI8U6MN5Vxw8PQCkatk95ApSxG9akaOjjwGj0n_uN1BDe1IOcx2q1A9smLeaaZnjF0vf26udLeZyj4VAMO_fvC2oFX1qtzynyACFVQvhnv9Ncsl_tk-tBf5cNsbGoNEb2n9K6GtBIhpQ.webp",
-        "alt": "스키드 경찰차 모습",
-        "caption": "스키드 경찰차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/EiV3lf1U1DuI8U6MN5Vxw8PQCkatk95ApSxG9akaOjjwGj0n_uN1BDe1IOcx2q1A9smLeaaZnjF0vf26udLeZyj4VAMO_fvC2oFX1qtzynyACFVQvhnv9Ncsl_tk-tBf5cNsbGoNEb2n9K6GtBIhpQ.webp"
+        "url": "https://i.ytimg.com/vi/bIhrH4lRVHE/hq1.jpg",
+        "alt": "순찰차 스키드를 변신시키는 완구 영상",
+        "caption": "순찰차 스키드를 변신시키는 완구 영상",
+        "credit": "토이 유니버스",
+        "sourceUrl": "https://www.youtube.com/watch?v=bIhrH4lRVHE"
       }
     ]
   },
@@ -3452,13 +3098,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/T2RK-_Kd45xtLZou6gA3E6BfpFQ0zVF8UyD_qE9FaLsaQHeZGdV_at5MzgtvtxbYDxvX1BuGZJGA0pDkrM6uD9cHVnhDI34mPoN20dnpGvkO92KEfC9_nae-fcEwSLiR768GYFIqixqjGYdCc_LKiQ.webp",
-        "alt": "패트론S 캐릭터 그림",
-        "caption": "패트론S 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/T2RK-_Kd45xtLZou6gA3E6BfpFQ0zVF8UyD_qE9FaLsaQHeZGdV_at5MzgtvtxbYDxvX1BuGZJGA0pDkrM6uD9cHVnhDI34mPoN20dnpGvkO92KEfC9_nae-fcEwSLiR768GYFIqixqjGYdCc_LKiQ.webp"
-      },
       {
         "url": "https://i.ytimg.com/vi/7TBNQ5hw1IY/hq2.jpg",
         "alt": "패트론S가 합체한 모습",
@@ -3478,13 +3117,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/f-N4wvrVBUB9wvOOimYpbIi5Rum2my_JcrHZb9vUYcxvcrGHhpYMNfE00y7ON3Fdb5J7Cmk_XwOU9TP3Y2jNksU--yXs4ifRbujlvYzjmOtKRzsyDxBSPGN2PfcHt5EFLeJ3iimxlurzp70ZcwmYzQ.webp",
-        "alt": "다이어 캐릭터 그림",
-        "caption": "다이어 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/f-N4wvrVBUB9wvOOimYpbIi5Rum2my_JcrHZb9vUYcxvcrGHhpYMNfE00y7ON3Fdb5J7Cmk_XwOU9TP3Y2jNksU--yXs4ifRbujlvYzjmOtKRzsyDxBSPGN2PfcHt5EFLeJ3iimxlurzp70ZcwmYzQ.webp"
-      },
-      {
         "url": "https://i.ytimg.com/vi/zKtw545-7hE/hq1.jpg",
         "alt": "다른 색으로 꾸민 다이어와 리프 · 색깔놀이 장면",
         "caption": "다른 색으로 꾸민 다이어와 리프 · 색깔놀이 장면",
@@ -3502,13 +3134,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/9m0_QMChopjwz7XdCnybLoUXyErO1OdGNCkRGT_Z9tEOns2Cx2DQSWkecX_aaHacQWhoBVwokv3sceQq_EAgonBz-6MfuxHBvQHZ9XvLCmxqy0rsI_xPf0JjryJgp6ehyuzjBOcRU-ZI0ExE6O6tiQ.webp",
-        "alt": "리프 캐릭터 그림",
-        "caption": "리프 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/9m0_QMChopjwz7XdCnybLoUXyErO1OdGNCkRGT_Z9tEOns2Cx2DQSWkecX_aaHacQWhoBVwokv3sceQq_EAgonBz-6MfuxHBvQHZ9XvLCmxqy0rsI_xPf0JjryJgp6ehyuzjBOcRU-ZI0ExE6O6tiQ.webp"
-      },
       {
         "url": "https://i.ytimg.com/vi/zKtw545-7hE/hqdefault.jpg",
         "alt": "색을 바꿔 본 리프와 다이어EX 영상 표지",
@@ -3535,13 +3160,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/NnP2GXnfUbXxHzoJswYjBwWSZUtVphuSYnkoGC1MnLfpFtiybehGD1iYHrGcvcjGdmFHUuBFR6YlS9J0nQdeWV9ozR8B-1FvcKdMbkRrjgGyopdPk3tKY3RFX7A1tNNCPJy91PeH-2aSdU6wZqz6PQ.webp",
-        "alt": "다이어EX 캐릭터 그림",
-        "caption": "다이어EX 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/NnP2GXnfUbXxHzoJswYjBwWSZUtVphuSYnkoGC1MnLfpFtiybehGD1iYHrGcvcjGdmFHUuBFR6YlS9J0nQdeWV9ozR8B-1FvcKdMbkRrjgGyopdPk3tKY3RFX7A1tNNCPJy91PeH-2aSdU6wZqz6PQ.webp"
-      },
-      {
         "url": "https://i.ytimg.com/vi/jDwdug1Fg5I/hq3.jpg",
         "alt": "드론 샌드위치 편에 나온 다이어EX",
         "caption": "드론 샌드위치 편에 나온 다이어EX",
@@ -3566,13 +3184,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/MV18jdJpF_lUyjz-QKxxRAEO_keJozAycbmuprEXFUuFjpDn0r0uqGm-Q5_OQGykLKOPeCYPXDMbJGvepWexgoJe4bb829ATVxyvVqn6WEsjzSc3jQU4GdwLB4BqUNrcDEyKqaLjEMyiuJtD1Wxx9w.webp",
-        "alt": "프라우드제트 캐릭터 그림",
-        "caption": "프라우드제트 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/MV18jdJpF_lUyjz-QKxxRAEO_keJozAycbmuprEXFUuFjpDn0r0uqGm-Q5_OQGykLKOPeCYPXDMbJGvepWexgoJe4bb829ATVxyvVqn6WEsjzSc3jQU4GdwLB4BqUNrcDEyKqaLjEMyiuJtD1Wxx9w.webp"
-      },
       {
         "url": "https://i.ytimg.com/vi/1NF9Jq8gJ5s/hqdefault.jpg",
         "alt": "프라우드제트와 스타블래스터의 활약상 영상 표지",
@@ -3599,13 +3210,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/QJOpHEQHyEQai-wVRxKT_IWEz7kNXZSZJO7IO7H12WLWd8bs1Z6Zg3oz5PlTDGMYYiNAISOUb0TLsEg-FE2_pz4zUce9e8oxmF2LZCCCR7ZBNbBpYnEMUFfoK4meDrvMCyyxenjjlKWRo3RV-67eWg.webp",
-        "alt": "스타블래스터 캐릭터 그림",
-        "caption": "스타블래스터 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/QJOpHEQHyEQai-wVRxKT_IWEz7kNXZSZJO7IO7H12WLWd8bs1Z6Zg3oz5PlTDGMYYiNAISOUb0TLsEg-FE2_pz4zUce9e8oxmF2LZCCCR7ZBNbBpYnEMUFfoK4meDrvMCyyxenjjlKWRo3RV-67eWg.webp"
-      },
-      {
         "url": "https://i.ytimg.com/vi/1NF9Jq8gJ5s/hqdefault.jpg",
         "alt": "프라우드제트와 스타블래스터의 활약상 영상 표지",
         "caption": "프라우드제트와 스타블래스터의 활약상 영상 표지",
@@ -3631,11 +3235,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/kb4bKySOw_69eFaE5KsTyAO7Q-0advVtP5sEe2vkn9L3ZYnnFfFMmB1jWTSpSs03J0DZKylMcJdSq41uiZNLioqCFW7AbXo-_CejyVBSdEa98-qB3cujcmAJISSBHuKTCyHXlP_MSeE4m0phI9w3kw.webp",
-        "alt": "빌디언 캐릭터 그림",
-        "caption": "빌디언 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/kb4bKySOw_69eFaE5KsTyAO7Q-0advVtP5sEe2vkn9L3ZYnnFfFMmB1jWTSpSs03J0DZKylMcJdSq41uiZNLioqCFW7AbXo-_CejyVBSdEa98-qB3cujcmAJISSBHuKTCyHXlP_MSeE4m0phI9w3kw.webp"
+        "url": "https://i.ytimg.com/vi/mCNr9YR5v9M/hqdefault.jpg",
+        "alt": "빌디언이 등장하는 완구 영상 표지",
+        "caption": "빌디언이 등장하는 완구 영상 표지",
+        "credit": "키즈스타TV",
+        "sourceUrl": "https://www.youtube.com/watch?v=mCNr9YR5v9M"
       }
     ]
   },
@@ -3648,13 +3252,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/NbycxoL0pfF_DWFJfLL2sV7oU8r0l_-P9p7iIS5uL2WMs2NiJWc5N6VvCTUtrw6mvse49FpthuyRBXgGSnWAjUd3Wiy15XkIx_v86P19CVwJcZhVtHQvrQ5dExYFIsEHVZyioVDSCyCqOjYbDjQV6A.webp",
-        "alt": "하이퍼빌디언 캐릭터 그림",
-        "caption": "하이퍼빌디언 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/NbycxoL0pfF_DWFJfLL2sV7oU8r0l_-P9p7iIS5uL2WMs2NiJWc5N6VvCTUtrw6mvse49FpthuyRBXgGSnWAjUd3Wiy15XkIx_v86P19CVwJcZhVtHQvrQ5dExYFIsEHVZyioVDSCyCqOjYbDjQV6A.webp"
-      },
       {
         "url": "https://i.ytimg.com/vi/mkIvlZTWIzU/hqdefault.jpg",
         "alt": "카봇도감에 소개된 하이퍼빌디언과 차탄",
@@ -3674,11 +3271,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/TQH_usYHVvz8_xuvM4sAJbjWA1ulZFt-4pXaI5k99DJkLzW62DVV2C4fTAV1Zy7H67YqKxd1MlLUHU4sSIFghp1O20JYC8LlnLttZqnOIZiNEVmIOLFnXaelPIZmKOkIqKRsdBM-zWI5OG7XGEBcTQ.webp",
-        "alt": "아머다이저 캐릭터 그림",
-        "caption": "아머다이저 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/TQH_usYHVvz8_xuvM4sAJbjWA1ulZFt-4pXaI5k99DJkLzW62DVV2C4fTAV1Zy7H67YqKxd1MlLUHU4sSIFghp1O20JYC8LlnLttZqnOIZiNEVmIOLFnXaelPIZmKOkIqKRsdBM-zWI5OG7XGEBcTQ.webp"
+        "url": "https://i.ytimg.com/vi/1iV1MyrG7kU/hqdefault.jpg",
+        "alt": "아머다이저의 합체 완구",
+        "caption": "아머다이저의 합체 완구",
+        "credit": "베리의 헬로토이",
+        "sourceUrl": "https://www.youtube.com/watch?v=1iV1MyrG7kU"
       }
     ]
   },
@@ -3691,13 +3288,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/GiImzGioulx9jsc8vS1K33gGmyFV1e7UHa3vH49ft_7dHEZM3ez2mmFe2PGfkGv7-j2TjWpJnWru734KAkzYxs8ZOFVU4XTVBp-iW7vpsFtvCdibzaThO0US7ChZ-ohwn19o1-NpJGWuifMJhosIDQ.webp",
-        "alt": "메가볼드 캐릭터 그림",
-        "caption": "메가볼드 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/GiImzGioulx9jsc8vS1K33gGmyFV1e7UHa3vH49ft_7dHEZM3ez2mmFe2PGfkGv7-j2TjWpJnWru734KAkzYxs8ZOFVU4XTVBp-iW7vpsFtvCdibzaThO0US7ChZ-ohwn19o1-NpJGWuifMJhosIDQ.webp"
-      },
       {
         "url": "https://i.ytimg.com/vi/VtaICMZBosk/hqdefault.jpg",
         "alt": "메가볼드와 차탄이 함께 나온 카봇도감 영상 표지",
@@ -3716,13 +3306,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/V0cqorkl7elfxMpejDGU0XNjomZQ8g4Yw0SxfCBZMdbkOosh7k2UKJTDUe96idA3oZOPzgeJtbFoWIihe40AM_m6UOfgpTYNbD2ZuE2_Q66qcK3vUa5MslHnWxW8iE9bKgXvwEnXNFwC8IadvP78dA.webp",
-        "alt": "하이퍼캅스 합체 모습",
-        "caption": "하이퍼캅스 합체 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/V0cqorkl7elfxMpejDGU0XNjomZQ8g4Yw0SxfCBZMdbkOosh7k2UKJTDUe96idA3oZOPzgeJtbFoWIihe40AM_m6UOfgpTYNbD2ZuE2_Q66qcK3vUa5MslHnWxW8iE9bKgXvwEnXNFwC8IadvP78dA.webp"
-      },
       {
         "url": "https://i.ytimg.com/vi/uOqrGM_ZIsI/hqdefault.jpg",
         "alt": "하이퍼캅스가 나온 시즌 12 본편 표지",
@@ -3749,25 +3332,25 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/QoNkhedk0W5SVYGKB6AEZKIsbIJ-iN0pb4etP-XG2Pqb0H35SmMn7dN93C4G_IFJPtB9aGbPaHyuiAHp7HXSDPrs8N4oR7igVGAb4nvi-QP_SL35mIICF3eRJMzrJt7EBbzb0y1HDadExFIb7WTiGA.webp",
-        "alt": "드로캅 캐릭터 그림",
-        "caption": "드로캅 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/QoNkhedk0W5SVYGKB6AEZKIsbIJ-iN0pb4etP-XG2Pqb0H35SmMn7dN93C4G_IFJPtB9aGbPaHyuiAHp7HXSDPrs8N4oR7igVGAb4nvi-QP_SL35mIICF3eRJMzrJt7EBbzb0y1HDadExFIb7WTiGA.webp"
+        "url": "https://hellocarbot.choirock.com/uploads/1656060467_3237.jpg",
+        "alt": "초이락의 드로캅 · 구조 장비를 펼친 로봇 모습",
+        "caption": "초이락의 드로캅 · 구조 장비를 펼친 로봇 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
       },
       {
-        "url": "https://i.namu.wiki/i/U5fZ52kpHDnSh_Ev4Szk_tWX-AtVQq-pHu8HROmBTjY9Lj_kdSMww2TuS6EP_jODgxiiHaFtlvhh2d1j4uJp6Es86X-mjqCXiv5VNRiHTe55l9KVsfH0U_p26QrT7lrlpiYYz6eJPt4eZCk9ruvgxw.webp",
-        "alt": "드로캅 자동차 모습",
-        "caption": "드로캅 자동차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/U5fZ52kpHDnSh_Ev4Szk_tWX-AtVQq-pHu8HROmBTjY9Lj_kdSMww2TuS6EP_jODgxiiHaFtlvhh2d1j4uJp6Es86X-mjqCXiv5VNRiHTe55l9KVsfH0U_p26QrT7lrlpiYYz6eJPt4eZCk9ruvgxw.webp"
+        "url": "https://hellocarbot.choirock.com/uploads/1656060467_26238.jpg",
+        "alt": "초이락의 드로캅 · 드론 모습",
+        "caption": "초이락의 드로캅 · 드론 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
       },
       {
-        "url": "https://i.namu.wiki/i/C_D61xKW7_86f9uYR0f_-fHSUb7K8Jj5MxRxrsMB9Bop9QuGDZR0-m4Ee5DedIxo3JA_0cCu-G9K3tCaFXK7C1OwnjzAxEff9e3IJWTmYaUknX_jFMUqCkhy-JJQOE_iTJ5fE1-jL_GoboDSrU-Inw.webp",
-        "alt": "드로캅 드론 모습",
-        "caption": "드로캅 드론 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/C_D61xKW7_86f9uYR0f_-fHSUb7K8Jj5MxRxrsMB9Bop9QuGDZR0-m4Ee5DedIxo3JA_0cCu-G9K3tCaFXK7C1OwnjzAxEff9e3IJWTmYaUknX_jFMUqCkhy-JJQOE_iTJ5fE1-jL_GoboDSrU-Inw.webp"
+        "url": "https://hellocarbot.choirock.com/uploads/1656060467_25707.jpg",
+        "alt": "초이락의 드로캅 · 로봇 모습",
+        "caption": "초이락의 드로캅 · 로봇 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
       }
     ]
   },
@@ -3781,18 +3364,25 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/M7BeT3cojs1cZ1eJwqxRa_Hk6Tc12_zvNZYV-BW_HtUihxS0DRsgSlRwKkTAD3eOa8wXk1FYjIXz8lq9hfNYxfoAQt7AmrA7BsvsdCSTI1bG53PGNrO8sErokJwUN5-OTzrK890RFFOgGDXEnPN_qA.webp",
-        "alt": "이그리붐 캐릭터 그림",
-        "caption": "이그리붐 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/M7BeT3cojs1cZ1eJwqxRa_Hk6Tc12_zvNZYV-BW_HtUihxS0DRsgSlRwKkTAD3eOa8wXk1FYjIXz8lq9hfNYxfoAQt7AmrA7BsvsdCSTI1bG53PGNrO8sErokJwUN5-OTzrK890RFFOgGDXEnPN_qA.webp"
+        "url": "https://hellocarbot.choirock.com/uploads/1656060224_42344.jpg",
+        "alt": "초이락의 이그리붐 · 로봇 모습",
+        "caption": "초이락의 이그리붐 · 로봇 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
       },
       {
-        "url": "https://i.namu.wiki/i/shGf53YiUadRT2mTPqhv4FOW8lyExICxk9Rj2hEQkL9dOqvT18lZJNGpeCGxiFnsQGrJjPF_6wbtYkeQz0CTe8Pz7-b7VvIhrtu-LbR1uGRnpgov7-GvJAIfhuoLtFtjhuoRZDYHn0Y3ZbL4XLlVWg.webp",
-        "alt": "이그리붐 경찰차 모습",
-        "caption": "이그리붐 경찰차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/shGf53YiUadRT2mTPqhv4FOW8lyExICxk9Rj2hEQkL9dOqvT18lZJNGpeCGxiFnsQGrJjPF_6wbtYkeQz0CTe8Pz7-b7VvIhrtu-LbR1uGRnpgov7-GvJAIfhuoLtFtjhuoRZDYHn0Y3ZbL4XLlVWg.webp"
+        "url": "https://hellocarbot.choirock.com/uploads/1656060224_75232.jpg",
+        "alt": "초이락의 이그리붐 · 경찰차 모습",
+        "caption": "초이락의 이그리붐 · 경찰차 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
+      },
+      {
+        "url": "https://hellocarbot.choirock.com/uploads/1656060224_95433.jpg",
+        "alt": "초이락의 이그리붐 · 다른 각도에서 본 로봇 모습",
+        "caption": "초이락의 이그리붐 · 다른 각도에서 본 로봇 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
       }
     ]
   },
@@ -3806,18 +3396,25 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/P9jr37gm3m9duypwOrZnEqZCFeCQWO8zxtLrSl1rdvY0un0MiseE320wXCotlyPoSHmUu1XjCr5vnZ-gIVQYs6LTlyEVctHn2_LhQAVWhC7jAfUt1WvgVKwvHrJCtXDLooaUQBRlssy9lkYW6koU5g.webp",
-        "alt": "푸르디붐 캐릭터 그림",
-        "caption": "푸르디붐 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/P9jr37gm3m9duypwOrZnEqZCFeCQWO8zxtLrSl1rdvY0un0MiseE320wXCotlyPoSHmUu1XjCr5vnZ-gIVQYs6LTlyEVctHn2_LhQAVWhC7jAfUt1WvgVKwvHrJCtXDLooaUQBRlssy9lkYW6koU5g.webp"
+        "url": "https://hellocarbot.choirock.com/uploads/1663048986_95677.jpg",
+        "alt": "초이락의 푸르디붐 · 로봇 모습",
+        "caption": "초이락의 푸르디붐 · 로봇 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
       },
       {
-        "url": "https://i.namu.wiki/i/gFTvcHecHqds9eW55kUfV2H-JBGckWH242Z6n4HTfUrkmwW52Dg7bCIJNmnMbO1DPeU6phb7-s_x3CCBnjAUf4GtheZJgkXLuOt9fI-9aucbkERL7LntHOkATFqY7MoMCLC1K8uGO-dL4oydyhmhZA.webp",
-        "alt": "푸르디붐 경찰 SUV 모습",
-        "caption": "푸르디붐 경찰 SUV 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/gFTvcHecHqds9eW55kUfV2H-JBGckWH242Z6n4HTfUrkmwW52Dg7bCIJNmnMbO1DPeU6phb7-s_x3CCBnjAUf4GtheZJgkXLuOt9fI-9aucbkERL7LntHOkATFqY7MoMCLC1K8uGO-dL4oydyhmhZA.webp"
+        "url": "https://hellocarbot.choirock.com/uploads/1663049022_86863.jpg",
+        "alt": "초이락의 푸르디붐 · 다른 각도에서 본 로봇 모습",
+        "caption": "초이락의 푸르디붐 · 다른 각도에서 본 로봇 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
+      },
+      {
+        "url": "https://hellocarbot.choirock.com/uploads/1663049022_43058.jpg",
+        "alt": "초이락의 푸르디붐 · 경찰차 모습",
+        "caption": "초이락의 푸르디붐 · 경찰차 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
       }
     ]
   },
@@ -3831,18 +3428,25 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/R_jgIUvkIz_-5UWh7NyxpKKk-LglGUpkklcgoIuVstMb69abo3OQNRqygeKsjBB0LjIyCMyOpeM6l15EjuR5CvNJrIrQ-rTkNE7u5ONDgqtcDIBYDNfQce9Rmk7wieKK_qfbdNTHo9A3IAJ2TZ90GQ.webp",
-        "alt": "서포티붐 캐릭터 그림",
-        "caption": "서포티붐 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/R_jgIUvkIz_-5UWh7NyxpKKk-LglGUpkklcgoIuVstMb69abo3OQNRqygeKsjBB0LjIyCMyOpeM6l15EjuR5CvNJrIrQ-rTkNE7u5ONDgqtcDIBYDNfQce9Rmk7wieKK_qfbdNTHo9A3IAJ2TZ90GQ.webp"
+        "url": "https://hellocarbot.choirock.com/uploads/1663049610_83383.jpg",
+        "alt": "초이락의 서포티붐 · 로봇 모습",
+        "caption": "초이락의 서포티붐 · 로봇 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
       },
       {
-        "url": "https://i.namu.wiki/i/c2xaNfBXH1Tmcx0d7cMqA7PlIHoWnNW99nje4Ht6_7VOmHE9X3A3V6hz6Hq9SsmSGIVDwlrLD8pbv-GhB8PtGeWKlGDMu-zl5crx4kXHC3qm_F2SW3H7apfCBkdUFkrE48Es8u13jjiK1HXYeRzA8Q.webp",
-        "alt": "서포티붐 경찰 장갑차 모습",
-        "caption": "서포티붐 경찰 장갑차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/c2xaNfBXH1Tmcx0d7cMqA7PlIHoWnNW99nje4Ht6_7VOmHE9X3A3V6hz6Hq9SsmSGIVDwlrLD8pbv-GhB8PtGeWKlGDMu-zl5crx4kXHC3qm_F2SW3H7apfCBkdUFkrE48Es8u13jjiK1HXYeRzA8Q.webp"
+        "url": "https://hellocarbot.choirock.com/uploads/1663049610_36121.jpg",
+        "alt": "초이락의 서포티붐 · 다른 각도에서 본 로봇 모습",
+        "caption": "초이락의 서포티붐 · 다른 각도에서 본 로봇 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
+      },
+      {
+        "url": "https://hellocarbot.choirock.com/uploads/1663049610_11988.jpg",
+        "alt": "초이락의 서포티붐 · 경찰차 모습",
+        "caption": "초이락의 서포티붐 · 경찰차 모습",
+        "credit": "초이락 공식 캐릭터 소개",
+        "sourceUrl": "https://hellocarbot.choirock.com/character.php"
       }
     ]
   },
@@ -3855,13 +3459,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/qo6gOgBvqvyFiRLjnHN9yl-A3YYv-Q2Hqdkg-_i60peEnnQDZa8660gkzPCe4Zz60MpiTr96-OT-cVuFD7ngv2PaDNjeUO_33_LVKW-4fZGzMZIZ7sgLGJ4eN-GYUYDD-Qm4UPvIpOQl6mjuxGkvqw.webp",
-        "alt": "스타가디언 합체 모습",
-        "caption": "스타가디언 합체 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/qo6gOgBvqvyFiRLjnHN9yl-A3YYv-Q2Hqdkg-_i60peEnnQDZa8660gkzPCe4Zz60MpiTr96-OT-cVuFD7ngv2PaDNjeUO_33_LVKW-4fZGzMZIZ7sgLGJ4eN-GYUYDD-Qm4UPvIpOQl6mjuxGkvqw.webp"
-      },
       {
         "url": "https://hellocarbot.choirock.com/uploads/1719218365_60184.png",
         "alt": "스타가디언 공식 캐릭터 그림",
@@ -3881,13 +3478,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/O5rciilRd1vS9BsNaQ02aoo-LnOJzQuWtqtAxazkzWYA84k20gsQZjwAQWTmmqDqA3KDKDVdrX99DiFvMJ74DwXH8pNCAKdSZNlf5rYbDL88mBpaOnS5hjI6obisA1tuZPovM4IAvlNBKavXW1spjQ.webp",
-        "alt": "폴리스타 캐릭터 그림",
-        "caption": "폴리스타 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/O5rciilRd1vS9BsNaQ02aoo-LnOJzQuWtqtAxazkzWYA84k20gsQZjwAQWTmmqDqA3KDKDVdrX99DiFvMJ74DwXH8pNCAKdSZNlf5rYbDL88mBpaOnS5hjI6obisA1tuZPovM4IAvlNBKavXW1spjQ.webp"
-      },
-      {
         "url": "https://hellocarbot.choirock.com/data/editor/2412/d67ac269b4c934dfd004d789f9524da3_1733277341_3364.jpg",
         "alt": "스카이스타와 폴리스타 완구 세트",
         "caption": "스카이스타와 폴리스타 완구 세트",
@@ -3905,13 +3495,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/6eOQ8vCbUR1Lk5S8SRJqg7imPVxwJG0jutKrmB9qdtsRi1JGjS60QpsGlirm50hslKeZTuyf5nQfN7Tc1MTMIj-O3CxGATLt9evJ6gRNPg1eisqu_gfOcEf0e7TQkAukVMHsu_HHQA2UVyRcZNv4kw.webp",
-        "alt": "스카이스타 캐릭터 그림",
-        "caption": "스카이스타 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/6eOQ8vCbUR1Lk5S8SRJqg7imPVxwJG0jutKrmB9qdtsRi1JGjS60QpsGlirm50hslKeZTuyf5nQfN7Tc1MTMIj-O3CxGATLt9evJ6gRNPg1eisqu_gfOcEf0e7TQkAukVMHsu_HHQA2UVyRcZNv4kw.webp"
-      },
       {
         "url": "https://hellocarbot.choirock.com/data/editor/2412/d67ac269b4c934dfd004d789f9524da3_1733277341_3364.jpg",
         "alt": "스카이스타와 폴리스타 완구 세트",
@@ -3931,18 +3514,11 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/0Wt1CNxnWeqBYOm85943PsJDM39Q2PYSWvx5JEOBgHVgJztYixhARuiiml9w1gmvlnAPjnWGo72JnGKaN8-prmL-h5p_C0HKmp6fWXsNJE9ej5xJxwa2ScFNHaWiPimKk2JWaCTehRR1O_AUcyJQfA.webp",
-        "alt": "파이어스타 캐릭터 그림",
-        "caption": "파이어스타 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/0Wt1CNxnWeqBYOm85943PsJDM39Q2PYSWvx5JEOBgHVgJztYixhARuiiml9w1gmvlnAPjnWGo72JnGKaN8-prmL-h5p_C0HKmp6fWXsNJE9ej5xJxwa2ScFNHaWiPimKk2JWaCTehRR1O_AUcyJQfA.webp"
-      },
-      {
-        "url": "https://i.namu.wiki/i/e2a8bd2vUi4RZX0USBcAGN0UCuYDejdCX6wi-G4Gz1ZjYIcg5DFIrfKbS3__fgxuBkwmNA7m_dsyY3mE9IPzmecLIuwN6gXvs8zKTzTJmOkl1FSGhZ7VXnoUl_0F-YU0lfC4ovbEkOwoXah-UGDSkg.webp",
-        "alt": "파이어스타의 파이터 비클",
-        "caption": "파이어스타의 파이터 비클",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/e2a8bd2vUi4RZX0USBcAGN0UCuYDejdCX6wi-G4Gz1ZjYIcg5DFIrfKbS3__fgxuBkwmNA7m_dsyY3mE9IPzmecLIuwN6gXvs8zKTzTJmOkl1FSGhZ7VXnoUl_0F-YU0lfC4ovbEkOwoXah-UGDSkg.webp"
+        "url": "https://i.ytimg.com/vi/aTsT_BXitbE/hqdefault.jpg",
+        "alt": "파이어스타의 로봇과 차량 모습",
+        "caption": "파이어스타의 로봇과 차량 모습",
+        "credit": "헬로카봇 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=aTsT_BXitbE"
       }
     ]
   },
@@ -3955,13 +3531,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/oDiuyoAcXmnF9pz0XtHsbBQG1MaQmkw9x9Jgx-6Nkta0CSdbebgvCwVFMOa8wS_Lr4LoJ9_r39bVL65Szjx0u6oRed9xg5Ue-hMJBIsligwnuvWD97t9kcHRs7fQ795qanmBxcFrFTMLXhwqhWQvZw.webp",
-        "alt": "아이언스타 캐릭터 그림",
-        "caption": "아이언스타 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/oDiuyoAcXmnF9pz0XtHsbBQG1MaQmkw9x9Jgx-6Nkta0CSdbebgvCwVFMOa8wS_Lr4LoJ9_r39bVL65Szjx0u6oRed9xg5Ue-hMJBIsligwnuvWD97t9kcHRs7fQ795qanmBxcFrFTMLXhwqhWQvZw.webp"
-      },
       {
         "url": "https://hellocarbot.choirock.com/data/editor/2412/d67ac269b4c934dfd004d789f9524da3_1733277492_9045.jpg",
         "alt": "아이언스타 완구의 로봇과 차량 모습",
@@ -3980,13 +3549,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/vtrhszsq0P0rq_6djXokjeXbUZrKl7_RM0qK0Dc7NjqJ-cwT0ayovMgjtw2Bq3WmkaEOq1vIxaVQsPbH7wNPj84qOREG1KDfa1nQpNQqY7IZ4bnOfwzozryQ-gkLnX9sHAUmvTvPKReEHX2ZaW67Qg.webp",
-        "alt": "판다킹 캐릭터 그림",
-        "caption": "판다킹 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/vtrhszsq0P0rq_6djXokjeXbUZrKl7_RM0qK0Dc7NjqJ-cwT0ayovMgjtw2Bq3WmkaEOq1vIxaVQsPbH7wNPj84qOREG1KDfa1nQpNQqY7IZ4bnOfwzozryQ-gkLnX9sHAUmvTvPKReEHX2ZaW67Qg.webp"
-      },
       {
         "url": "https://i.ytimg.com/vi/1iDIJM4JO5o/hq1.jpg",
         "alt": "차탄과 판다킹이 함께 나온 영상 장면",
@@ -4013,13 +3575,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/vzBD2CodDKhLbZmlubmqaKk9OqU84rpLQ4CVCB8_V1xqF_URwTudxa_2u63r4Da5KLSj2CTTtvVTMS3jy_dGNtUBqMkankk2HVfRAVJiOAQ7XZsUiXq9Cx4Kjn5ILlC3LAeFG6meSFzygg-e4kdeng.webp",
-        "alt": "수지 캐릭터 그림",
-        "caption": "수지 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/vzBD2CodDKhLbZmlubmqaKk9OqU84rpLQ4CVCB8_V1xqF_URwTudxa_2u63r4Da5KLSj2CTTtvVTMS3jy_dGNtUBqMkankk2HVfRAVJiOAQ7XZsUiXq9Cx4Kjn5ILlC3LAeFG6meSFzygg-e4kdeng.webp"
-      },
-      {
         "url": "https://i.ytimg.com/vi/4Z8eb0x4vSA/hq3.jpg",
         "alt": "함께 눈물을 닦는 황장군과 수지",
         "caption": "함께 눈물을 닦는 황장군과 수지",
@@ -4044,13 +3599,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/axvQPw7DuiALOWgTJJDgl8btjFaRELF7ZbakaUEK8YL53gGjcyhYCLHUP9p2lJEkn2hiUa6kORUw-Fc4A_eCI431TTapYJcooJrCExnzWQepN9q4c6w1VBf0X4wgwkDQ-lb1uEPAhiCpQv5r8Q-7Pg.webp",
-        "alt": "황장군 캐릭터 그림",
-        "caption": "황장군 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/axvQPw7DuiALOWgTJJDgl8btjFaRELF7ZbakaUEK8YL53gGjcyhYCLHUP9p2lJEkn2hiUa6kORUw-Fc4A_eCI431TTapYJcooJrCExnzWQepN9q4c6w1VBf0X4wgwkDQ-lb1uEPAhiCpQv5r8Q-7Pg.webp"
-      },
       {
         "url": "https://i.ytimg.com/vi/4Z8eb0x4vSA/hq3.jpg",
         "alt": "함께 눈물을 닦는 황장군과 수지",
@@ -4077,18 +3625,18 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/d6nZXAfEG5jkPVFtrHqlvFVrbrZt-4P6pgfPHkfGhzEqYE8keFs5QNv-fG8PNCxMgU20UVmhbDyPIch23FkuT9hJRpxLfDiYT6ex4jNTYfX5g8L818ALHc3nNmgfJPkw1jVPKgUCV32ynxoyBa3Gow.webp",
-        "alt": "펭토킹 캐릭터 그림",
-        "caption": "펭토킹 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/d6nZXAfEG5jkPVFtrHqlvFVrbrZt-4P6pgfPHkfGhzEqYE8keFs5QNv-fG8PNCxMgU20UVmhbDyPIch23FkuT9hJRpxLfDiYT6ex4jNTYfX5g8L818ALHc3nNmgfJPkw1jVPKgUCV32ynxoyBa3Gow.webp"
+        "url": "https://i.ytimg.com/vi/QTKCe3wi5A8/hqdefault.jpg",
+        "alt": "펭토킹과 엉토킹이 나온 공식 영상 표지",
+        "caption": "펭토킹과 엉토킹이 나온 공식 영상 표지",
+        "credit": "헬로카봇 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=QTKCe3wi5A8"
       },
       {
-        "url": "https://i.namu.wiki/i/JsV2Coct89_ARcq13kReGycpwfE3sAkvanfbew9TqWfcRUXvxaUx8WpyEOOa0nJio0NHIqj8zu-Ad33szlBesTcXrVesa0Kl9g8XgKKPXQA85D40FOMCYwXParY2796BADXHAIg5VRW_-Fv-Do3Pug.webp",
-        "alt": "분홍색 나비넥타이를 맨 펭토킹의 초기 디자인",
-        "caption": "분홍색 나비넥타이를 맨 펭토킹의 초기 디자인",
-        "credit": "나무위키 · 캐릭터 문서",
-        "sourceUrl": "https://namu.wiki/w/%ED%8E%AD%ED%86%A0%ED%82%B9"
+        "url": "https://i.ytimg.com/vi/ct_3IPC5aXU/hqdefault.jpg",
+        "alt": "펭토킹과 구미호가 나온 영상 표지",
+        "caption": "펭토킹과 구미호가 나온 영상 표지",
+        "credit": "헬로카봇 공식 채널",
+        "sourceUrl": "https://www.youtube.com/watch?v=ct_3IPC5aXU"
       }
     ]
   },
@@ -4101,13 +3649,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/_6jgHOOHtcOsSxB_s76SJrcA9nzDoZxu78blDTWh-ZLIduafUJEtr_-NtBg3JaChHq8rzfWh0aswuqouct1fupFOCNm3rlo8chR2KM1lB9lvqQHaaXpAVsNqec06ZEepfk-45zoHEkzIlWwjgMSz-g.webp",
-        "alt": "큐어 소방구급차 모습",
-        "caption": "큐어 소방구급차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/_6jgHOOHtcOsSxB_s76SJrcA9nzDoZxu78blDTWh-ZLIduafUJEtr_-NtBg3JaChHq8rzfWh0aswuqouct1fupFOCNm3rlo8chR2KM1lB9lvqQHaaXpAVsNqec06ZEepfk-45zoHEkzIlWwjgMSz-g.webp"
-      },
       {
         "url": "https://i.namu.wiki/i/wTiFoS2YWomexTRE1MAJj8QpvN6KkmApsj4LqKugsfACpP3r_qF0k8OM7rFdFsNvCCgJVjXB_JfY6WkKgbOhBEhmXmADd3vx4FbOl8ELDxX0jgEWsXdTZu5HsMpIEFMlSj-YXpcUhwpEXcQX7p3aVg.webp",
         "alt": "시즌 14 · 큐어 X 소방구급차 모습",
@@ -4127,13 +3668,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/jgGh92lESrPqp7EbV3tzW_BfCrsgQremn6bYoinY_1tr8K775_cSO8QGLy8SLw4iC397hNz6ZrlcamJv9aFrRRyidZv7C8wmzMYgdDFhH9vmt_1WNFEM51zXzmNgLQc_lPx8B9z1Z9rdrKQqU4r3WA.webp",
-        "alt": "가드 소방차 모습",
-        "caption": "가드 소방차 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/jgGh92lESrPqp7EbV3tzW_BfCrsgQremn6bYoinY_1tr8K775_cSO8QGLy8SLw4iC397hNz6ZrlcamJv9aFrRRyidZv7C8wmzMYgdDFhH9vmt_1WNFEM51zXzmNgLQc_lPx8B9z1Z9rdrKQqU4r3WA.webp"
-      },
-      {
         "url": "https://i.namu.wiki/i/oOu6l6VaK5qldy8Qv-YiEA394TMbi36uITFiUBfxN7zrce-hn47aVfEZ4LZna-xe19tTpTai3o2E-6s4tK0rxU8x_j4IFkDektfHOon3x9Vyup6mcFlzkjBi7xhCVnADdR2OGoA96v-hElX2oyzp3Q.webp",
         "alt": "시즌 14 · 가드 X 소방차 모습",
         "caption": "시즌 14 · 가드 X 소방차 모습",
@@ -4151,13 +3685,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/Pyi97xztCoOg8GLOYG4s8ZaQIfOPuR085KmzcnaAcy8RvMg2FnPtcyIyFx2In4Z3vXU0su9nKy72CO9IXVF9AklGZajkJuVeWtEOScRDQwzu-8QGZ7edi2-CZPamYczkIIJNCqwCkdlGcluOCD8Yzw.webp",
-        "alt": "헬프 소방 헬리콥터 모습",
-        "caption": "헬프 소방 헬리콥터 모습",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/Pyi97xztCoOg8GLOYG4s8ZaQIfOPuR085KmzcnaAcy8RvMg2FnPtcyIyFx2In4Z3vXU0su9nKy72CO9IXVF9AklGZajkJuVeWtEOScRDQwzu-8QGZ7edi2-CZPamYczkIIJNCqwCkdlGcluOCD8Yzw.webp"
-      },
       {
         "url": "https://i.namu.wiki/i/YQDAS5VHLDS94PHmjBTiAWYSY7Rv1x3i15n8cCMU2PlF6ifznvmTMN0_doV6ia1K7kQm28ap7Vovoi6A2kY4QfnZ45ayR2pbbwM-CVvCdSW1relNCyRTEdhpZtxapS_-3P0pyCuJUbvHmazvpffyqA.webp",
         "alt": "시즌 14 · 헬프 X 소방 헬리콥터 모습",
@@ -4287,13 +3814,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/EzQVX6XWXYGEtMj0etHM3V153dsEKGb3RfuADbbzPpy3zbh7cLdtg8kDdPrM7vAPDAAgQRZwrGW4KcBbNOzWNfdZaqPuo5c-la2Xda8vhDP1hkNM_xUPGNMa2_yzSa5o6ggOX1VwJWPsgcW967tw_w.webp",
-        "alt": "프라우드 캐릭터 그림",
-        "caption": "프라우드 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/EzQVX6XWXYGEtMj0etHM3V153dsEKGb3RfuADbbzPpy3zbh7cLdtg8kDdPrM7vAPDAAgQRZwrGW4KcBbNOzWNfdZaqPuo5c-la2Xda8vhDP1hkNM_xUPGNMa2_yzSa5o6ggOX1VwJWPsgcW967tw_w.webp"
-      },
-      {
         "url": "https://hellocarbot.choirock.com/data/file/product/2948972471_FYrKZ9J5_39aae7aa7ed1fe23316b29e2a3fc6ce47d65d6c3.jpg",
         "alt": "프라우드와 프라우드제트가 나온 완구 상자",
         "caption": "프라우드와 프라우드제트가 나온 완구 상자",
@@ -4312,13 +3832,6 @@ globalThis.atlasWiki = {
     ],
     "media": [
       {
-        "url": "https://i.namu.wiki/i/8YS7Z199YiLToMKG6CMEyLOuOrcQt2ijT_kmudTCecWqvDekglWt_eQMr4M8U951dze0_xrMeH-BAItaXx0AHE664YjL1NXh5l33pI-ao1ZE6Fhlib6nnoAjy9ZjwwUGG4SynNM2OZI66aQaPK5QTQ.webp",
-        "alt": "블래스터 캐릭터 그림",
-        "caption": "블래스터 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/8YS7Z199YiLToMKG6CMEyLOuOrcQt2ijT_kmudTCecWqvDekglWt_eQMr4M8U951dze0_xrMeH-BAItaXx0AHE664YjL1NXh5l33pI-ao1ZE6Fhlib6nnoAjy9ZjwwUGG4SynNM2OZI66aQaPK5QTQ.webp"
-      },
-      {
         "url": "https://hellocarbot.choirock.com/data/file/product/2948972471_VzwF0oRq_365c0785dffacd29d1823d23f11e4cf51e4ab2a4.jpg",
         "alt": "블래스터·스타비와 스타블래스터가 나온 완구 상자",
         "caption": "블래스터·스타비와 스타블래스터가 나온 완구 상자",
@@ -4336,13 +3849,6 @@ globalThis.atlasWiki = {
       }
     ],
     "media": [
-      {
-        "url": "https://i.namu.wiki/i/WJRgCXgiGPVrYdQ2odt-eozBJZpi6DimhIVa986FOakl3td7LWF08XCTzIlCenVzmzSMQcjBdlQtlMMS7DA3BSMgEea567xUs877lQWc6HisKvvylnm3HBRWTFwFVXdQsmcj8rMeFMVkioRbffk2qw.webp",
-        "alt": "스타비 캐릭터 그림",
-        "caption": "스타비 캐릭터 그림",
-        "credit": "나무위키 이미지",
-        "sourceUrl": "https://i.namu.wiki/i/WJRgCXgiGPVrYdQ2odt-eozBJZpi6DimhIVa986FOakl3td7LWF08XCTzIlCenVzmzSMQcjBdlQtlMMS7DA3BSMgEea567xUs877lQWc6HisKvvylnm3HBRWTFwFVXdQsmcj8rMeFMVkioRbffk2qw.webp"
-      },
       {
         "url": "https://hellocarbot.choirock.com/data/file/product/2948972471_VzwF0oRq_365c0785dffacd29d1823d23f11e4cf51e4ab2a4.jpg",
         "alt": "블래스터·스타비와 스타블래스터가 나온 완구 상자",

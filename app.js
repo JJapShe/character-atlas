@@ -67,7 +67,7 @@
     });
   }
 
-  function art(friend, media, { className = '', onImage } = {}) {
+  function art(friend, media, { className = '', onImage, onImageError } = {}) {
     const region = element('span', `art ${className}`.trim());
     region.dataset.series = friend.series;
     const fallback = element('span', 'art__fallback');
@@ -94,6 +94,7 @@
         onImage?.(item);
       }, { once: true });
       img.addEventListener('error', () => {
+        onImageError?.(item);
         img.remove();
         tryImage(index + 1);
       }, { once: true });
@@ -176,6 +177,7 @@
   function galleryFor(friend) {
     const region = element('figure', 'detail-art');
     const media = mediaFor(friend);
+    const failedImages = new Set();
     let index = 0;
     const frame = element('div');
     const caption = element('figcaption', 'gallery-caption');
@@ -200,10 +202,17 @@
       indicator.textContent = media.length ? `${index + 1} / ${media.length}` : '';
     }
 
-    function showImage(offset = 0, tryAlternates = false) {
+    function showImage(offset = 0) {
       if (media.length) index = (index + offset + media.length) % media.length;
-      const choices = tryAlternates ? media.slice(index) : media.slice(index, index + 1);
+      const direction = offset < 0 ? -1 : 1;
+      const choices = media
+        .map((_, step) => media[(index + direction * step + media.length) % media.length])
+        .filter((item) => !failedImages.has(item.url));
+      if (!choices.length && failedImages.size) return;
       const drawing = art(friend, choices, {
+        onImageError(item) {
+          failedImages.add(item.url);
+        },
         onImage(loaded) {
           if (frame.firstElementChild !== drawing) return;
           index = media.indexOf(loaded);
@@ -230,7 +239,7 @@
       });
     }
     region.append(caption);
-    showImage(0, true);
+    showImage();
     return region;
   }
 
